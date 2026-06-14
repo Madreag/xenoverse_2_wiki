@@ -1,0 +1,2594 @@
+[
+  {
+    "name": "Hee Hee Sunglasses",
+    "character": "Kid Goku",
+    "effect": "Nullifies \"blindness\" Status Ailment",
+    "magnitude": "",
+    "trigger": "Always",
+    "source": "Item Shop (2000 Zeni)"
+  },
+  {
+    "name": "Flying Nimbus!!",
+    "character": "Goku",
+    "effect": "Increases all Attack damage | +20%",
+    "magnitude": "+20%",
+    "trigger": "Awoken Skill Activated (Power Pole Pro)",
+    "source": "Parallel Quest 02"
+  },
+  {
+    "name": "Haaaaaaaaaaaah!!",
+    "character": "Tien",
+    "effect": "Alters damage of Kamehameha Skills | -100%",
+    "magnitude": "-100%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Your death is imminent!",
+    "character": "Piccolo",
+    "effect": "Increases Stamina Damage inflicted | +25%",
+    "magnitude": "+25%",
+    "trigger": "Awoken Skill Activated (Turn Giant)",
+    "source": "Parallel Quest 05"
+  },
+  {
+    "name": "Your power is 5? ...Scum.",
+    "character": "Raditz",
+    "effect": "",
+    "magnitude": "",
+    "trigger": "",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Get lost before I send you flying.",
+    "character": "Yamcha",
+    "effect": "Increase Charged Ki Blast damage | +15%",
+    "magnitude": "+15%",
+    "trigger": "Always",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Gyau!!!!",
+    "character": "Saibaman",
+    "effect": "",
+    "magnitude": "",
+    "trigger": "",
+    "source": "Parallel Quest 07"
+  },
+  {
+    "name": "Tien, please don't die",
+    "character": "Chiaotzu",
+    "effect": "Restores Ki | +100%",
+    "magnitude": "+100%",
+    "trigger": "User suffers KO",
+    "source": "Item Shop"
+  },
+  {
+    "name": "You cocky little...!",
+    "character": "Nappa",
+    "effect": "Decreases Damage Taken from all Attacks | -20% | 15 seconds",
+    "magnitude": "-20%",
+    "trigger": "Once only, when user HP is under 50%",
+    "source": "Parallel Quest 06"
+  },
+  {
+    "name": "Body, don't let me down!",
+    "character": "Goku",
+    "effect": "Increases Basic Attack damage | 15% Drains Health | -0.3% of Max HP per second",
+    "magnitude": "15% -0.3%",
+    "trigger": "Awoken Skill Activated (Kaioken)",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I am the universe's strongest!",
+    "character": "Vegeta",
+    "effect": "Increases Charged Ki Blast damage | +5% | Stacks up to 10 times",
+    "magnitude": "+5%",
+    "trigger": "When charging a Ki Blast",
+    "source": "Parallel Quest 21"
+  },
+  {
+    "name": "Welcome to the end of the line!",
+    "character": "Great Ape Vegeta",
+    "effect": "Seals all Skills Increases Basic Attack damage | +20%",
+    "magnitude": "+20%",
+    "trigger": "User HP is below 25%",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I actually felt that one...",
+    "character": "Turles",
+    "effect": "Increases amount of Stamina drained | -20 Stamina",
+    "magnitude": "",
+    "trigger": "User succeeds at a Just Guard",
+    "source": "Parallel Quest 12"
+  },
+  {
+    "name": "I got back my youth and Vigor!",
+    "character": "Lord Slug",
+    "effect": "Increases Basic Attack damage | +15%",
+    "magnitude": "+15%",
+    "trigger": "User Ki equals 100%",
+    "source": "Parallel Quest 26"
+  },
+  {
+    "name": "I must tell Lord Frieza...",
+    "character": "Appule",
+    "effect": "",
+    "magnitude": "",
+    "trigger": "",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Tch... Guess I have no choice.",
+    "character": "Raspberry",
+    "effect": "",
+    "magnitude": "",
+    "trigger": "",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Unleash your power!!",
+    "character": "Krillin",
+    "effect": "Increases all Attack damage | +10% | 10 seconds",
+    "magnitude": "+10%",
+    "trigger": "When the battle begins",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Stop trampling on Namek's peace!",
+    "character": "Young Namekian",
+    "effect": "Increases all Mobility stats and all Attack damage | +5% × Number of Allies of the same Race",
+    "magnitude": "+5%",
+    "trigger": "Always",
+    "source": "NPC Moraska"
+  },
+  {
+    "name": "I'll kill all of you!!",
+    "character": "Dodoria",
+    "effect": "Increases Stamina Recovery rate | +10%",
+    "magnitude": "+10%",
+    "trigger": "User Ki equals 100%",
+    "source": "Parallel Quest 22"
+  },
+  {
+    "name": "H-How could he?!",
+    "character": "Zarbon",
+    "effect": "Increases Stamina Recovery rate | +5%",
+    "magnitude": "+5%",
+    "trigger": "Always",
+    "source": "Parallel Quest 12"
+  },
+  {
+    "name": "Saiyans are a warrior race!!",
+    "character": "Vegeta",
+    "effect": "Increases Strike Skill damage | +5% | Stacks up to 10 times",
+    "magnitude": "+5%",
+    "trigger": "Enemy suffers KO",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Kieeeee!!",
+    "character": "Guldo",
+    "effect": "Inflicts \"Slow\" Status Ailment",
+    "magnitude": "",
+    "trigger": "When a Charged Ki Blast hits",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Your life is mine! Toh!",
+    "character": "Recoome",
+    "effect": "Increases all Attack damage | +10% | 10 seconds",
+    "magnitude": "+10%",
+    "trigger": "Reinforcement Skill is activated (any)",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I'm the fastest in the universe",
+    "character": "Burter",
+    "effect": "Increases all Mobility stats | +20%",
+    "magnitude": "+20%",
+    "trigger": "User Ki equals 100%",
+    "source": "Item Shop"
+  },
+  {
+    "name": "We're the one and only Ginyu Force!",
+    "character": "Jeice",
+    "effect": "Decreases Strike Skill damage | -10% || Restores Stamina | +200 stamina",
+    "magnitude": "-10%",
+    "trigger": "Always / Once only, when user HP is under 50%",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Let me show you how it's done.",
+    "character": "Ginyu",
+    "effect": "Increases Charged Ki Blast damage | +15%",
+    "magnitude": "+15%",
+    "trigger": "Always",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I must protect Grand Elder Guru!",
+    "character": "Nail",
+    "effect": "Activates Health Auto-Recovery | +1.8% of Max HP per second | 10 seconds",
+    "magnitude": "+1.8%",
+    "trigger": "Once only, when a Reinforcement Skill is activated (any)",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Popporunga pupirittparo",
+    "character": "Dende",
+    "effect": "Increases Capsule recovery speed | +5% Shortens Ally revival time | -20%",
+    "magnitude": "+5% -20%",
+    "trigger": "Always",
+    "source": "NPC Sasana"
+  },
+  {
+    "name": "The ultimate power is mine!",
+    "character": "Piccolo",
+    "effect": "Increases all Attack damage | +10%",
+    "magnitude": "+10%",
+    "trigger": "Always",
+    "source": "Mixing Shop; Time Patrol Support Pack DLC"
+  },
+  {
+    "name": "I'll never forgive you, scum!",
+    "character": "Frieza (1st Form)",
+    "effect": "Decrease Damage Taken from all attacks | -20% | 4 seconds",
+    "magnitude": "-20%",
+    "trigger": "User's guard is broken",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Drop dead!!!",
+    "character": "Gohan (Kid)",
+    "effect": "Increases Basic Ki Blast damage | +10% Increases Ki Blast Skill damage | +10%",
+    "magnitude": "+10%",
+    "trigger": "User HP is below 50%",
+    "source": "Parallel Quest 28"
+  },
+  {
+    "name": "That offer's expired...",
+    "character": "Frieza (Final Form)",
+    "effect": "Seals all Skills Increases Basic Attack damage | +15% || Increases Basic Attack damage | +15%",
+    "magnitude": "+15%",
+    "trigger": "User HP is above 25% / User HP is under 25%",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Gotcha!",
+    "character": "Frieza (Final Form)",
+    "effect": "Increases paralysis stun duration | +300%",
+    "magnitude": "+300%",
+    "trigger": "When a Charged Ki Blast hits",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "Goku the legendary Super Saiyan!",
+    "character": "Super Saiyan Goku",
+    "effect": "Boosts damage of Strike Skills. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When using any Super Saiyan Awoken",
+    "source": "Parallel Quest 28"
+  },
+  {
+    "name": "As if I'd lose!",
+    "character": "Frieza (Final Form)",
+    "effect": "Increases all Mobility stats | +10% || Increases Ki Blast Skill damage | +20%",
+    "magnitude": "+10% +20%",
+    "trigger": "Always / User HP is under 25%",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "You must die by my hand!",
+    "character": "Frieza (Final, Full Power)",
+    "effect": "Negate KO and instantly revive Restore HP | 1HP || Nullifies damage from all attacks | 10 seconds Increase Ki skill Damage | +10% | 10 seconds",
+    "magnitude": "+10%",
+    "trigger": "Once only, user is KO'd / Once only, when user is revived",
+    "source": "Golden Frieza at Frieza's Spaceship; Time Patrol Support Pack DLC"
+  },
+  {
+    "name": "The real hell begins here!",
+    "character": "Cooler (Fourth Form)",
+    "effect": "Decreases all Attack damage | -15% || Inflicts \"Slow\" Status Ailment Inflicts Poison Status Ailment",
+    "magnitude": "-15%",
+    "trigger": "Always / When a Charged Ki Blast hits",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "I'm nothing like my brother!",
+    "character": "Cooler (Final Form)",
+    "effect": "Increases Charged Ki Blast Damage | +15%",
+    "magnitude": "+15%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I've come back from the dead...",
+    "character": "Metal Cooler",
+    "effect": "Shortens user revival time | -10%",
+    "magnitude": "-10%",
+    "trigger": "Always",
+    "source": "Parallel Quest 70"
+  },
+  {
+    "name": "Gohan! Eat a Senzu Bean!",
+    "character": "Piccolo",
+    "effect": "Increases revived ally restored HP | +50%",
+    "magnitude": "+50%",
+    "trigger": "Always",
+    "source": "NPC Biwasa"
+  },
+  {
+    "name": "A monster? No, I'm a devil!",
+    "character": "Broly",
+    "effect": "Decreases damage taken from Strike Skills | -5% || Restores Ki | +100%",
+    "magnitude": "-5% +100%",
+    "trigger": "Always / When the battle begins",
+    "source": "Parallel Quest 47"
+  },
+  {
+    "name": "My Ki is building... Overflowing...",
+    "character": "Broly",
+    "effect": "Decreases Stamina Restoration rate | -40% || Decreases Damage Taken from all Attacks | -20%",
+    "magnitude": "-40% -20%",
+    "trigger": "Always / User Ki equals 100%",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "I'm neither Kami nor Piccolo...",
+    "character": "Piccolo",
+    "effect": "Increases Ki Blast Skill damage | +10% || Activates Health Auto-Recovery | +0.6% of Max HP per second",
+    "magnitude": "+10% +0.6%",
+    "trigger": "Always / User Stamina equals 100%",
+    "source": "Parallel Quest 30"
+  },
+  {
+    "name": "I can easily regenerate this.",
+    "character": "Cell (First Form)",
+    "effect": "Activates Health Auto-Recovery | 1.2% of Max HP per second | 15 seconds",
+    "magnitude": "1.2%",
+    "trigger": "Once only, when user HP is under 25%",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I am...Super Vegeta!!",
+    "character": "Super Saiyan Vegeta",
+    "effect": "Boosts strength of Ki Blast Skills | +15%",
+    "magnitude": "+15%",
+    "trigger": "When using any Super Saiyan Awoken",
+    "source": "Parallel Quest 36"
+  },
+  {
+    "name": "A power-biased transformation...",
+    "character": "Cell (Perfect)",
+    "effect": "Seals Guard Increases Basic Attack damage | +15% Decreases Damage Taken from all Attacks | -15% Decreases all Mobility stats | -10%",
+    "magnitude": "+15% -15% -10%",
+    "trigger": "Awoken Skill Activated (any)",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "This fight... is truly pointless...",
+    "character": "Super Saiyan Gohan (Teen)",
+    "effect": "Decreases all Mobility stats | -5% Decreases all Attack damage | -5% || Increases all Mobility stats | +15% Increases all Attack damage | +15%",
+    "magnitude": "-5% +15%",
+    "trigger": "Always / Once only, when an ally suffers KO",
+    "source": "Parallel Quest 38"
+  },
+  {
+    "name": "Keeeeeeeee!!",
+    "character": "Cell Jr.",
+    "effect": "Shortens ally revival time | -10%",
+    "magnitude": "-10%",
+    "trigger": "Always",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Set your rage free...",
+    "character": "Android 16",
+    "effect": "Shortens ally revival time | -5% || Restore Ki | +100%",
+    "magnitude": "-5% +100%",
+    "trigger": "Always / Once only, when user suffers KO",
+    "source": "Parallel Quest 42"
+  },
+  {
+    "name": "What a handy miscalculation...",
+    "character": "Cell (Full Power)",
+    "effect": "Increases Ki Skill damage | +10% || Activates Ki Auto-Recovery | +20% | 15 seconds",
+    "magnitude": "+10% +20%",
+    "trigger": "User HP is under 50% / Once only, when user HP is under 50%",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "I wanted to kill you with my own hands.",
+    "character": "Super Saiyan 2 Gohan (Teen)",
+    "effect": "Activates Ki Auto-Recovery | +10% Increases Ki Skill damage | +15%",
+    "magnitude": "+10% +15%",
+    "trigger": "Once only, when an enemy revives",
+    "source": "Parallel Quest 35"
+  },
+  {
+    "name": "Gimme 20 million Zeni.",
+    "character": "Android 18",
+    "effect": "Increases end of match Zeni gained | +200%",
+    "magnitude": "+200%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "40 ton weights!",
+    "character": "South Supreme Kai",
+    "effect": "Increases end of match Score gained | +200%",
+    "magnitude": "+200%",
+    "trigger": "Always",
+    "source": "NPC Nit on top of the roof of the building where PQs are done"
+  },
+  {
+    "name": "The Great Saiyaman is here!",
+    "character": "Great Saiyaman 1",
+    "effect": "Increases Strike Skill damage | +10% | 15 seconds",
+    "magnitude": "+10%",
+    "trigger": "Ultimate Attack is activated (any)",
+    "source": "Parallel Quest 53"
+  },
+  {
+    "name": "Why would I ever do that?!",
+    "character": "Videl",
+    "effect": "Increases all Attack damage against opponents of the same gender | +20% Decreases all Attack damage against opponents of the opposite gender | -20% (Ineffective against Namekians and the Frieza Race.)",
+    "magnitude": "+20% -20%",
+    "trigger": "Always",
+    "source": "Item Shop"
+  },
+  {
+    "name": "That looks fun!",
+    "character": "Goten",
+    "effect": "Increases all Mobility stats | +10% || Increase Strike Skill damage | +10%",
+    "magnitude": "+10%",
+    "trigger": "Always / User Stamina equals 100%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Don't go all-out!",
+    "character": "Goten",
+    "effect": "Boosts Stamina damage. | +25%",
+    "magnitude": "+25%",
+    "trigger": "When a charged Ki Blast hits",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "Time to go Super Saiyan!",
+    "character": "Trunks (Kid)",
+    "effect": "Decreases damage taken from Ki Blast Skills | -10% Decreases Ki Blast Skill damage | -10%",
+    "magnitude": "-10%",
+    "trigger": "Always",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Let's just enjoy the game right now.",
+    "character": "East Supreme Kai",
+    "effect": "Decreases damage taken from all Attacks | -5% Nullifies Heavy Break panting animation || Nullifies all Status Ailments",
+    "magnitude": "-5%",
+    "trigger": "Always",
+    "source": "NPC Vuvuki"
+  },
+  {
+    "name": "I refuse to give up...",
+    "character": "Videl",
+    "effect": "Reduces damage taken from Ki Blast-based skills. | -20% Boosts Strike Skills. | +10%",
+    "magnitude": "-20% +10%",
+    "trigger": "When Health is lower than 25%",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "I won't use my full power yet!",
+    "character": "Kibito",
+    "effect": "Cures all allies' and your status ailments. Recovers Ki. | +5% Recovers Stamina. | +5%",
+    "magnitude": "+5%",
+    "trigger": "Once only when using a Reinforcement Skill",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "I'm still not used to this form!",
+    "character": "Super Saiyan 3 Goku",
+    "effect": "Boosts Ki Blast-based skills. | +20% Depletes Ki. | -10%",
+    "magnitude": "+20% -10%",
+    "trigger": "While Super Saiyan or Golden",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "Buu will eat you...",
+    "character": "Majin Buu",
+    "effect": "Restores Health. | +12%",
+    "magnitude": "+12%",
+    "trigger": "When an enemy is KO'ed",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "Take care... of your mother...",
+    "character": "Prince of Destruction Vegeta",
+    "effect": "Restores all allies' Health. | +30% Fully restores all allies' Ki | +100%",
+    "magnitude": "+30% +100%",
+    "trigger": "Once only when KO'ed",
+    "source": "Parallel Quest 54"
+  },
+  {
+    "name": "I've had enough of you!",
+    "character": "Hercule",
+    "effect": "Temporarily prevents Ki from depleting. | 50 times only",
+    "magnitude": "",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "Killed all Earthlings!",
+    "character": "Super Buu",
+    "effect": "Boosts Charged Ki Blasts. | +15%",
+    "magnitude": "+15%",
+    "trigger": "Always",
+    "source": "Parallel Quest 58"
+  },
+  {
+    "name": "Reaper of Justice, Super Gotenks!",
+    "character": "Super Saiyan Gotenks",
+    "effect": "Temporarily boosts Charged Ki Blasts. | +20% | 10 seconds",
+    "magnitude": "+20%",
+    "trigger": "While Super Saiyan",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Hmm Hmm Hmmm! Hm Hmmm! Hmmm!",
+    "character": "Elder Kai",
+    "effect": "Shortens revive time. | -10% || Activates Health Auto-Recovery Mode for all allies. | +0.6% per seconds",
+    "magnitude": "-10% +0.6%",
+    "trigger": "Always / Awoken Skill and Reinforcement Skill Activated",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "It's okay! I'll fix you!",
+    "character": "Dende",
+    "effect": "Grants super armor.",
+    "magnitude": "",
+    "trigger": "When reviving",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "Thanks, Dende!",
+    "character": "Gohan (Adult)",
+    "effect": "Boosts health restored. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When resurrected",
+    "source": "Item Shop"
+  },
+  {
+    "name": "This is Super Vegito!!",
+    "character": "Super Saiyan Vegito",
+    "effect": "Temporarily prevents Ki from depleting. | 10 seconds",
+    "magnitude": "",
+    "trigger": "Once only when using any Super Saiyan Awoken",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "Hooohohohohohoho!",
+    "character": "Kid Buu",
+    "effect": "Speeds up Boost Dash. | +15%",
+    "magnitude": "+15%",
+    "trigger": "Always",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "What quick, powerful attacks!!",
+    "character": "Vegeta",
+    "effect": "Temporary boosts normal attacks. | +10% | 10 seconds",
+    "magnitude": "+10%",
+    "trigger": "When a charged attack hits",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "You're Number 1!!",
+    "character": "Vegeta",
+    "effect": "Boosts race assist effects. | +10%",
+    "magnitude": "+10%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Janemba! Janemba!",
+    "character": "Janemba",
+    "effect": "Boosts ki restoration on success. | +60 Ki Temporarily boosts strength of Ki Blast skills. | +10% | 10 seconds",
+    "magnitude": "+10%",
+    "trigger": "On a successful Just Guard",
+    "source": "Parallel Quest 64"
+  },
+  {
+    "name": "I'll send you to Hell!!",
+    "character": "Veku",
+    "effect": "Reduces all damage taken. | -15% | 10 seconds Weakens normal attacks. | -15% | 10 seconds",
+    "magnitude": "-15%",
+    "trigger": "When the battle starts, temporary",
+    "source": "NPC Hambuga"
+  },
+  {
+    "name": "I will defeat you!",
+    "character": "Gogeta (Super Saiyan)",
+    "effect": "Temporarily activates Ki Auto-Recovery Mode. | +15% | 10 seconds Temporarily boosts Ki Blast-based skills. | +10% | 10 seconds",
+    "magnitude": "+15% +10%",
+    "trigger": "When the battle starts",
+    "source": "Parallel Quest 57"
+  },
+  {
+    "name": "Evil will never prosper here!",
+    "character": "Great Saiyaman 2",
+    "effect": "",
+    "magnitude": "",
+    "trigger": "",
+    "source": "Buu's Kids at Majin Buu's House"
+  },
+  {
+    "name": "Now it's all over...",
+    "character": "Bardock",
+    "effect": "Boosts Charged Ki Blasts. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When Health is below 25%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Time to dismantle you androids!",
+    "character": "Gohan (Future)",
+    "effect": "Activates Ki Auto-Recovery Mode. | +10% Reduces damage taken from all attacks. | -10%",
+    "magnitude": "+10% -10%",
+    "trigger": "When Health is below 50%",
+    "source": "Parallel Quest 40"
+  },
+  {
+    "name": "Getting beat up makes me cranky...",
+    "character": "Android 17",
+    "effect": "Activates Ki Auto-Recovery Mode. | +5% || Boosts Ki Blast-based attacks. | +15%",
+    "magnitude": "+5% +15%",
+    "trigger": "Always / When Stamina is maxed out",
+    "source": "Parallel Quest 44"
+  },
+  {
+    "name": "I'll use all my strength to kill you...",
+    "character": "Android 18",
+    "effect": "Activates Ki auto-recovery. | +5% || Boosts strength of normal attacks. | +10%",
+    "magnitude": "+5% +10%",
+    "trigger": "Always / When Ki is maxed out",
+    "source": "Parallel Quest 29"
+  },
+  {
+    "name": "I came to kill you...",
+    "character": "Trunks (Future)",
+    "effect": "Boosts strength of charged Ki Blasts. | +20% Stamina required to fire a charged Ki Blast becomes 100.",
+    "magnitude": "+20%",
+    "trigger": "Always",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Vanish forever!",
+    "character": "Trunks (Future)",
+    "effect": "Boosts Ki Blast-based skills temporarily. | +20% | 10 seconds",
+    "magnitude": "+20%",
+    "trigger": "When using an Awoken Skill",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "Finally, some excitement.",
+    "character": "Trunks (GT)",
+    "effect": "Boosts Charged Ki Blasts. | +15%",
+    "magnitude": "+15%",
+    "trigger": "Always",
+    "source": "Parallel Quest 93"
+  },
+  {
+    "name": "I...hate you!!!",
+    "character": "Pan",
+    "effect": "Boosts Ki Blast Skills | +20% (Note: There is a mistake in the game description; it states that Charged Ki Blasts are boosted, but it's actually Ki Blast Skills.)",
+    "magnitude": "+20%",
+    "trigger": "When Health is below 25%",
+    "source": "Parallel Quest 93"
+  },
+  {
+    "name": "Now it's my turn.",
+    "character": "Super 17",
+    "effect": "Extends time of guard break when opponent is knocked off balance. | +30%",
+    "magnitude": "+30%",
+    "trigger": "When a Heavy Smash hits",
+    "source": "Super 17 Online Raid"
+  },
+  {
+    "name": "I've waited for this fight...",
+    "character": "Nuova Shenron",
+    "effect": "Reduces damage taken from normal attacks. | -10% || Temporarily activates stamina auto-recovery. | +20% | 10 seconds",
+    "magnitude": "-10% +20%",
+    "trigger": "Always / Once only when health is below 25%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Just win, okay?",
+    "character": "Eis Shenron",
+    "effect": "Boosts Ki restored. | +10% || Restores Health. | +6%",
+    "magnitude": "+10% +6%",
+    "trigger": "Always / When an opponent is KO'ed",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Strengthen me, Shadow Dragons!",
+    "character": "Omega Shenron",
+    "effect": "Boosts normal attacks. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When Health is below 25%",
+    "source": "Parallel Quest 94"
+  },
+  {
+    "name": "Fully-Powered Super Saiyan 4!",
+    "character": "Super Saiyan 4 Goku",
+    "effect": "Boosts normal attacks. | +15%",
+    "magnitude": "+15%",
+    "trigger": "Once only when revived",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "One finger is enough for you.",
+    "character": "Super Saiyan 4 Gogeta",
+    "effect": "Reduces opponent's Ki. | -150 Ki",
+    "magnitude": "",
+    "trigger": "When a Charged Ki Blast hits",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Everyone, lend me your energy!",
+    "character": "Goku (GT)",
+    "effect": "Temporarily boosts strength of Ki Blast skills. | +10% | 15 seconds",
+    "magnitude": "+10%",
+    "trigger": "When using an Ultimate Attack",
+    "source": "Parallel Quest 92"
+  },
+  {
+    "name": "I never knew this world existed!",
+    "character": "Super Saiyan God Goku",
+    "effect": "Boosts the strength of all attacks based on how many allies are KO'ed. | 10% | Stacks up to 10 times",
+    "magnitude": "10%",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Parallel Quest 65"
+  },
+  {
+    "name": "Before creation comes ruin...",
+    "character": "God of Destruction Beerus",
+    "effect": "Boosts strength of Ki Blast Skills. | +20%",
+    "magnitude": "+20%",
+    "trigger": "30 seconds after the battle starts",
+    "source": "Parallel Quest 63"
+  },
+  {
+    "name": "I delivered Chiaotzu and Yamcha.",
+    "character": "Tien",
+    "effect": "Temporarily reduces damage taken for you and all allies. | -5% | 10 seconds",
+    "magnitude": "-5%",
+    "trigger": "When the battle starts",
+    "source": "Item Shop"
+  },
+  {
+    "name": "The gold represents the new me.",
+    "character": "Golden Frieza",
+    "effect": "Boosts normal Ki Blasts. | +20%",
+    "magnitude": "+20%",
+    "trigger": "While Golden",
+    "source": "Parallel Quest 74"
+  },
+  {
+    "name": "It's a bit of a long story...",
+    "character": "SSGSS Goku",
+    "effect": "Reduces opponent's Stamina. | -100 Stamina (Note: The description states that it boosts Stamina damage, but it's actually a fixed amount of a single bar of Stamina.)",
+    "magnitude": "",
+    "trigger": "When a charged Ki Blast hits",
+    "source": "Mixing Shop"
+  },
+  {
+    "name": "And don't come back again!",
+    "character": "SSGSS Vegeta",
+    "effect": "Temporarily boosts strength of all attacks. | +15% | 10 seconds Temporarily activates Ki auto-recovery. | +20% | 10 seconds",
+    "magnitude": "+15% +20%",
+    "trigger": "When an enemy is KO'ed",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I'm over 1,000 years old.",
+    "character": "Hit",
+    "effect": "Temporarily boosts Strike Skills. | +15% | 10 seconds",
+    "magnitude": "+15%",
+    "trigger": "When succeeding at a Just Guard",
+    "source": "NPC Gogoh"
+  },
+  {
+    "name": "Someone, satisfy me...",
+    "character": "Mira",
+    "effect": "Temporarily boosts strength of all attacks. | +20% | 5 seconds",
+    "magnitude": "+20%",
+    "trigger": "When a Heavy Smash hits",
+    "source": "Parallel Quest 97"
+  },
+  {
+    "name": "Revival of the Demon Realm is at hand",
+    "character": "Towa",
+    "effect": "Shortens revive time. | -15% || Restores all allies' and your Ki. | +30%",
+    "magnitude": "-15% +30%",
+    "trigger": "Always / When the battle starts",
+    "source": "Parallel Quest 97"
+  },
+  {
+    "name": "Time to go all out!",
+    "character": "Goku",
+    "effect": "Boosts melee normal attacks. | +10% Boosts Strike Skills. | +10%",
+    "magnitude": "+10%",
+    "trigger": "When Health is below 25%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Unleash your power! Do it!",
+    "character": "Goku",
+    "effect": "Boosts strength of Ki Blast Skill attacks. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When stamina is maxed out",
+    "source": "Item Shop"
+  },
+  {
+    "name": "This is a real Kamehameha!",
+    "character": "Super Saiyan 3 Goku",
+    "effect": "Temporarily boosts strength of Ki Blast skills. | +20% | 5 seconds",
+    "magnitude": "+20%",
+    "trigger": "When performing a Kamehameha Super Skill",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I hope you're reborn as someone good this time.",
+    "character": "Goku",
+    "effect": "Completely restores Ki. | +100%",
+    "magnitude": "+100%",
+    "trigger": "When an enemy is KO'ed",
+    "source": "Item Shop; Time Patrol Support Pack DLC"
+  },
+  {
+    "name": "You and the Earth shall be destroyed!",
+    "character": "Cell (Perfect)",
+    "effect": "Boosts strength of charged Ki Blasts. | +20% || Boosts strength of Ki Blast Skill attacks. | +15%",
+    "magnitude": "+20% +15%",
+    "trigger": "When ki is maxed out / When stamina is maxed out",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Turn into candy!",
+    "character": "Majin Buu",
+    "effect": "Restores ki. | +100 Ki Restores stamina. | +30 Stamina",
+    "magnitude": "",
+    "trigger": "When using Candy Beam",
+    "source": "Item Shop"
+  },
+  {
+    "name": "I'm an Earthling, and a proud Saiyan!",
+    "character": "SS4 Vegeta",
+    "effect": "Boosts Charged Ki Blasts. | +15% Boosts Ki Blast Skills. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When Health is below 25%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I'll crush the Universe with my bare hands!",
+    "character": "Golden Frieza",
+    "effect": "Boosts normal Ki Blasts. | +15% Boosts charged Ki Blasts. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When Ki is maxed out",
+    "source": "Item Shop"
+  },
+  {
+    "name": "This is amazing! YOU'RE amazing!",
+    "character": "Jaco",
+    "effect": "Boosts Capsule recovery speed. | +20%",
+    "magnitude": "+20%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "It's the \"Super Elite\"!",
+    "character": "Jaco",
+    "effect": "Restores Stamina. | +100 Stamina",
+    "magnitude": "",
+    "trigger": "When using Hero's Pose",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Very well, I shall return time.",
+    "character": "Whis",
+    "effect": "Restores Health. | +6%",
+    "magnitude": "+6%",
+    "trigger": "When using Just Guard",
+    "source": "Item Shop"
+  },
+  {
+    "name": "This pain will make me stronger!",
+    "character": "Goku Black",
+    "effect": "Boosts Strike Skill attacks. | +15% Boosts Ki Blast Supers. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When Health is below 25%",
+    "source": "ATK Up! Ki Auto-Recovery! Stamina Rec. SPD Down."
+  },
+  {
+    "name": "I will protect our world!",
+    "character": "Future Trunks",
+    "effect": "Boosts Ki restored. | +10% Boosts normal Ki Blasts. | +10% Boosts charged Ki Blasts. | +10%",
+    "magnitude": "+10%",
+    "trigger": "Always",
+    "source": "Future Trunks (DBS) exclusive"
+  },
+  {
+    "name": "I've been saving this! Kaioken!",
+    "character": "SSGSS Goku",
+    "effect": "Boosts amount of Ki restored. | +20% Boosts Stamina recovery speed. | +12% for Kaioken, +6% for Super Saiyan Blue Kaioken Boosts the strength of normal attacks. | +10%",
+    "magnitude": "+20% +12% +6% +10%",
+    "trigger": "When using Kaioken or Super Saiyan Blue Kaioken",
+    "source": "Parallel Quest 103"
+  },
+  {
+    "name": "Now you understand. Surrender.",
+    "character": "Hit",
+    "effect": "Extends time of guard break when opponent is knocked off balance. | +15% Reduces opponent's Ki. | -100 Ki",
+    "magnitude": "+15%",
+    "trigger": "When a Heavy Smash hits",
+    "source": "Parallel Quest 103"
+  },
+  {
+    "name": "I'll make you regret that!",
+    "character": "Cabba",
+    "effect": "Boosts normal attacks. | +20% Boosts strength of Strike Skills. | +10%",
+    "magnitude": "+20% +10%",
+    "trigger": "While Super Saiyan",
+    "source": "Parallel Quest 102"
+  },
+  {
+    "name": "This is not a weapon.",
+    "character": "Frost",
+    "effect": "Reduces opponent's Ki. | -200 Ki",
+    "magnitude": "",
+    "trigger": "When a Heavy Smash hits",
+    "source": "Parallel Quest 103"
+  },
+  {
+    "name": "Don't quit! Get up!",
+    "character": "Frost",
+    "effect": "Revives with 1 health bar. (Note: This is wrong; it's actually 1HP.) Temporarily nullifies damage from all attacks. | 10 seconds Temporarily boosts strength of Strike Skills. | +10 | 10 seconds",
+    "magnitude": "",
+    "trigger": "When KO'ed, one time only",
+    "source": "Parallel Quest 102"
+  },
+  {
+    "name": "You're Just Pieces in a Game",
+    "character": "God of Destruction Champa",
+    "effect": "Boosts strength of Strike Skills. | +20%",
+    "magnitude": "+20%",
+    "trigger": "30 seconds after the battle starts",
+    "source": "Parallel Quest 106"
+  },
+  {
+    "name": "Watch Your Tongue",
+    "character": "Vados",
+    "effect": "Restores Ki. | +60 Ki Restores Stamina. | +20 Stamina",
+    "magnitude": "",
+    "trigger": "When succeeding at a Just Guard",
+    "source": "Parallel Quest 106"
+  },
+  {
+    "name": "How Dare You...! That's My Bulma!",
+    "character": "Super Saiyan Vegeta",
+    "effect": "Boosts the strength of normal attacks based on how many allies are KO'ed. | +5 Reduces all damage taken. | -5% Both effects stack up to 10 times.",
+    "magnitude": "-5%",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Parallel Quest 104"
+  },
+  {
+    "name": "Buu Don't Wanna!",
+    "character": "Super Buu",
+    "effect": "Boosts Stamina recovery. | +30 Stamina",
+    "magnitude": "",
+    "trigger": "When Health is below 25%",
+    "source": "Parallel Quest 105"
+  },
+  {
+    "name": "Me...Protecting Some Pipsqueak",
+    "character": "Piccolo",
+    "effect": "Shortens revive time when reviving an ally. | -50% Increases time needed when being revived by an ally. | +5% Reduces damage taken from all attacks. | -5%",
+    "magnitude": "-50% +5% -5%",
+    "trigger": "Always",
+    "source": "Parallel Quest 105"
+  },
+  {
+    "name": "I like you better when you're mad!",
+    "character": "Goku Black (Super Saiyan Rose)",
+    "effect": "Shortens time of guard break. | -20% Restores Ki. | +50 Ki",
+    "magnitude": "-20%",
+    "trigger": "When guard is broken",
+    "source": "Parallel Quest 109"
+  },
+  {
+    "name": "I really do love being immortal.",
+    "character": "Zamasu",
+    "effect": "Activates automatic revival gauge recovery. | +40% || Reduces Health restored. | -30%",
+    "magnitude": "+40% -30%",
+    "trigger": "When KO'ed / When resurrected",
+    "source": "Parallel Quest 109"
+  },
+  {
+    "name": "Now, give your father a message for me.",
+    "character": "Bojack",
+    "effect": "Boosts normal attacks. | +20%",
+    "magnitude": "+20%",
+    "trigger": "90 seconds after the battle starts",
+    "source": "Parallel Quest 108"
+  },
+  {
+    "name": "You can't win...",
+    "character": "Gohan (Adult)",
+    "effect": "Temporarily boosts all attacks. | +15% | 30 seconds Temporarily boosts stamina recovery speed. | +20% | 30 seconds",
+    "magnitude": "+15% +20%",
+    "trigger": "Once only when using Potential Unleashed",
+    "source": "Parallel Quest 107"
+  },
+  {
+    "name": "Eehee hee hee heee!",
+    "character": "Kid Buu",
+    "effect": "Boosts normal attacks. | +20% Reduces damage taken from all attacks. | -25% Activates Ki Auto-Recovery Mode. | +20%",
+    "magnitude": "+20% -25%",
+    "trigger": "While Purified",
+    "source": "Parallel Quest 108"
+  },
+  {
+    "name": "Sorry. You were way open there.",
+    "character": "SSGSS Vegito",
+    "effect": "Extends time of guard break when Heavy Smash hits. | +10% Temporarily activates Ki Auto-Recovery. | +40% | 10 seconds",
+    "magnitude": "+10% +40%",
+    "trigger": "When a Heavy Smash hits",
+    "source": "Parallel Quest 112"
+  },
+  {
+    "name": "I shall show you my great godly might!",
+    "character": "Fused Zamasu",
+    "effect": "Temporarily prevents Ki from depleting. | 15 seconds Temporarily seals Awoken Skills. | 15 seconds",
+    "magnitude": "",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 110"
+  },
+  {
+    "name": "I ain't losin'! Here's my full power!",
+    "character": "SSGSS Goku",
+    "effect": "Temporarily boosts strength of Ki Blast attacks. | +20% | 10 seconds",
+    "magnitude": "+20%",
+    "trigger": "When using a Kamehameha-type Ultimate Attack",
+    "source": "Parallel Quest 112"
+  },
+  {
+    "name": "I'm never going to forgive him!",
+    "character": "SSGSS Vegeta",
+    "effect": "Fully restores Ki.",
+    "magnitude": "",
+    "trigger": "Once only when health is below 50%",
+    "source": "Parallel Quest 112"
+  },
+  {
+    "name": "I feel it... Everyone, lend me your power!",
+    "character": "Future Trunks",
+    "effect": "Temporarily boots strength of Strike Skills. | +20% | 15 seconds Temporarily reduces damage taken. | -20% | 15 seconds",
+    "magnitude": "+20% -20%",
+    "trigger": "When using Sword of Hope",
+    "source": "Parallel Quest 111"
+  },
+  {
+    "name": "This fight is only just beginning!",
+    "character": "Trunks (Kid)",
+    "effect": "Temporarily boosts strength of Ki Blast attacks. | 15% | 20 seconds Temporarily boosts Stamina recovery speed. | +30% | 20 seconds",
+    "magnitude": "15% +30%",
+    "trigger": "Once only when Health is below 50%",
+    "source": "Parallel Quest 110"
+  },
+  {
+    "name": "I'm stronger than ever now!",
+    "character": "Majin Buu (Gohan Absorbed)",
+    "effect": "Boosts Stamina recovery speed. | +10% || Temporarily activates Ki Auto-Recovery Mode | +20%",
+    "magnitude": "+10% +20%",
+    "trigger": "When Ki is maxed out / When Stamina is maxed out",
+    "source": "Parallel Quest 113"
+  },
+  {
+    "name": "The real fight starts now!",
+    "character": "Dabura",
+    "effect": "Temporarily boosts strength of Ki Blast skills. | +15% | 10 seconds",
+    "magnitude": "+15%",
+    "trigger": "When using an Afterimage Attack",
+    "source": "Parallel Quest 114"
+  },
+  {
+    "name": "Looks like you're done!",
+    "character": "Android 13",
+    "effect": "Temporarily boosts normal attacks. | +20% | 30 seconds",
+    "magnitude": "+20%",
+    "trigger": "When using Data Input",
+    "source": "Parallel Quest 115"
+  },
+  {
+    "name": "Earth is in your hands now!",
+    "character": "Tapion",
+    "effect": "Activates Health Auto-Recovery Mode for all allies and you. | +0.6% per second Reduces damage taken for you and all allies. | -5%",
+    "magnitude": "+0.6% -5%",
+    "trigger": "When using Hero's Flute",
+    "source": "Parallel Quest 116; (Dropped by Frieza)"
+  },
+  {
+    "name": "Get serious, would you?",
+    "character": "Vegito",
+    "effect": "Boosts opponent Stamina depleted when succeeding. | -10 Stamina Boosts Ki Blast-based skills. | +10% | 10 seconds",
+    "magnitude": "+10%",
+    "trigger": "On a successful Just Guard",
+    "source": "Parallel Quest 117"
+  },
+  {
+    "name": "I'll make good use of you!",
+    "character": "Babidi",
+    "effect": "Boosts all attacks. | +20% Reduces Stamina recovery speed. | -40% Reduces Ki recovery speed. | -40%",
+    "magnitude": "+20% -40%",
+    "trigger": "60 seconds after the battle starts",
+    "source": "Parallel Quest 113"
+  },
+  {
+    "name": "I'm thinking of becoming a GodTuber.",
+    "character": "Gowasu",
+    "effect": "Temporarily boosts all attacks. | +20% | 20 seconds Temporarily boosts movement speed. | +20% | 20 seconds",
+    "magnitude": "+20%",
+    "trigger": "When guard is broken",
+    "source": "Mentor Zamasu Initiation Test"
+  },
+  {
+    "name": "If I don't do it, who will?",
+    "character": "Goku",
+    "effect": "Temporarily boosts strength of Strike Skills. | +30% | 10 seconds",
+    "magnitude": "+30%",
+    "trigger": "Once, when using Dragon Fist",
+    "source": "Parallel Quest 116"
+  },
+  {
+    "name": "For beauty! For elegance! For love!",
+    "character": "Ribrianne",
+    "effect": "Temporarily boosts Ki Blast-based skills. | +20% | 30 seconds",
+    "magnitude": "+20%",
+    "trigger": "Once only when using an Evasive Skill",
+    "source": "Parallel Quest 122"
+  },
+  {
+    "name": "I hate what I've become!",
+    "character": "Kale",
+    "effect": "Temporarily lowers all abilities.* | -15% | 30 seconds *All attack damage and speed. || All lowered abilities return to normal. Boosts strength of all attacks. | +15%",
+    "magnitude": "-15% +15%",
+    "trigger": "When the battle begins / 30 seconds after the battle starts",
+    "source": "Parallel Quest 118"
+  },
+  {
+    "name": "This Super Saiyan 2 is crazy strong!",
+    "character": "Caulifla",
+    "effect": "Boosts amount of Ki restored. | +20% Boosts normal attacks. | +10%",
+    "magnitude": "+20% +10%",
+    "trigger": "While Super Saiyan 2 or Super Vegeta 2",
+    "source": "Parallel Quest 122"
+  },
+  {
+    "name": "Hmph! For justice!",
+    "character": "Toppo",
+    "effect": "Temporarily boosts normal attacks. | +20% | 30 seconds",
+    "magnitude": "+20%",
+    "trigger": "Once, when a Super Attack hits or is blocked",
+    "source": "Parallel Quest 120"
+  },
+  {
+    "name": "This heat...will be your downfall!",
+    "character": "Jiren",
+    "effect": "Boosts amount of Ki restored upon success. | +100 Ki",
+    "magnitude": "",
+    "trigger": "When succeeding at a Just Guard",
+    "source": "Parallel Quest 120"
+  },
+  {
+    "name": "Time to get serious, I guess.",
+    "character": "Android 17 (DB Super)",
+    "effect": "All skills become unusable. || Boosts movement speed. | +20% Boosts strength of all attacks. | +25%",
+    "magnitude": "+20% +25%",
+    "trigger": "When health is above 75% / When health is below 75%",
+    "source": "Parallel Quest 119"
+  },
+  {
+    "name": "Now we're even.",
+    "character": "Frieza (Final Form)",
+    "effect": "Shortens revive time. | -50% || Restores 50% of all allies' and your Ki.",
+    "magnitude": "-50% 50%",
+    "trigger": "Always / Once only when an ally revives",
+    "source": "Parallel Quest 118"
+  },
+  {
+    "name": "Ultra Instinct!",
+    "character": "---",
+    "effect": "Boosts all attacks. | +20% Reduces damage taken from all attacks. | -20% Boosts movement speed. | +20% Boosts amount of Ki restored. | +20% Boosts stamina recovery speed. | +40%",
+    "magnitude": "+20% -20% +40%",
+    "trigger": "When health is below 50%",
+    "source": "Goku (Ultra Instinct) exclusive"
+  },
+  {
+    "name": "Right, then... Let's begin the experiment!",
+    "character": "Fu",
+    "effect": "Activates Ki Auto-Recovery Mode. | +20% Boosts amount of Ki restored. | +20% Boosts Ki Blast-based skills. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When health is above 75%",
+    "source": "Parallel Quest 121"
+  },
+  {
+    "name": "Alright! Let's go wreck some faces!",
+    "character": "Kefla (Super Saiyan)",
+    "effect": "Boosts normal melee attacks and Strike Skills. | +5% | Stacks up to 4 times || Boosts normal Ki Blasts and Ki Blast-based skills. | +5% | Stacks up to 4 times",
+    "magnitude": "+5%",
+    "trigger": "When a charged attack hits / When a Charged Ki Blast hits",
+    "source": "Parallel Quest 126"
+  },
+  {
+    "name": "Don't think I'm the same as before!",
+    "character": "Super Baby 2",
+    "effect": "Temporarily reduces damage taken. | -20% | 10 seconds || Reduces damage taken from all attacks. | -15%",
+    "magnitude": "-20% -15%",
+    "trigger": "Once only when health is below 25% / When health is below 25%",
+    "source": "Parallel Quest 124"
+  },
+  {
+    "name": "Leave the rest to me!",
+    "character": "SSGSS Gogeta",
+    "effect": "Restores all Ki. Temporarily activates Ki Auto-Recovery Mode. | +10% | 30 seconds",
+    "magnitude": "+10%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 131"
+  },
+  {
+    "name": "GAAAGH!",
+    "character": "Broly (Full Power Super Saiyan)",
+    "effect": "Shortens time of guard break. | -25%",
+    "magnitude": "-25%",
+    "trigger": "When guard is broken",
+    "source": "Parallel Quest 128"
+  },
+  {
+    "name": "You'd better survive, you got that?!",
+    "character": "Bardock",
+    "effect": "Temporarily activates Health Auto-Recovery Mode for all allies and you. | +1.8% per second | 30 seconds",
+    "magnitude": "+1.8%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 131"
+  },
+  {
+    "name": "Hey, you think you could fight a little quieter?!",
+    "character": "Beerus",
+    "effect": "Reduces everyone's Ki except yours. | -400 Ki Boosts the strength of all allies' and your normal attacks. | +10% Boosts the strength of all allies' and your normal Ki Blasts. | +10%",
+    "magnitude": "+10%",
+    "trigger": "Once only when hit with an Ultimate Attack",
+    "source": "Parallel Quest 129"
+  },
+  {
+    "name": "Hmph. I'm off to take a nap.",
+    "character": "Beerus",
+    "effect": "Deals sleep damage to self. Temporarily reduces all damage taken. | -15% | 30 seconds",
+    "magnitude": "-15%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 130"
+  },
+  {
+    "name": "I've waited an unbelievably long time for this...",
+    "character": "Paragus",
+    "effect": "Restores Ki. | +300 Ki Temporarily boosts strength of all attacks. | +20% | 30 seconds",
+    "magnitude": "+20%",
+    "trigger": "150 seconds after the battle begins",
+    "source": "Parallel Quest 128"
+  },
+  {
+    "name": "Th-Thanks...",
+    "character": "Broly",
+    "effect": "Restores all allies' health. | +6% Restores all allies' Ki. | +200 Ki",
+    "magnitude": "+6%",
+    "trigger": "Once only when revived",
+    "source": "Parallel Quest 130"
+  },
+  {
+    "name": "Hey, you! You ready for me?!",
+    "character": "Goku",
+    "effect": "Temporarily forces all enemies to target you. | 30 seconds Temporarily boosts the strength of all attacks. | +10% | 30 seconds Temporarily reduces all damage taken. | -15% | 30 seconds",
+    "magnitude": "+10% -15%",
+    "trigger": "30 seconds after the battle begins",
+    "source": "Parallel Quest 130"
+  },
+  {
+    "name": "Your father has been killed!",
+    "character": "Frieza (Final Form)",
+    "effect": "Temporarily boosts the strength of all allies' and your attacks. | +10% | 15 seconds",
+    "magnitude": "+10%",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Parallel Quest 128"
+  },
+  {
+    "name": "Heh heh! Now THIS is real power!",
+    "character": "Veku",
+    "effect": "Temporarily lowers strength of all attacks. | -10% | 30 seconds Temporarily lowers movement speed. | -10% | 30 seconds || Temporarily boosts strength of all attacks. | -10% | 30 seconds Temporarily boosts movement speed. | -10% | 30 seconds",
+    "magnitude": "-10%",
+    "trigger": "When the battle begins / A bit of time after the battle begins",
+    "source": "Parallel Quest 129"
+  },
+  {
+    "name": "I can't have you dying on me!",
+    "character": "Chirai",
+    "effect": "Temporarily boosts movement speed. | +15% | 10 seconds Temporarily shortens revive time. | -50% | 10 seconds",
+    "magnitude": "+15% -50%",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Parallel Quest 132"
+  },
+  {
+    "name": "Whoa, it's freezing here!",
+    "character": "Goku",
+    "effect": "Deals ice damage to self. Temporarily boosts strength of all attacks. | +15% | 30 seconds",
+    "magnitude": "+15%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 132"
+  },
+  {
+    "name": "This is no time to mess around...",
+    "character": "Vegeta",
+    "effect": "Temporarily prevents Ki from depleting. | 15 seconds Cures status ailments.",
+    "magnitude": "",
+    "trigger": "30 seconds after the battle begins",
+    "source": "Parallel Quest 132"
+  },
+  {
+    "name": "Don't think I'm gonna show you any gratitude!",
+    "character": "Android 18",
+    "effect": "Restores all allies' stamina. | +150 Stamina",
+    "magnitude": "",
+    "trigger": "Once only when revived",
+    "source": "Parallel Quest 129"
+  },
+  {
+    "name": "Shall we pick up where we left off?",
+    "character": "Videl",
+    "effect": "Restores all Ki.",
+    "magnitude": "",
+    "trigger": "Once only when revived",
+    "source": "Parallel Quest 131"
+  },
+  {
+    "name": "Time to show you how hard I've been training!",
+    "character": "Krillin",
+    "effect": "Boosts Scatter Kamehameha. | +20% Temporarily boosts normal attacks. | +15% | 30 seconds",
+    "magnitude": "+20% +15%",
+    "trigger": "When using Scatter Kamehameha",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Finally, a worthy opponent!",
+    "character": "Yamcha",
+    "effect": "Boosts Wolf Fang Fist or Neo Wolf Fang Fist. | +20% Activates Ki Auto-Recovery Mode. | +100%",
+    "magnitude": "+20% +100%",
+    "trigger": "When using Wolf Fang Fist or Neo Wolf Fang Fist",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Volleyball Fist! Here goes!",
+    "character": "Tien",
+    "effect": "Boosts Volleyball Fist. | +20% || Restores Ki. | +100 Ki",
+    "magnitude": "+20%",
+    "trigger": "When using Volleyball Fist / When Volleyball Fist hits or is blocked",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Sorry for the wait. You ready?",
+    "character": "Piccolo",
+    "effect": "Boosts Special Beam Cannon. | +20% || Boosts Ki Blast-based moves. | +5%",
+    "magnitude": "+20% +5%",
+    "trigger": "When using Special Beam Cannon / 30 seconds after the battle starts",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "AAAAGH! MASENKO!",
+    "character": "Gohan (Kid)",
+    "effect": "Boosts Masenko. | +20% || Temporarily boosts Strike Skills. | +15% | 30 seconds",
+    "magnitude": "+20% +15%",
+    "trigger": "When using Masenko",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "You give our people a bad name!",
+    "character": "Raditz",
+    "effect": "Boosts Double Sunday. | +20% || Boosts normal attacks. | +5% | Stacks up to 6 times",
+    "magnitude": "+20% +5%",
+    "trigger": "When using Double Sunday / When Double Sunday hits or is blocked",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "That's one down!",
+    "character": "Nappa",
+    "effect": "Boosts Arm Crash. | +20% || Reduces opponent's Ki. | -200 Ki",
+    "magnitude": "+20%",
+    "trigger": "When using Arm Crash / When Arm Crash hits or is blocked",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "You and this entire planet are as good as space dust!",
+    "character": "Vegeta",
+    "effect": "Boosts Galick Gun or Earth Splitting Galick Gun. | +20% || Boosts Ki Blast-based moves. | +5% | Stacks up to 6 times",
+    "magnitude": "+20% +5%",
+    "trigger": "When using Galick Gun or Earth Splitting Galick Gun",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "All together now! The Ginyu Force!",
+    "character": "Ginyu",
+    "effect": "Restores Ki. | +50 Ki Restores Stamina. | +50 Stamina",
+    "magnitude": "",
+    "trigger": "When using a pose",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Looks like I got a little carried away! Heh heh!",
+    "character": "Master Roshi",
+    "effect": "Boosts Kamehameha. | +20% || Boosts Strike Skills. | +5% | Stacks up to 6 times",
+    "magnitude": "+20% +5%",
+    "trigger": "When using Kamehameha",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Try dodging this! Cross Arm Dive!",
+    "character": "Nam",
+    "effect": "Temporarily boosts normal attacks. | +20% Temporarily boosts Strike Skills. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When using Cross Arm Dive",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Dodon Ray!",
+    "character": "Tao Pai Pai",
+    "effect": "Restores Ki. | +50 Ki || Temporarily boosts normal attacks. | +15% | 30 seconds",
+    "magnitude": "+15%",
+    "trigger": "When using Dodon Ray / When Dodon Ray hits or is blocked",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Now then, it's time to dole out some vengeance...",
+    "character": "Golden Frieza",
+    "effect": "Activates Ki Auto-Recovery Mode. | +100% || Restores Ki. | +400 Ki",
+    "magnitude": "+100%",
+    "trigger": "When using Emperor's Death Beam / When the battle begins",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "HAAAAA!",
+    "character": "Vegeta",
+    "effect": "Activates Ki Auto-Recovery Mode. | +75% || Temporarily boosts Strike Skills. | +10% | 30 seconds Temporarily boosts Ki Blast-based skills. | +10% | 30 seconds",
+    "magnitude": "+75% +10%",
+    "trigger": "When using charge skills",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I said don't go easy on me!",
+    "character": "Super Saiyan 2 Gohan (Teen)",
+    "effect": "Boosts Ultimate Attacks. | +25% Gradually drains Ki. | -40%",
+    "magnitude": "+25% -40%",
+    "trigger": "When using an Ultimate Attack",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "You irritating little pests!",
+    "character": "Frieza (1st Form)",
+    "effect": "Boosts Super Attacks. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When using a Super Attack",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I-I'm sorry!",
+    "character": "Hercule",
+    "effect": "Restores Stamina. | +300 Stamina || Restores Stamina. | +100 Stamina",
+    "magnitude": "",
+    "trigger": "Once only when using an Evasive Skill / When using Miracle Kneel",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Behind that one, that one, and that one!",
+    "character": "Kid Goku",
+    "effect": "Temporarily boosts Strike Skills. | +15% | 10 seconds",
+    "magnitude": "+15%",
+    "trigger": "When using an Afterimage Attack",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "As quiet as the sky... and faster than lightning.",
+    "character": "Kid Goku",
+    "effect": "Boosts normal attacks. | +15% Boosts movement speed. | +10%",
+    "magnitude": "+15% +10%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Time for a little nap!",
+    "character": "Majin Buu",
+    "effect": "Deals sleep damage to self. || Activates Ki Auto-Recovery Mode. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When the battle begins / Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I'm going to defeat you!",
+    "character": "Bardock",
+    "effect": "Boosts normal attacks. | +10% Boosts Ki Blast-based moves. | +10%",
+    "magnitude": "+10%",
+    "trigger": "When using an Awoken Skill",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Lend me your power!",
+    "character": "Tarble",
+    "effect": "Boosts the strength of all allies' and your attacks. | +5%",
+    "magnitude": "+5%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Ruler of the wind and sky, Oceanus Shenron!",
+    "character": "Oceanus Shenron",
+    "effect": "Reduces damage taken. | -15%",
+    "magnitude": "-15%",
+    "trigger": "When health is above 50%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Don't tell me you think you can beat me!",
+    "character": "Turles",
+    "effect": "Boosts all attacks. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When using a Reinforcement Skill",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Time to show you my true power.",
+    "character": "Lord Slug",
+    "effect": "Restores Health. | +12% Boosts normal attacks. | +5%",
+    "magnitude": "+12% +5%",
+    "trigger": "Once only when health is below 50%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "You and this planet are history!",
+    "character": "Cooler (Final Form)",
+    "effect": "Temporarily boosts Ki Blast-based skills. | +20% | 30 seconds",
+    "magnitude": "+20%",
+    "trigger": "Once only when using an Ultimate Attack",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Time to get rid of the last little bit of trash...",
+    "character": "Salza",
+    "effect": "Boosts Ki Blast-based skills based on how many enemies you've KO'ed. | +5% | Stacks up to 10 times",
+    "magnitude": "+5%",
+    "trigger": "When an enemy is KO'ed",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I will consume all of your life energy!",
+    "character": "Metal Cooler",
+    "effect": "Reduces opponent's Ki. | -100 Ki Restores your Ki. | +50 Ki",
+    "magnitude": "",
+    "trigger": "When a Charged Ki Blast hits",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "You honestly thought you could beat me?!",
+    "character": "Broly",
+    "effect": "Boosts all attacks. | +20% Boosts amount of Ki restored. | +20%",
+    "magnitude": "+20%",
+    "trigger": "When health is above 75%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Enjoy watching the bloodbath!",
+    "character": "Bojack",
+    "effect": "Boosts all attacks. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When health is above 50%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Zudodoeyaahh!",
+    "character": "Kid Goku",
+    "effect": "Boosts throws. | +100%",
+    "magnitude": "+100%",
+    "trigger": "When using a throw",
+    "source": "DBS Broly Online Raid"
+  },
+  {
+    "name": "Power Pole, extend!",
+    "character": "Kid Goku",
+    "effect": "Boosts Power Pole attacks. | +20% || Reduces opponent's Ki. | -200 Ki",
+    "magnitude": "+20%",
+    "trigger": "When using Power Pole / When Power Pole hits or is blocked",
+    "source": "DBS Broly Online Raid"
+  },
+  {
+    "name": "Let's see you handle THIS kind of power!",
+    "character": "Great Ape",
+    "effect": "Boosts strength of all attacks. | +15% Activates Stamina auto-recovery. | +15% (Note: There's an error in the in-game description; it says it's Ki auto-recovery, when it's actually Stamina.)",
+    "magnitude": "+15%",
+    "trigger": "While Giant",
+    "source": "Great Ape Baby Lite Online Raid"
+  },
+  {
+    "name": "Power! A lotta power! It's great!",
+    "character": "Krillin",
+    "effect": "Increases maximum Ki. | +50% Increases maximum stamina. | +50%",
+    "magnitude": "+50%",
+    "trigger": "Always",
+    "source": "Parallel Quest 134"
+  },
+  {
+    "name": "Here it comes!",
+    "character": "Rozie",
+    "effect": "Boosts normal attacks. | +10% Boosts normal Ki Blasts. | +10% Both effects stack up to 3 times.",
+    "magnitude": "+10%",
+    "trigger": "When a charged Ki Blast hits",
+    "source": "Parallel Quest 133"
+  },
+  {
+    "name": "I got my claws in you, and fangs too!",
+    "character": "Kakunsa",
+    "effect": "Boosts Strike Skills. | +15% Boosts movement speed. | +10% Both effects stack up to 2 times.",
+    "magnitude": "+15% +10%",
+    "trigger": "When a charged attack hits",
+    "source": "Parallel Quest 133"
+  },
+  {
+    "name": "Your time in this fight ends now!",
+    "character": "Jimizu",
+    "effect": "Restores Ki. | +100 Ki",
+    "magnitude": "",
+    "trigger": "When using Instant Transmission",
+    "source": "Saibaman and Great Ape Baby Lite Online Raids"
+  },
+  {
+    "name": "That heat... I'll have to match it.",
+    "character": "Jiren",
+    "effect": "Boosts all attacks. | +15% Reduces damage taken from all attacks. | -10% Boosts movement speed. | +10% Boosts amount of Ki restored. | +10% Boosts stamina recovery speed. | +10%",
+    "magnitude": "+15% -10% +10%",
+    "trigger": "Once only when hit with an Ultimate Attack",
+    "source": "Parallel Quest 137"
+  },
+  {
+    "name": "Kind of human-like, don't you think?",
+    "character": "Android 17",
+    "effect": "Temporarily reduces damage taken for you and all allies. | -20% | 10 seconds",
+    "magnitude": "-20%",
+    "trigger": "When using Energy Field",
+    "source": "Super 17 Online Raid"
+  },
+  {
+    "name": "Justice is nothing to me now.",
+    "character": "Toppo",
+    "effect": "Boosts strength of all attacks. | +20% Reduces damage taken from all attacks. | -15% Boosts Stamina recovery speed. | +10% Seals guard.",
+    "magnitude": "+20% -15% +10%",
+    "trigger": "When health is below 50%",
+    "source": "Parallel Quest 136"
+  },
+  {
+    "name": "That won't work on me!",
+    "character": "Ribrianne",
+    "effect": "Temporarily reduces damage from all attacks. | -50% | 10 seconds (Note: The in-game description claims it's a 20% reduction, but the correct value registered in the game's data files is the one described here.)",
+    "magnitude": "-50% 20%",
+    "trigger": "Once only when hit with an Ultimate Attack",
+    "source": "Parallel Quest 135"
+  },
+  {
+    "name": "This is everything I've got!",
+    "character": "SSGSS Vegeta (Evolved)",
+    "effect": "Temporarily activates Ki auto-recovery. | +60% | 30 seconds",
+    "magnitude": "+60%",
+    "trigger": "Once only when using Super Saiyan God Super Saiyan (Evolved)",
+    "source": "Parallel Quest 137"
+  },
+  {
+    "name": "This is everything I've got!",
+    "character": "SSGSS Vegeta (Evolved)",
+    "effect": "Temporarily activates Ki Auto-Recovery Mode. | +50% | 30 seconds",
+    "magnitude": "+50%",
+    "trigger": "When the battle begins",
+    "source": "SSGSSE Vegeta exclusive"
+  },
+  {
+    "name": "Pathetic",
+    "character": "Vegeta (Super Saiyan God)",
+    "effect": "Boosts Strike Skills. | +10% Boosts Ki Blast-based skills. | +10% Boosts amount of Ki restored. | +10% All effects stack up to 3 times.",
+    "magnitude": "+10%",
+    "trigger": "When Blazing Attack hits or is blocked",
+    "source": "Parallel Quest 136"
+  },
+  {
+    "name": "I'm not gonna die until I defeat you!",
+    "character": "Majuub",
+    "effect": "Revives with 1 health bar. (Note: It's actually 1HP.) Temporarily nullifies damage from all attacks. | 10 seconds Temporarily boosts normal attacks. | +15% | 10 seconds",
+    "magnitude": "+15%",
+    "trigger": "Once only when KO'ed",
+    "source": "Parallel Quest 138"
+  },
+  {
+    "name": "D-Don't talk bad about my family!",
+    "character": "Uub (Kid)",
+    "effect": "Boosts normal melee attacks. | +10% Boosts Strike Skills. | +10% || Boosts normal melee attacks. | +15% Boosts Strike Skills. | +15%",
+    "magnitude": "+10% +15%",
+    "trigger": "When Health is below 50% / When Health is below 25%",
+    "source": "Parallel Quest 141"
+  },
+  {
+    "name": "I don't want them to get hurt!",
+    "character": "Android 21",
+    "effect": "Temporarily reduces damage from all attacks. | -10% | 40 seconds Temporarily boosts stamina recovery speed. | +10% | 40 seconds || Boosts Strike and Ki Blast Skills. | +15% Boosts amount of Ki restored. | +20% (Note: The in-game description claims it's a 10% boost for both, but the correct values registered in the game's data files are the ones described here.)",
+    "magnitude": "-10% +10% +15% +20% 10%",
+    "trigger": "When the battle begins / 40 seconds after the battle begins",
+    "source": "Parallel Quest 142"
+  },
+  {
+    "name": "Now then, time for another delightful hunt!",
+    "character": "Android 21",
+    "effect": "Reduces stamina of all enemies. | -15% Temporarily lowers strength of all enemy attacks. | -10% | 30 seconds || Reduces Ki of all enemies. | -50% Temporarily increases damage taken by all enemies. | +10% | 30 seconds (Note: The description claims it's enemy damage that gets boosted, but it's the damage they take instead.)",
+    "magnitude": "-15% -10% -50% +10%",
+    "trigger": "When the battle begins / 30 seconds after the battle begins",
+    "source": "Parallel Quest 140"
+  },
+  {
+    "name": "I just flew around the whole world!",
+    "character": "Pan (Kid)",
+    "effect": "Boosts movement speed. | +10% Boosts stamina recovery speed. | +5%",
+    "magnitude": "+10% +5%",
+    "trigger": "Always",
+    "source": "Parallel Quest 138"
+  },
+  {
+    "name": "Kicking a Shadow Dragon in the head is not a wise thing to do!",
+    "character": "Haze Shenron",
+    "effect": "Reduces damage from all attacks. | -5% Reduces stamina damage from all attacks. | -5% || Reduces damage taken from all attacks. | -30%",
+    "magnitude": "-5% -30%",
+    "trigger": "Always / When health is below 10%",
+    "source": "Bojack Lite Online Raid"
+  },
+  {
+    "name": "Come to me, electric slime!",
+    "character": "Rage Shenron",
+    "effect": "Reduces damage taken from attacks. | -10% Reduces movement speed. | -10% || Temporarily reduces damage taken from attacks. | -15% | 30 seconds Temporarily boosts Ki Blast attacks. | +15% (Note: The description claims it activates when hit by a Ki Blast Ultimate, but any Ultimate activates it.)",
+    "magnitude": "-10% -15% +15%",
+    "trigger": "Always / Only once when hit by any Ultimate Attack",
+    "source": "Great Ape Baby Lite Online Raid"
+  },
+  {
+    "name": "Don't you realize I lost on purpose?",
+    "character": "Naturon Shenron",
+    "effect": "Activates automatic revival gauge recovery. || Temporarily boosts speed and all damage dealt | +15% | 22 seconds Recovers Ki. | +300 Ki",
+    "magnitude": "+15%",
+    "trigger": "Once only when KO'ed / Once only when revived",
+    "source": "Vegeta (Prince of Destruction) Online Raid"
+  },
+  {
+    "name": "HERCULE! HERCULE!",
+    "character": "Audience Members",
+    "effect": "Boosts the strength of all allies' and your attacks. | +5% | Stacks up to 10 times",
+    "magnitude": "+5%",
+    "trigger": "When an ally KO's an enemy",
+    "source": "Hercule Online Raid"
+  },
+  {
+    "name": "Let's make this the ultimate final battle.",
+    "character": "Super Saiyan 4 Goku",
+    "effect": "Boosts all allies' and your Strike Skills. | +25 Boosts all allies' and your Ki Blast Skills. | +25 Boosts all enemies' Strike Skills. | +25 Boosts all enemies' Ki Blast Skills. | +25",
+    "magnitude": "",
+    "trigger": "60 seconds after the battle begins",
+    "source": "Masked Saiyan Online Raid"
+  },
+  {
+    "name": "This oughta make things interesting.",
+    "character": "Broly",
+    "effect": "Boosts damage of all attacks. | +10% | Stacks up to 10 times",
+    "magnitude": "+10%",
+    "trigger": "When an opponent activates a Reinforcement Skill",
+    "source": "Parallel Quest 141"
+  },
+  {
+    "name": "My underhanded techniques are my most effective ones.",
+    "character": "Frost",
+    "effect": "Boosts strength of all attacks against poisoned opponents. | +10% || Poisons the opponent.",
+    "magnitude": "+10%",
+    "trigger": "Always / When a charged attack hits",
+    "source": "Beerus Lite Online Raid"
+  },
+  {
+    "name": "This thing carries hopes of everyone on Earth!",
+    "character": "Goku (GT)",
+    "effect": "Temporarily boosts Ki Blast attacks. | +15% | 15 seconds || Activates Health Auto-Recovery Mode. | 1.2% HP per second",
+    "magnitude": "+15% 1.2%",
+    "trigger": "When using Super Spirit Bomb / During Super Spirit Bomb",
+    "source": "Parallel Quest 140"
+  },
+  {
+    "name": "Thank you, Dragon Balls!",
+    "character": "Goku",
+    "effect": "Recovers Health. | +20% HP Recovers Ki. | +500 Ki Recovers stamina. | +500 Stamina",
+    "magnitude": "+20%",
+    "trigger": "Once only when using an Ultimate Attack",
+    "source": "Hidden Quest: \"Putting Forth All We've Got!\""
+  },
+  {
+    "name": "Let's make this interesting!",
+    "character": "Supreme Kai of Time",
+    "effect": "Activates Ki Auto-Recovery Mode for all allies and you. | +10%",
+    "magnitude": "+10%",
+    "trigger": "When using charge skills",
+    "source": "Conton City Tournament"
+  },
+  {
+    "name": "Who the hell're you bastards?!",
+    "character": "Launch",
+    "effect": "Restores Ki. | +400 Ki Temporarily boosts strength of Ki Blast skills. | +25% | 60 seconds || Removes 25% boost to strength of Ki Blast skills. Deals sleep damage to self.",
+    "magnitude": "+25% 25%",
+    "trigger": "When the battle begins / 60 seconds after the battle starts",
+    "source": "Conton City Tournament"
+  },
+  {
+    "name": "Please, you gotta believe me!",
+    "character": "Raditz",
+    "effect": "Temporarily weakens strength of all opponent attacks. | -50% | 10 seconds Temporarily reduces opponent movement speed. | -50% | 10 seconds",
+    "magnitude": "-50%",
+    "trigger": "Once only when guard is broken",
+    "source": "Conton City Tournament"
+  },
+  {
+    "name": "You fool! Why are you laughing?",
+    "character": "Cell (Perfect)",
+    "effect": "Temporarily activates Health Auto-Recovery Mode. | +3% HP (approximately) per second | 3 seconds",
+    "magnitude": "+3%",
+    "trigger": "Once only when hit with an Ultimate Attack and you have stamina",
+    "source": "Supervillain Perfect Cell (Full Power) Online Raid"
+  },
+  {
+    "name": "Buu's reached full power!",
+    "character": "Babidi",
+    "effect": "Reduces Ki recovery speed. | -20% (Note: In-game description claims it's 10%, game files present 20% value.) || Boosts strength of all attacks. | +30%",
+    "magnitude": "-20% 10% 20% +30%",
+    "trigger": "Always / When Ki is maxed out",
+    "source": "Hit Online Raid"
+  },
+  {
+    "name": "Not on my watch!",
+    "character": "Hercule",
+    "effect": "Temporarily boosts the strength of all attacks. | +30% | 30 seconds Temporarily increases damage taken from all attacks. | +30% | 30 seconds",
+    "magnitude": "+30%",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Hercule Online Raid"
+  },
+  {
+    "name": "Over here, you idiot...",
+    "character": "Gohan (Adult)",
+    "effect": "Temporarily increases stamina recovery speed. | +20% | 10 seconds Temporarily boosts strength of all attacks. | +25% | 10 seconds",
+    "magnitude": "+20% +25%",
+    "trigger": "When using Z-Vanish during an attack",
+    "source": "Masked Saiyan Online Raid"
+  },
+  {
+    "name": "Bye-bye, universe!",
+    "character": "Zen-Oh",
+    "effect": "Activates health auto-reduction for all allies. | 0.5% HP (approximately) per second || Deactivates health auto-reduction for all allies.",
+    "magnitude": "0.5%",
+    "trigger": "When health is below 25% / When you are KO'ed",
+    "source": "Fused Zamasu (Half-Corrupted) Online Raid"
+  },
+  {
+    "name": "Who is my next target?",
+    "character": "Hit",
+    "effect": "Temporarily boosts strength of all attacks. | +15% | 30 seconds Temporarily increases movement speed. | +15% | 30 seconds",
+    "magnitude": "+15%",
+    "trigger": "When an enemy is KO'ed",
+    "source": "Conton City Tournament"
+  },
+  {
+    "name": "I-I was going to escape with you...",
+    "character": "Paragus",
+    "effect": "Restores stamina for all allies and you. | +300 Stamina",
+    "magnitude": "",
+    "trigger": "Once only when health is below 25%",
+    "source": "Conton City Tournament"
+  },
+  {
+    "name": "Give me power to take this guy down!",
+    "character": "Goku",
+    "effect": "Boosts strength of all attacks. (Effect increases based on number of allies assisting.) | 1: +10%, 2: +30%, 3: +50%, 4: +100%, 5: +200% || Reduces damage taken from all attacks. | -15%",
+    "magnitude": "+10% +30% +50% +100% +200% -15%",
+    "trigger": "When assisted by an ally / When health is below 25%",
+    "source": "Jiren Online Raid"
+  },
+  {
+    "name": "That belongs to the Red Ribbon Army!",
+    "character": "General Blue",
+    "effect": "Triples Zeni earned. Reduces score gained to 0.",
+    "magnitude": "",
+    "trigger": "When the battle ends",
+    "source": "Conton City Tournament"
+  },
+  {
+    "name": "My hobbies are reading and sports!",
+    "character": "Goku",
+    "effect": "Reduces Zeni earned to 0. Triples score gained.",
+    "magnitude": "",
+    "trigger": "When the battle ends",
+    "source": "Supreme Kai of Time Online Raid"
+  },
+  {
+    "name": "This is as far as you go.",
+    "character": "Pikkon",
+    "effect": "Temporarily forces all enemies to target you. | 3 seconds || Restores Ki. | +50 Ki",
+    "magnitude": "",
+    "trigger": "When Ki is maxed out / On a successful Just Guard",
+    "source": "Parallel Quest 143"
+  },
+  {
+    "name": "I've cast aside everything for this!",
+    "character": "Toppo (God of Destruction)",
+    "effect": "Boosts strength of all attacks. | +35% Increases damage taken from all attacks. | +10% Reduces movement speed. | -10% Reduces amount of Ki restored. | -10% Reduces Stamina recovery speed. | -10% Increases user Stamina damage taken | +10%",
+    "magnitude": "+35% +10% -10%",
+    "trigger": "Always",
+    "source": "Parallel Quest 145"
+  },
+  {
+    "name": "Leave my daddy alone!",
+    "character": "Gohan (Kid)",
+    "effect": "Temporarily boosts strength of Strike Skills. | +20% | 3 seconds (Note: The description claims it's 15%; game files register a value of 20%.) || Take damage. | -10% HP",
+    "magnitude": "+20% 15% 20% -10%",
+    "trigger": "When using Evil Ray Strike / When Evil Ray Strike hits or is blocked",
+    "source": "Supervillain Perfect Cell (Full Power) Online Raid"
+  },
+  {
+    "name": "You've awakened my true power...",
+    "character": "Zarbon",
+    "effect": "Boosts Stamina recovery speed. | +20% (Note: There is a mistake in the game description; it states that Stamina Recovery is boosted, but it's actually Ki Recovery) || Boosts all abilities. | +5% (Full list of what's boosted: all damage dealt; defense; Ki and Stamina restoration; Stamina attack and defense.)",
+    "magnitude": "+20% +5%",
+    "trigger": "Always / When using an Awoken Skill",
+    "source": "Parallel Quest 144"
+  },
+  {
+    "name": "I am going to bathe in your blood!",
+    "character": "Broly",
+    "effect": "Temporarily boosts strength of all attacks. | +40% | 20 seconds",
+    "magnitude": "+40%",
+    "trigger": "When the battle begins",
+    "source": "Supervillain Broly Lite Online Raid"
+  },
+  {
+    "name": "Let's get round two started!",
+    "character": "Goku",
+    "effect": "Restores all Ki. Temporarily boosts strength of all attacks. | +10% | 20 seconds",
+    "magnitude": "+10%",
+    "trigger": "Once only when health is below 50%",
+    "source": "Masked Saiyan Lite Online Raid"
+  },
+  {
+    "name": "I can finally get my hands dirty again.",
+    "character": "Vegeta",
+    "effect": "Temporarily disables Ultimate Attacks. | 10 seconds Temporarily prevents Ki and Stamina from depleting. | 10 seconds",
+    "magnitude": "",
+    "trigger": "When the battle begins",
+    "source": "Vegeta (Prince of Destruction) Online Raid"
+  },
+  {
+    "name": "Can I attack now?",
+    "character": "Super Buu",
+    "effect": "All skills become unusable. || Temporarily activates Ki Auto-Recovery. | +42% | 2 seconds",
+    "magnitude": "+42%",
+    "trigger": "When health is above 75% / When using a Super Attack",
+    "source": "Majin Buu (Gohan Absorbed) Online Raid"
+  },
+  {
+    "name": "I won't forgive those who best my comrades!",
+    "character": "Kahsera",
+    "effect": "Temporarily activates Stamina and Ki Auto-Recovery Mode. | +50% | 20 seconds",
+    "magnitude": "+50%",
+    "trigger": "When an ally gets KO'ed",
+    "source": "Parallel Quest 144"
+  },
+  {
+    "name": "There's no way you can hit me!",
+    "character": "Dyspo",
+    "effect": "Temporarily boosts movement speed. | +25% | 15 seconds Temporarily activates Stamina Auto-Recovery Mode. | +30% | 15 seconds",
+    "magnitude": "+25% +30%",
+    "trigger": "When using an Evasive Skill",
+    "source": "Parallel Quest 146"
+  },
+  {
+    "name": "I will prevail, no matter the cost!",
+    "character": "Jiren (Full Power)",
+    "effect": "Boosts the strength of all attacks. | 15% || Activates Ki Auto-Recovery Mode. | 10%",
+    "magnitude": "15% 10%",
+    "trigger": "When you have more Ki remaining than the opponent / When you have less Ki remaining than the opponent",
+    "source": "Parallel Quest 150"
+  },
+  {
+    "name": "Our two strengths aren't just added together.",
+    "character": "Gogeta (DB Super)",
+    "effect": "Activates Ki Auto-Recovery Mode. | +15% Boosts stamina recovery speed. | +5%",
+    "magnitude": "+15% +5%",
+    "trigger": "Always",
+    "source": "Parallel Quest 149"
+  },
+  {
+    "name": "It's just me and you now!",
+    "character": "Caulifla (Super Saiyan 2)",
+    "effect": "Temporarily boosts all abilities. | +15% Temporarily removes ability to lock on/off. Full list of what's boosted: Stamina recovery; Stamina attack and defense; speed; all damage dealt; defense. Ki recovery is also boosted by +20%.)",
+    "magnitude": "+15% +20%",
+    "trigger": "Once only when locking onto an enemy",
+    "source": "Parallel Quest 147"
+  },
+  {
+    "name": "My back's getting tingly...!",
+    "character": "Kale (Super Saiyan 2)",
+    "effect": "Temporarily boosts the strength of all attacks. | +5% | 5 seconds || Activates Ki Auto-Recovery Mode. | +120%",
+    "magnitude": "+5% +120%",
+    "trigger": "When using charge skills",
+    "source": "Parallel Quest 148"
+  },
+  {
+    "name": "Any taller and it would be unnatural!",
+    "character": "Frieza",
+    "effect": "Boosts the strength of all attacks. | +5% || Boosts the strength of all attacks. | +15% (Note: This boost overwrites the previous one; they do not stack together into a +20% one.)",
+    "magnitude": "+5% +15% +20%",
+    "trigger": "When the battle begins / 30 seconds after the battle starts",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I think I'm finally warmed up now!",
+    "character": "Vegeta",
+    "effect": "Boosts the strength of all attacks. | +10% Boosts movement speed. | +15% Activates Ki Auto-Recovery Mode. | +10%",
+    "magnitude": "+10% +15%",
+    "trigger": "20 seconds after the battle starts",
+    "source": "Gogeta (DB Super) Online Raid"
+  },
+  {
+    "name": "I'm gonna do what I wanna do.",
+    "character": "Fu",
+    "effect": "Temporarily prevents allies from reviving. Temporarily boosts all abilities. | +15% | 30 seconds (Full list of what's boosted: Ki and Stamina recovery; Stamina attack and defense; speed; all damage dealt; defense.)",
+    "magnitude": "+15%",
+    "trigger": "Once only when an ally get's KO'ed",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Your energy is now mine to wield.",
+    "character": "Mira",
+    "effect": "Restores your health in proportion to the ally's max health.",
+    "magnitude": "",
+    "trigger": "Once only when an ally gets KO'ed",
+    "source": "Masked Saiyan Lite Online Raid"
+  },
+  {
+    "name": "I've got something extra special for you!",
+    "character": "Piccolo",
+    "effect": "Boosts the chances of getting a costume. | +50%",
+    "magnitude": "+50%",
+    "trigger": "When the battle ends",
+    "source": "Fu Online Raid"
+  },
+  {
+    "name": "It must be some kind of trick...",
+    "character": "Hercule",
+    "effect": "Temporarily nullifies damage from all attacks. | 5% chance | 3 seconds",
+    "magnitude": "5%",
+    "trigger": "Occasionally when hit by a Ki Blast attack",
+    "source": "Hercule Online Raid"
+  },
+  {
+    "name": "It all comes down to this!",
+    "character": "Kid Goku",
+    "effect": "Restores all Ki. Temporarily boosts strength of Strike Skills. | +50% | 30 seconds Temporarily boosts strength of Ki Blast Skills. | +50% | 30 seconds",
+    "magnitude": "+50%",
+    "trigger": "Once only when health is below 10%",
+    "source": "Transforming Goku (GT) Online Raid"
+  },
+  {
+    "name": "I'll keep adding a bit of power to my attacks!",
+    "character": "Raditz",
+    "effect": "Boosts the strength of all attacks. | +5 | Stacks up to 10 times",
+    "magnitude": "",
+    "trigger": "When throwing the opponent",
+    "source": "Parallel Quest 151"
+  },
+  {
+    "name": "You're not much of a fun fight!",
+    "character": "Recoome",
+    "effect": "Boosts the strength of all attacks. | +10% Increases maximum Ki. | +100% || Cancels boost to attack strength. | -10% Decreases maximum amount of Ki restored. | -100%",
+    "magnitude": "+10% +100% -10% -100%",
+    "trigger": "When the battle begins / Once only when health is below 50%",
+    "source": "Parallel Quest 153"
+  },
+  {
+    "name": "Now I'm MAD!",
+    "character": "Goku",
+    "effect": "Boosts strength of all attacks. | +10% Increases amount of Ki restored. | +10% Increases damage taken from all attacks. | +10%",
+    "magnitude": "+10%",
+    "trigger": "When using an Awoken Skill",
+    "source": "Dabura Online Raid"
+  },
+  {
+    "name": "I think I'm getting the hang of this.",
+    "character": "Goku (Ultra Instinct -Sign-)",
+    "effect": "Boosts amount of Ki restored. | +10% || Boosts stamina recovery speed. | +30% (Note: The description claims it's 15%, but the game has 30% registered.)",
+    "magnitude": "+10% +30% 15% 30%",
+    "trigger": "Always / When health is below 50%",
+    "source": "Parallel Quest 151"
+  },
+  {
+    "name": "I will put a stop to you, fiend!",
+    "character": "Dyspo",
+    "effect": "Boosts movement speed. | +10% Boosts amount of Ki restored. | +10%",
+    "magnitude": "+10%",
+    "trigger": "Always",
+    "source": "Parallel Quest 152"
+  },
+  {
+    "name": "There's more where that came from!",
+    "character": "Vegeta (GT)",
+    "effect": "Boosts all attacks. | +10% || Restores Ki spent by the Skill used. | 20% chance (Note: The in-game description incorrectly says \"completely restores Ki\"; the correct effect is listed here.)",
+    "magnitude": "+10% 20%",
+    "trigger": "Always / Occasionally when using a Super/Ultimate Attack",
+    "source": "Parallel Quest 153"
+  },
+  {
+    "name": "Emoc htorf! Peas and Carrots!",
+    "character": "Whis",
+    "effect": "Boosts Capsule recovery speed. | +110% || Revives an ally without consuming health.",
+    "magnitude": "+110%",
+    "trigger": "Always / Once only when using Flash Revive",
+    "source": "Dyspo Online Raid"
+  },
+  {
+    "name": "Goku! Time for dinner!",
+    "character": "Bulma",
+    "effect": "Prevents sleep for you and your allies. || Temporarily activates health, Ki, and stamina auto-recovery. | +40%",
+    "magnitude": "+40%",
+    "trigger": "Always / Once only when health is at 50% or lower",
+    "source": "Transforming Vegeta (GT) Online Raid"
+  },
+  {
+    "name": "Looks like I mixed up the capsules...",
+    "character": "Doctor Briefs",
+    "effect": "Activates a capsule's effect without losing the capsule.",
+    "magnitude": "",
+    "trigger": "Occasionally when using a capsule",
+    "source": "Transforming Majin Buu Online Raid"
+  },
+  {
+    "name": "Guess you CAN fight...",
+    "character": "Cell (2nd Form)",
+    "effect": "Boosts strength of all attacks. | +10% Increases amount of Ki restored. | +10%",
+    "magnitude": "+10%",
+    "trigger": "When health is below 70%",
+    "source": "Oolong's Special Quests"
+  },
+  {
+    "name": "I'll be the one to fight you!",
+    "character": "Gamma 1",
+    "effect": "Temporarily (30 seconds): Forces all enemies to target you. Boosts all attacks. | +30% Reduces damage taken. | -30% Boosts stamina recovery speed. | +30%",
+    "magnitude": "+30% -30%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 157"
+  },
+  {
+    "name": "This is your true power?",
+    "character": "Gamma 1",
+    "effect": "Temporarily reduces strength of all of opponent's attacks. | -5% | 10 seconds Temporarily increases damage taken from all attacks. | -5% | 10 seconds",
+    "magnitude": "-5%",
+    "trigger": "When using Just Guard",
+    "source": "Parallel Quest 156"
+  },
+  {
+    "name": "You need to be more careful.",
+    "character": "Gamma 2",
+    "effect": "Recovers from guard break. || Recovers stamina. | +500 Stamina",
+    "magnitude": "",
+    "trigger": "Once only when guard is broken / Once only when the opponent uses an Ultimate Attack",
+    "source": "Parallel Quest 157"
+  },
+  {
+    "name": "Still haven't figured out you're gonna lose?",
+    "character": "Gamma 2",
+    "effect": "Boosts amount of Ki restored by amount of opponents KO'ed. | +5% | Stacks up to 10 times",
+    "magnitude": "+5%",
+    "trigger": "When an enemy is KO'ed",
+    "source": "Parallel Quest 156"
+  },
+  {
+    "name": "Heh heh! I'm not as rusty as I look!",
+    "character": "Gohan (DBS Super Hero)",
+    "effect": "Extends own guard break time. | 20% || Boosts all attacks. | +10% | Stacks up to 3 times",
+    "magnitude": "20% +10%",
+    "trigger": "Always / When succeeding at a Just Guard",
+    "source": "Parallel Quest 158: \"Beat Bulma's Minions!\""
+  },
+  {
+    "name": "See? It's a good thing I was here, right?",
+    "character": "Krillin",
+    "effect": "All allies and self temporarily enter Health Auto-Recovery Mode. | +0.2% of max HP HP per second | 10 seconds",
+    "magnitude": "+0.2%",
+    "trigger": "Once only when using Flash Revive",
+    "source": "Gamma 1 Online Raid"
+  },
+  {
+    "name": "I can tell you're an amateur by the way you pose!",
+    "character": "Mr. Satan",
+    "effect": "Temporarily weakens strength of all opponent attacks. | -10% | 30 seconds Temporarily reduces amount of opponent's Ki restored. | -10% | 30 seconds",
+    "magnitude": "-10%",
+    "trigger": "Once only when locked onto an enemy",
+    "source": "Gamma 2 Online Raid"
+  },
+  {
+    "name": "That's minus ten points!",
+    "character": "Yuzukar",
+    "effect": "Reduces opponent's Ki. | -1000 Ki",
+    "magnitude": "",
+    "trigger": "Once only when hit by a Heavy Smash",
+    "source": "Super 17 Online Raid"
+  },
+  {
+    "name": "I'm a super hero!",
+    "character": "Gamma 1",
+    "effect": "Completely restores Ki. || Temporarily boosts the amount of Ki restored. | +20% | 10 seconds",
+    "magnitude": "+20%",
+    "trigger": "When the battle begins / When a Charged Ki Blast hits",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Just figured out who the real villain is!",
+    "character": "Gamma 2",
+    "effect": "Temporarily removes ability to lock on/off. | 30 seconds || Boosts all attacks. | +5% Boosts amount of Ki restored. | +20%",
+    "magnitude": "+5% +20%",
+    "trigger": "Once only when locking onto an enemy / Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Help me, Daddy! I'm scared!",
+    "character": "Pan (DB Super)",
+    "effect": "Temporarily boosts Strike Skills of all allies. | +10% | 20 seconds Temporarily boosts Ki Blast Skills of all allies. | +10% | 20 seconds Restores all allies' Ki. | +100 Ki",
+    "magnitude": "+10%",
+    "trigger": "Once only when guard is broken",
+    "source": "Transforming Cooler Online Raid"
+  },
+  {
+    "name": "Damn... Gonna have to go all out!",
+    "character": "Gotenks",
+    "effect": "Boosts all attacks. | +30% Boosts movement speed. | +30% || Increases damage taken from all attacks. | +10%",
+    "magnitude": "+30% +10%",
+    "trigger": "60 seconds after the battle starts / Always",
+    "source": "Cell Max Online Raid"
+  },
+  {
+    "name": "Not a single word!",
+    "character": "Soldier Number 15",
+    "effect": "Restores Ki for all allies who last revived you. | +500 Ki",
+    "magnitude": "",
+    "trigger": "When revived",
+    "source": "Android 13 Online Raid"
+  },
+  {
+    "name": "Is that all?",
+    "character": "Gohan (Beast)",
+    "effect": "Boosts Strike Skills. | +5% Boosts Ki Blast Skills. | +10% *Can be stacked up to five times.",
+    "magnitude": "+5% +10%",
+    "trigger": "When using Just Guard",
+    "source": "Parallel Quest 160: \"Pan in Peril\""
+  },
+  {
+    "name": "I'm a whole new me.",
+    "character": "Piccolo (Power Awakening)",
+    "effect": "Activates Ki Auto-Recovery Mode | +5% Boosts stamina recovery speed. | +20%",
+    "magnitude": "+5% +20%",
+    "trigger": "Once only when health is below 50%",
+    "source": "Parallel Quest 161: \"Scream Team vs. Dream Team\""
+  },
+  {
+    "name": "Shenron really went the extra mile.",
+    "character": "Orange Piccolo",
+    "effect": "Reduces damage taken from all attacks. | -10% Boosts amount of Ki restored. | +10% || Boosts item drop rate. | +25%",
+    "magnitude": "-10% +10% +25%",
+    "trigger": "Always / When the battle ends",
+    "source": "Parallel Quest 162: \"The Man, the Myth, the Yamcha\""
+  },
+  {
+    "name": "Enter the hero!",
+    "character": "Dr. Hedo",
+    "effect": "Boosts Strike Skills. | +5% Boosts Ki Blast Skills. | +5% *Can be stacked up to five times.",
+    "magnitude": "+5%",
+    "trigger": "When using a pose",
+    "source": "Parallel Quest 159: \"Lights! Camera! Super Heroes!\""
+  },
+  {
+    "name": "The Red Ribbon Army is back in business!",
+    "character": "Magenta",
+    "effect": "Temporarily activates Ki Auto-Recovery for all allies and you. | +20% | 20 seconds || Boosts all attacks for all allies and you. | +5%",
+    "magnitude": "+20% +5%",
+    "trigger": "When the battle begins / Always",
+    "source": "Parallel Quest 159: \"Lights! Camera! Super Heroes!\""
+  },
+  {
+    "name": "Something deadly's about to happen...",
+    "character": "Bardock",
+    "effect": "Boosts Stamina recovery speed. | +50% Activates Health Auto-Recovery Mode. | +0.1% of max HP per second",
+    "magnitude": "+50% +0.1%",
+    "trigger": "When the opponent's Ki is at 80% or higher",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I never could've gotten here on my own!",
+    "character": "Goku (Super Saiyan God)",
+    "effect": "Temporarily boosts normal attacks. | +30% Temporarily prevents opponent's Stamina from automatically recovering.",
+    "magnitude": "+30%",
+    "trigger": "Only once when using Super Saiyan God",
+    "source": "Reward from the 1st Festival of Universes"
+  },
+  {
+    "name": "I have an unlimited energy supply...",
+    "character": "Android 17",
+    "effect": "Activates Ki Auto-Recovery Mode. | +50% Lowers strength of Strike Skills. | -50% Lowers strength of Ki Blast Skills. | -50%",
+    "magnitude": "+50% -50%",
+    "trigger": "Always",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Die!",
+    "character": "Goku",
+    "effect": "Temporarily doubles strength of Strike Skills. | 5 seconds Temporarily doubles strength of Ki Blast Skills. | 5 seconds",
+    "magnitude": "",
+    "trigger": "Only once when using an Ultimate Attack while health is below 25%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "I'd rather fight alone and die!",
+    "character": "Super Saiyan Vegeta",
+    "effect": "Boosts all attacks. | +25% Boosts amount of Ki restored. | +25% (Note 1: Mandatory Parallel Quest allies do not prevent this Soul from activating, only selectable allies do.) (Note 2: The in-game description claims it's a 20% boost for both, but the correct values registered in the game's data files are the ones described here.)",
+    "magnitude": "+25% 20%",
+    "trigger": "No allies (doesn't activate in versus mode)",
+    "source": "Reward from the 2nd Festival of Universes"
+  },
+  {
+    "name": "Why are you dodging?!",
+    "character": "Kale (Super Saiyan 2)",
+    "effect": "Boosts movement speed. | +15% || Restores Ki. | +100 Ki",
+    "magnitude": "+15%",
+    "trigger": "Once only when opponent uses an Evasive Skill / When opponent uses an Evasive Skill",
+    "source": "Transforming Bardock Online Raid"
+  },
+  {
+    "name": "That's a dead ball now, right?",
+    "character": "Gohan (Adult)",
+    "effect": "Temporarily nullifies damage from all attacks. Temporarily prevents opponents from locking on to you.",
+    "magnitude": "",
+    "trigger": "Once only when hit with a Ki Blast Ultimate Attack",
+    "source": "Gohan (Future) Online Raid"
+  },
+  {
+    "name": "Nothing beats flying!",
+    "character": "Trunks (GT)",
+    "effect": "Boosts movement speed. | +30% Boost Dashes no longer consume Stamina.",
+    "magnitude": "+30%",
+    "trigger": "Always",
+    "source": "Transforming Gogeta (DB Super) Online Raid"
+  },
+  {
+    "name": "There was actually five of me!",
+    "character": "Ninja Murasaki",
+    "effect": "Blocks all attacks (up to 4 hits).",
+    "magnitude": "",
+    "trigger": "When guard is broken",
+    "source": "Ginyu Force Online Raid"
+  },
+  {
+    "name": "Hope you're ready for a trip!",
+    "character": "Android 18 (DB Super)",
+    "effect": "Temporarily boosts strength of all attacks. | +20% Temporarily boosts amount of Ki restored. | +100% Temporarily increases damage taken from all attacks. | +10%",
+    "magnitude": "+20% +100% +10%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 166: \"Escape from West City\""
+  },
+  {
+    "name": "I'm not about to let Pan see me lose!",
+    "character": "Videl (DB Super)",
+    "effect": "Boosts strength of Strike Skills. | +10% Boosts amount of Ki restored. | +10 || Boosts strength of Strike Skills. | +20% Boosts amount of Ki restored. | +20% (Note: The description says it's 15% for both, but the in-game files have a 20% value registered.)",
+    "magnitude": "+10% +20% 15% 20%",
+    "trigger": "When health is below 50% / When health is below 25%",
+    "source": "Parallel Quest 168: \"Videl: Super Mom\""
+  },
+  {
+    "name": "This place will be your grave!",
+    "character": "Broly (Restrained)",
+    "effect": "Decreases amount of Ki restored. | -30% || Boosts all attacks. | +20% Boosts amount of Ki restored. | +50%",
+    "magnitude": "-30% +20% +50%",
+    "trigger": "Always / When using an Awoken Skill",
+    "source": "Parallel Quest 164: \"Where Is Goku?!"
+  },
+  {
+    "name": "I'll surpass you as I am, with my OWN power!",
+    "character": "Vegeta (Super Saiyan God, Ultra Supervillain)",
+    "effect": "Shortens time of guard break. | -20% (Note: Again, the description mentions a 15% value, but the actual registered value is slightly higher.) || Boosts all attacks. | +10% Boosts stamina recovery speed. | +10% *Can be stacked up to five times.",
+    "magnitude": "-20% 15% +10%",
+    "trigger": "Always / When guard is broken",
+    "source": "Parallel Quest 174: \"Hyper Special Training\""
+  },
+  {
+    "name": "You will know the power of the gods!",
+    "character": "Goku Black (Super Saiyan Rosé, Ultra Supervillain)",
+    "effect": "Completely restores Ki. | +100% || Temporarily boosts strength of all attacks. | +10% | 10 seconds",
+    "magnitude": "+100% +10%",
+    "trigger": "When the battle begins / When Ki is maxed out",
+    "source": "Parallel Quest 173: \"Decoding Dinner\""
+  },
+  {
+    "name": "I learned a lot from how you fight.",
+    "character": "Android 17 (DB Super)",
+    "effect": "Boosts all attacks. | +2% *Can be stacked up to ten times. || Boosts all attacks. | +10% *Can be stacked up to three times.",
+    "magnitude": "+2% +10%",
+    "trigger": "When opponent uses a Super Attack / When opponent uses an Ultimate Attack",
+    "source": "Limited Time Event Reward"
+  },
+  {
+    "name": "You intend to defy me?!",
+    "character": "Angol",
+    "effect": "Temporarily boosts Strike Skills. | +20% | 10 seconds",
+    "magnitude": "+20%",
+    "trigger": "When opponent uses an Evasive Skill",
+    "source": "Broly (Restrained) Online Raid"
+  },
+  {
+    "name": "I will NOT give up! EVER!",
+    "character": "Pilaf",
+    "effect": "Revive with full health. (XXL) (Needs verification; editing tools mention a 0,25 value)",
+    "magnitude": "",
+    "trigger": "Once only when KO'ed",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "We're tougher than we look!",
+    "character": "Shu",
+    "effect": "Restores all allies' and your Ki. | +500 Ki",
+    "magnitude": "",
+    "trigger": "Once only when health is below 25%",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "You're not taking this away from us!",
+    "character": "Mai",
+    "effect": "1.5x Zeni earned. 1.5x score earned. Boosts item drop rate. | +15%",
+    "magnitude": "+15%",
+    "trigger": "When the battle ends",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "It's about time...",
+    "character": "God of Destruction Belmod",
+    "effect": "Restores Ki. | +200 Ki Temporarily boosts the strength of all allies' and your Skills. | +25% | 10 seconds (Note: It says \"all allies' and your attacks\", but only Strike and Ki Blast Skills are boosted.)",
+    "magnitude": "+25%",
+    "trigger": "Once only when opponent's health is below 25%",
+    "source": "Parallel Quest 175: \"Who's the Next Leader?!\""
+  },
+  {
+    "name": "Strength is justice! Strength is absolute!",
+    "character": "Jiren (Full Power, Ultra Supervillain)",
+    "effect": "Restores all Ki. || Boosts strength of all attacks. | +30% Increases damage taken from all attacks. | +30%",
+    "magnitude": "+30%",
+    "trigger": "When the battle begins / When health is below 10%",
+    "source": "Parallel Quest 177: \"Warped Sense of Justice\""
+  },
+  {
+    "name": "I'll take you all on at once!",
+    "character": "Goku (Mini)",
+    "effect": "Temporarily boosts strength of Strike Skills. | +15% | 20 seconds Temporarily activates Ki Auto-Recovery Mode. | +20% | 20 seconds || Boosts all attacks and speed based on number of enemies in the opposing party. | +10% (one opponent); +20% (two opponents); +35% (three opponents) (The official description is really vague; nothing other than attacks and speed is boosted, and the effect scales according to how many enemies you are facing, not how many you defeated.)",
+    "magnitude": "+15% +20% +10% +35%",
+    "trigger": "When the battle begins / Always",
+    "source": "Parallel Quest 178: \"The Tireless Pursuit of Strength\""
+  },
+  {
+    "name": "So, Hakai.",
+    "character": "God of Destruction Beerus",
+    "effect": "Extends time of guard break when Heavy Smash hits. | +10% Recovers Ki. | +300 Ki Temporarily reduces strength of all attacks. | -10% | 15 seconds Temporarily increases damage taken from all attacks. | +10% | 15 seconds",
+    "magnitude": "+10% -10%",
+    "trigger": "When a Heavy Smash hits",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "Destroying this planet is our only option!",
+    "character": "God of Destruction Champa",
+    "effect": "Boosts the strength of God of Destruction attacks. | +15% || Temporarily boosts the strength of all attacks. | +30% | 20 seconds Temporarily increases damage taken from all attacks. | +30% | 20 seconds",
+    "magnitude": "+15% +30%",
+    "trigger": "Always / Once only when health is below 25%",
+    "source": "Reward from the 3rd Festival of Universes"
+  },
+  {
+    "name": "Here I go!",
+    "character": "SS4 Goku (DAIMA)",
+    "effect": "Temporarily reduces damage taken from all attacks. | -20% | 20 seconds Temporarily activates Stamina Auto-Recovery Mode. | +20% | 20 seconds",
+    "magnitude": "-20% +20%",
+    "trigger": "When the battle begins",
+    "source": "Parallel Quest 179"
+  },
+  {
+    "name": "Damn it all!",
+    "character": "SS3 Vegeta (DAIMA)",
+    "effect": "Temporarily boosts strength of all attacks. | +20% | 20 seconds Temporarily activates Ki Auto-Recovery Mode. | +40% | 20 seconds",
+    "magnitude": "+20% +40%",
+    "trigger": "Once only when health is below 25%",
+    "source": "Parallel Quest 180"
+  },
+  {
+    "name": "Poltarat Doddorsi Pupiritt Paro...",
+    "character": "Neva",
+    "effect": "Temporarily increases damage taken by all enemies. | +10% | 20 seconds Temporarily activates Stamina drain for all enemies. | -30% | 20 seconds (Note: The in-game description says that enemies have all their attacks boosted, but the editor suggests they're the ones who take more damage from all attacks instead.) || Repeats the same effects as when the battle begins.",
+    "magnitude": "+10% -30%",
+    "trigger": "When the battle begins / 60 seconds after battle begins",
+    "source": "Reward from the 4th Festival of Universes"
+  },
+  {
+    "name": "Now you're upping the ante!",
+    "character": "Great Witch Marba",
+    "effect": "0x, 3x, 5x, or 7x Zeni earned. (random) 0x, 3x, 5x, or 7x score earned. (random)",
+    "magnitude": "",
+    "trigger": "When the battle ends",
+    "source": "TP Medal Shop/STP Medal Shop"
+  },
+  {
+    "name": "What good is a new power if I don't try it out?",
+    "character": "King Gomah",
+    "effect": "Temporarily boosts Skill strength by 1.5x. | +5% | 3 seconds (Note: The in-game description is very misleading; the focus on the single Skill used to activate this Super Soul, and there is no time for any other attacks to be affected. This is evidenced by how only Skills are really boosted, despite it saying \"all attacks\" are boosted.) || Temporarily boosts Skill strength by 1.5x. | +5% | 5 seconds (Same note as Effect 1 applies here, except Ultimates have a few more seconds since their execution is longer.)",
+    "magnitude": "+5%",
+    "trigger": "Once only when using a Super Attack / Once only when using an Ultimate Attack",
+    "source": "Reward from the 4th Festival of Universes"
+  },
+  {
+    "name": "AAAAAAAAAGH!",
+    "character": "Broly (DB Super",
+    "effect": "Restores Health. | +10% Restores Stamina. | +300 || Restores Health. | +10% Restores Ki. | +300",
+    "magnitude": "+10%",
+    "trigger": "Once only when using an Evasive Skill when Health is 25% or less / Once only when using an Awoken Skill",
+    "source": "Parallel Quest 183"
+  },
+  {
+    "name": "Rejoice! A new ruler is born!",
+    "character": "Golden Frieza (Ultra Supervillain)",
+    "effect": "Restores Ki. | +200 || Temporarily boosts the strength of all attacks. | +10% | 5 seconds Temporarily activates Ki Auto-Recovery Mode. | +20% | 5 seconds",
+    "magnitude": "+10% +20%",
+    "trigger": "When the battle begins / When a Super Attack hits or is blocked",
+    "source": "Parallel Quest 182"
+  },
+  {
+    "name": "Send me back to the planet I came from!",
+    "character": "Cheelai",
+    "effect": "Restores Stamina to all allies other than self. | +300 || Temporarily nullifies damage from all attacks. | 7 seconds",
+    "magnitude": "",
+    "trigger": "Once only when opponent uses an Ultimate Attack / Once only when using an Evasive Skill",
+    "source": "Parallel Quest 184"
+  },
+  {
+    "name": "So fast! Are they learning how to use their power?!",
+    "character": "Vegeta",
+    "effect": "Restores Stamina. | +100 Can be used up to 3 times. Boosts the strength of all attacks. | +10% Boosts the strength of all attacks of the opponent. | +5% Can be stacked up to 3 times.",
+    "magnitude": "+10% +5%",
+    "trigger": "When succeeding at a Just Guard",
+    "source": "Reward from the 5th Festival of Universes"
+  },
+  {
+    "name": "Enough food for one person...",
+    "character": "Paragus",
+    "effect": "Restores Health. | +20% || Temporarily activates Health Auto-Recovery Mode. | 10 seconds",
+    "magnitude": "+20%",
+    "trigger": "Once only when an ally gets KO'ed / When an ally gets KO'ed",
+    "source": "Reward from the 5th Festival of Universes"
+  }
+]

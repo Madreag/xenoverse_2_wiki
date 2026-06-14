@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #07070d;
+  --color-surface: #11111d;
+  --color-surface-2: #181828;
+  --color-border: #262640;
+  --color-ki: #38bdf8;
+  --color-time: #8b5cf6;
+  --color-aura: #fbbf24;
+  --color-danger: #fb7185;
+  --color-good: #34d399;
+  --color-ink: #e8e8f4;
+  --color-muted: #9a9ab4;
+  --font-display: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--color-void);
+  color: var(--color-ink);
+}
+
+/* Prose defaults for rendered markdown bodies */
+.prose :where(p, ul, ol) {
+  margin-block: 0.75rem;
+  line-height: 1.7;
+}
+.prose :where(h2, h3) {
+  margin-block: 1.25rem 0.5rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.prose h2 {
+  font-size: 1.35rem;
+  margin-top: 2.25rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: 5rem;
+}
+.prose h3 {
+  font-size: 1.1rem;
+  margin-top: 1.5rem;
+  scroll-margin-top: 5rem;
+}
+.prose ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+}
+.prose a {
+  color: var(--color-ki);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose code {
+  background: var(--color-surface-2);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+.prose blockquote {
+  margin-block: 1rem;
+  border-left: 3px solid var(--color-time);
+  padding: 0.25rem 1rem;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+.prose hr {
+  margin-block: 2rem;
+  border-color: var(--color-border);
+}
+
+/* Markdown tables */
+.prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin-block: 1rem;
+  font-size: 0.875rem;
+}
+.prose thead th {
+  background: var(--color-surface-2);
+  color: var(--color-ink);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+.prose tbody td {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--color-border);
+  vertical-align: top;
+}
+.prose tbody tr:nth-child(odd) {
+  background: var(--color-surface);
+}
+.prose tbody tr:hover {
+  background: var(--color-surface-2);
+}
+
+/* In-page table of contents (authored as <nav class="toc"> in guide bodies) */
+.prose .toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-block: 1rem 1.5rem;
+  padding: 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-surface);
+}
+.prose .toc-title {
+  flex-basis: 100%;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.prose .toc a {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface-2);
+  color: var(--color-ki);
+  font-size: 0.8rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.prose .toc a:hover {
+  border-color: var(--color-ki);
+}
+
+/* Callout boxes (authored as <div class="callout tip|warn|info"> in bodies) */
+.prose .callout {
+  margin-block: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-left-width: 3px;
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.prose .callout.tip {
+  border-left-color: var(--color-good);
+}
+.prose .callout.warn {
+  border-left-color: var(--color-danger);
+}
+.prose .callout.info {
+  border-left-color: var(--color-ki);
+}
+.prose .callout-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+}
+.prose .callout.tip .callout-label {
+  color: var(--color-good);
+}
+.prose .callout.warn .callout-label {
+  color: var(--color-danger);
+}
+.prose .callout.info .callout-label {
+  color: var(--color-ki);
+}
+
+/* Horizontal bar charts (authored as <div class="chart"> in bodies) */
+.prose .chart {
+  margin-block: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-surface);
+  display: grid;
+  gap: 0.45rem;
+}
+.prose .chart-title {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 0.25rem;
+}
+.prose .bar {
+  display: grid;
+  grid-template-columns: minmax(7rem, 12rem) 1fr minmax(3.5rem, auto);
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+}
+.prose .bar-label {
+  color: var(--color-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.prose .bar-label a {
+  text-decoration: none;
+}
+.prose .bar-track {
+  height: 0.6rem;
+  border-radius: 999px;
+  background: var(--color-surface-2);
+  overflow: hidden;
+}
+.prose .bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--color-ki);
+}
+.prose .bar-fill.aura {
+  background: var(--color-aura);
+}
+.prose .bar-fill.good {
+  background: var(--color-good);
+}
+.prose .bar-fill.danger {
+  background: var(--color-danger);
+}
+.prose .bar-fill.time {
+  background: var(--color-time);
+}
+.prose .bar-val {
+  color: var(--color-muted);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}

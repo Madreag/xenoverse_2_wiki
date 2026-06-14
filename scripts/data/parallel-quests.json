@@ -1,0 +1,2346 @@
+[
+  {
+    "number": 1,
+    "name": "Being a Time Patroller",
+    "stars": 1,
+    "enemies": [],
+    "rewards": [
+      "Energy Capsule S"
+    ],
+    "ultimateFinish": "Defeat Yamcha and Tien"
+  },
+  {
+    "number": 2,
+    "name": "A Deal?! The Saiyan Brothers",
+    "stars": 1,
+    "enemies": [],
+    "rewards": [
+      "Power Capsule S",
+      "Flying Nimbus!!",
+      "Goku's Damaged Turtle Gi",
+      "Spirit Slash"
+    ],
+    "ultimateFinish": "Defeat Gohan (kid)"
+  },
+  {
+    "number": 3,
+    "name": "World Tournament Tag Team",
+    "stars": 1,
+    "enemies": [],
+    "rewards": [
+      "Demon Clothes (Piccolo with cape)",
+      "Piccolo's Turban",
+      "Solar Flare"
+    ],
+    "ultimateFinish": "Defeat Piccolo and Gohan"
+  },
+  {
+    "number": 4,
+    "name": "Prepare for the Attack of Saiyans!",
+    "stars": 1,
+    "enemies": [],
+    "rewards": [
+      "Demon Clothes (kid Gohan)",
+      "Goku's Turtle Hermit Gi",
+      "Paralyze Beam"
+    ],
+    "ultimateFinish": "Defeat Goku and revived Piccolo"
+  },
+  {
+    "number": 5,
+    "name": "Saiyan Blood",
+    "stars": 1,
+    "enemies": [],
+    "rewards": [
+      "Four-Star Dragon Ball Hat",
+      "Energy Capsule S",
+      "Your death is imminent!",
+      "Kamehameha"
+    ],
+    "ultimateFinish": "Defeat Gohan and revived Goku"
+  },
+  {
+    "number": 6,
+    "name": "Saibamen's Revenge",
+    "stars": 1,
+    "enemies": [],
+    "rewards": [
+      "You cocky little...!",
+      "Meteor Strike"
+    ],
+    "ultimateFinish": "Defeat Nappa and the Saibamen"
+  },
+  {
+    "number": 7,
+    "name": "Attack of the Saiyans",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Gyau!!!!",
+      "Shine Shot"
+    ],
+    "ultimateFinish": "Defeat all revived Saiyans"
+  },
+  {
+    "number": 8,
+    "name": "Invade Earth",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Energy Capsule S",
+      "Goku's Turtle Hermit Gi (King Kai)",
+      "Kaioken"
+    ],
+    "ultimateFinish": "Defeat revived Goku"
+  },
+  {
+    "number": 9,
+    "name": "The Saiyan King is...Who?",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Chiaotzu's Hat (With Collar)",
+      "Meteor Blow"
+    ],
+    "ultimateFinish": "Defeat Great Ape Nappa"
+  },
+  {
+    "number": 10,
+    "name": "Saiyan Survivors",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Wall of Defense",
+      "Unrelenting Barrage"
+    ],
+    "ultimateFinish": "Defeat Piccolo and Gohan"
+  },
+  {
+    "number": 11,
+    "name": "Burst Open and Mix!",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Mr. Antidote S",
+      "Earth Splitting Galick Gun"
+    ],
+    "ultimateFinish": "Defeat the Time Patroller in training"
+  },
+  {
+    "number": 12,
+    "name": "Simian Battlefront",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Battle Suit (Turles)",
+      "H-How could he?!",
+      "I actually felt that one...",
+      "Meteor Crash"
+    ],
+    "ultimateFinish": "Reduce Turles' health to 50%"
+  },
+  {
+    "number": 13,
+    "name": "Namekian Dragon Balls",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Battle Suit (Ginyu Force Black)",
+      "Fighting Pose C",
+      "Psycho Escape"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 14,
+    "name": "Saiyan Pride",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Goku's Turtle Hermit Gi (Go)",
+      "Kaioken Kamehameha"
+    ],
+    "ultimateFinish": "Defeat revived Goku and Gohan"
+  },
+  {
+    "number": 15,
+    "name": "Gotta Find That Dragon Ball!",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Baseball Uniform (CC)",
+      "Holstein Shock",
+      "Spinning Blade",
+      "Fighting Pose D"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 16,
+    "name": "Defeat Frieza's Army!",
+    "stars": 2,
+    "enemies": [],
+    "rewards": [
+      "Ninja Suit (CC)",
+      "Ginyu Force Special Combo",
+      "Fighting Pose B"
+    ],
+    "ultimateFinish": "Defeat Ginyu, Burter, and Jeice"
+  },
+  {
+    "number": 17,
+    "name": "Ginyu and the Fruit",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Recoome Eraser Gun",
+      "Mach Kick",
+      "Fighting Pose J"
+    ],
+    "ultimateFinish": "Defeat Vegeta and Turles"
+  },
+  {
+    "number": 18,
+    "name": "Force Entrance Exam",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Small Mix Capsule",
+      "Time Control",
+      "Mach Dash"
+    ],
+    "ultimateFinish": "Defeat Ginyu, revived Jeice, and Recoome"
+  },
+  {
+    "number": 19,
+    "name": "Fierce Battle! Ginyu Force",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Mach Punch",
+      "Fighting Pose E"
+    ],
+    "ultimateFinish": "Defeat Frieza and revived Ginyu"
+  },
+  {
+    "number": 20,
+    "name": "Frieza! Show Yourself!",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Energy Shard",
+      "Small Mix Capsule",
+      "Mystic Flash"
+    ],
+    "ultimateFinish": "Defeat Frieza"
+  },
+  {
+    "number": 21,
+    "name": "Tri-Race Coop",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Battle Suit (Krillin)",
+      "Small Mix Capsule",
+      "I am the universe's strongest!",
+      "Evil Flight Strike"
+    ],
+    "ultimateFinish": "Defeat Frieza and revived enemies"
+  },
+  {
+    "number": 22,
+    "name": "Dragon Ball Brawl",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Battle Suit (Frieza Saga Vegeta)",
+      "Energy Capsule S",
+      "Small Mix Capsule",
+      "I'll kill all of you!!",
+      "Energy Shot"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 23,
+    "name": "The Explosion of Namek",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Energy Capsule S",
+      "Regen Capsule S",
+      "Death Slash"
+    ],
+    "ultimateFinish": "Defeat the Time Patroller in training"
+  },
+  {
+    "number": 24,
+    "name": "Super Saiyan Legend",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Small Mix Capsule",
+      "Double Death Slicer"
+    ],
+    "ultimateFinish": "Defeat Super Saiyan Vegeta"
+  },
+  {
+    "number": 25,
+    "name": "The Emperor's Brother",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Goku Wig",
+      "Small Mix Capsule",
+      "Spirit Explosion"
+    ],
+    "ultimateFinish": "Defeat Metal Cooler"
+  },
+  {
+    "number": 26,
+    "name": "Clash of Kin!",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "I got back my youth and vigor!",
+      "Crazy Finger Shot"
+    ],
+    "ultimateFinish": "Defeat Turles and Lord Slug"
+  },
+  {
+    "number": 27,
+    "name": "Metal Cooler Riot",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Dore's Scouter",
+      "Sauzer Blade"
+    ],
+    "ultimateFinish": "Defeat Cooler"
+  },
+  {
+    "number": 28,
+    "name": "Legendary Super Saiyan",
+    "stars": 3,
+    "enemies": [],
+    "rewards": [
+      "Battle Suit (Gohan)",
+      "Drop dead!!!",
+      "Goku, the legendary Super Saiyan!",
+      "Spread Shot Retreat"
+    ],
+    "ultimateFinish": "Defeat Super Saiyan Goku"
+  },
+  {
+    "number": 29,
+    "name": "The Androids Attack",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "I'll use all my strength to kill you.",
+      "Android 18's Clothes (Vest & Pants)",
+      "Freedom Kick",
+      "Energy Field"
+    ],
+    "ultimateFinish": "Defeat Piccolo"
+  },
+  {
+    "number": 30,
+    "name": "Challenger Hercule",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Hercule's Clothes",
+      "Tien Shinhan's Gi",
+      "I'm neither Kami nor Piccolo..."
+    ],
+    "ultimateFinish": "Defeat revived Vegeta"
+  },
+  {
+    "number": 31,
+    "name": "Let's Train",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Goku's Turtle Hermit Gi (No Character)",
+      "Super Dragon Flight"
+    ],
+    "ultimateFinish": "Defeat revived Gohan"
+  },
+  {
+    "number": 32,
+    "name": "Multiple Cell Jr. Hunt",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Energy Barrier"
+    ],
+    "ultimateFinish": "Defeat Cell and each Cell Jr."
+  },
+  {
+    "number": 33,
+    "name": "Earth in Danger!",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Death Psycho Bomb"
+    ],
+    "ultimateFinish": "Defeat all revived enemies"
+  },
+  {
+    "number": 34,
+    "name": "Return of the Ginyu Force",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Crusher Ball",
+      "Paralysis"
+    ],
+    "ultimateFinish": "Defeat Frieza and revived Ginyu"
+  },
+  {
+    "number": 35,
+    "name": "Miscalculations in Time",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "I wanted to kill you with my own hands."
+    ],
+    "ultimateFinish": "Defeat Gohan"
+  },
+  {
+    "number": 36,
+    "name": "The Cell Games Begin",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Yamcha's Sword",
+      "I am... Super Vegeta!!",
+      "Evil Whirlwind"
+    ],
+    "ultimateFinish": "Defeat Gohan with Cell surviving"
+  },
+  {
+    "number": 37,
+    "name": "Clash! Perfect Cell!",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Cell's Suit (Perfect)",
+      "Instant Rise"
+    ],
+    "ultimateFinish": "Defeat both Cells"
+  },
+  {
+    "number": 38,
+    "name": "Power Teams",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "This fight... is truly pointless...",
+      "Shining Slash"
+    ],
+    "ultimateFinish": "Defeat revived Gohan and Cell"
+  },
+  {
+    "number": 39,
+    "name": "17 and 18 of the Official History",
+    "stars": 4,
+    "enemies": [],
+    "rewards": [
+      "Side Bridge"
+    ],
+    "ultimateFinish": "Defeat Android 16 and revived androids 17, 18"
+  },
+  {
+    "number": 40,
+    "name": "The Future Warriors!",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Time to dismantle you androids!",
+      "Heat Dome Attack"
+    ],
+    "ultimateFinish": "Defeat Future Gohan and Trunks"
+  },
+  {
+    "number": 41,
+    "name": "Warriors' Annihilation - Future Chapters",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Yamcha's Baseball Uniform",
+      "Burning Attack"
+    ],
+    "ultimateFinish": "Defeat Trunks"
+  },
+  {
+    "number": 42,
+    "name": "Artificial Warriors",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Set your rage free...",
+      "Rolling Bullet"
+    ],
+    "ultimateFinish": "Defeat Cell and the revived Androids"
+  },
+  {
+    "number": 43,
+    "name": "Change the Future",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Change The Future"
+    ],
+    "ultimateFinish": "Defeat Cell"
+  },
+  {
+    "number": 44,
+    "name": "Dragon Balls of the Future",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Getting beat up makes me cranky...",
+      "God Breaker",
+      "Burning Slash"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 45,
+    "name": "Take Back the Dragon Balls!",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Perfect Cell's Wings",
+      "Taunt"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 46,
+    "name": "16 of the Official History",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Android 16's Clothes",
+      "Chain Destructo-Disc Barrage"
+    ],
+    "ultimateFinish": "Defeat Cell"
+  },
+  {
+    "number": 47,
+    "name": "Daddy! Don't Die!",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "A monster? No, I'm a devil!",
+      "Broly's Clothes"
+    ],
+    "ultimateFinish": "Defeat Broly"
+  },
+  {
+    "number": 48,
+    "name": "2nd World Tournament Tag Team",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Kamekameha"
+    ],
+    "ultimateFinish": "Defeat all enemies that appear"
+  },
+  {
+    "number": 49,
+    "name": "Namek Berserker",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Piccolo's School Clothes",
+      "Do or Die"
+    ],
+    "ultimateFinish": "Defeat Nail and revived Piccolo"
+  },
+  {
+    "number": 50,
+    "name": "Majin Chaos",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Explosive Buu Buu Punch"
+    ],
+    "ultimateFinish": "Defeat Majin Buu and Super Buu"
+  },
+  {
+    "number": 51,
+    "name": "Great Saiyaman is Here",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Great Saiyaman Bandana 1",
+      "Burst Rush"
+    ],
+    "ultimateFinish": "Defeat revived Cell and Frieza"
+  },
+  {
+    "number": 52,
+    "name": "Super Saiyan Bargain Sale",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Final Cannon"
+    ],
+    "ultimateFinish": "Defeat Goku and Gotenks"
+  },
+  {
+    "number": 53,
+    "name": "The Fist of Justice!",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Great Saiyaman Bandana 2",
+      "The Great Saiyaman is here!",
+      "Justice Pose"
+    ],
+    "ultimateFinish": "Defeat Majin Buu"
+  },
+  {
+    "number": 54,
+    "name": "Majin Revival",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Take care... of your mother...",
+      "Victory Cannon"
+    ],
+    "ultimateFinish": "Defeat revived Hercule"
+  },
+  {
+    "number": 55,
+    "name": "Tag with Gotenks",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Super Donut Volley"
+    ],
+    "ultimateFinish": "Defeat Super Buu"
+  },
+  {
+    "number": 56,
+    "name": "Hercule is Number One",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Videl T-shirt",
+      "Stone Bullet"
+    ],
+    "ultimateFinish": "Defeat Hercule"
+  },
+  {
+    "number": 57,
+    "name": "Hell is a Picture?",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "I will defeat you!",
+      "Gogeta's Clothes",
+      "Rakshasa's Claw"
+    ],
+    "ultimateFinish": "Defeat Janemba"
+  },
+  {
+    "number": 58,
+    "name": "Majin Banquet",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Killed all Earthlings!",
+      "Vanishing Ball"
+    ],
+    "ultimateFinish": "Defeat Hercule and the revived Buus"
+  },
+  {
+    "number": 59,
+    "name": "Potara Warrior",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Vegito's Clothes",
+      "Force Shield",
+      "Dimension Cannon"
+    ],
+    "ultimateFinish": "Defeat Super Vegito"
+  },
+  {
+    "number": 60,
+    "name": "Blast the Super Spirit Bomb!",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Majin Kamehameha"
+    ],
+    "ultimateFinish": "Defeat revived Kid Buu"
+  },
+  {
+    "number": 61,
+    "name": "The Cell Games Continued",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Battle Suit (CC)",
+      "Recoome Kick",
+      "Fighting Pose H"
+    ],
+    "ultimateFinish": "Defeat Gohan with Cell still alive"
+  },
+  {
+    "number": 62,
+    "name": "Frieza's Nightmare Returns!",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Frieza's Suit (Final Form)",
+      "Teleporting Vanishing Ball"
+    ],
+    "ultimateFinish": "Defeat Super Vegito and Super Saiyan 3 Gotenks"
+  },
+  {
+    "number": 63,
+    "name": "Appetite for Destruction!",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Goku Wig (Super Saiyan)",
+      "Before creation comes ruin...",
+      "Kai Kai"
+    ],
+    "ultimateFinish": "Defeat Beerus"
+  },
+  {
+    "number": 64,
+    "name": "Beerus the Impulsive",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Janemba! Janemba!",
+      "Ill Rain"
+    ],
+    "ultimateFinish": "Defeat Beerus"
+  },
+  {
+    "number": 65,
+    "name": "The New Warriors",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "I never knew this world existed!",
+      "Gohan's Gi (Adult)",
+      "Scissors Paper Rock"
+    ],
+    "ultimateFinish": "Defeat Goku and Vegeta"
+  },
+  {
+    "number": 66,
+    "name": "Stop Beerus' Destruction",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Candy Beam"
+    ],
+    "ultimateFinish": "Defeat Whis"
+  },
+  {
+    "number": 67,
+    "name": "Power of a Super Saiyan God",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Super God Fist"
+    ],
+    "ultimateFinish": "Defeat revived Goku"
+  },
+  {
+    "number": 68,
+    "name": "Old Rivals and Dragon Balls",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Angry Shout"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 69,
+    "name": "God of Destruction and His Master",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Goku's Work Clothes",
+      "Headshot"
+    ],
+    "ultimateFinish": "Defeat revived Beerus"
+  },
+  {
+    "number": 70,
+    "name": "Things Are Getting Serious!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I've come back from the dead...",
+      "Emperor's Blast"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza and Metal Cooler"
+  },
+  {
+    "number": 71,
+    "name": "Abominable Saiyans",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Last Emperor"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza"
+  },
+  {
+    "number": 72,
+    "name": "First Training",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Jaco's State-of-the-Art Radio",
+      "Burst Kamehameha"
+    ],
+    "ultimateFinish": "Defeat all enemies with Golden Frieza still alive."
+  },
+  {
+    "number": 73,
+    "name": "Frieza's Siege Against Earth",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Tagoma's Scouter",
+      "Qipao (CC)",
+      "Psychic Move"
+    ],
+    "ultimateFinish": "Defeat all enemies"
+  },
+  {
+    "number": 74,
+    "name": "Galactic Patrol, Away!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "The gold represents the new me",
+      "Final Pose"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza"
+  },
+  {
+    "number": 75,
+    "name": "Room to Spare",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Counter Burst"
+    ],
+    "ultimateFinish": "Defeat Beerus and Whis"
+  },
+  {
+    "number": 76,
+    "name": "Eternal Rival",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "SSGSS Goku Wig",
+      "Whis Symbol Gi",
+      "Warp Kamehameha"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and SSGSS Vegeta"
+  },
+  {
+    "number": 77,
+    "name": "Parent and Child",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Ki Explosion"
+    ],
+    "ultimateFinish": "Defeat all enemies"
+  },
+  {
+    "number": 78,
+    "name": "Heated, Furious, Ultimate Battle",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Dust Attack"
+    ],
+    "ultimateFinish": "Defeat revived Broly"
+  },
+  {
+    "number": 79,
+    "name": "Great Ape Festival",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Vegeta's Shirt",
+      "Mighty Explosive Wave"
+    ],
+    "ultimateFinish": "Defeat the Time Patroller in training"
+  },
+  {
+    "number": 80,
+    "name": "The Return of the Giant Ape-Fest!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Dimensional Hole"
+    ],
+    "ultimateFinish": "Defeat all enemies"
+  },
+  {
+    "number": 81,
+    "name": "Wake Up!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Afterimage Strike"
+    ],
+    "ultimateFinish": "Defeat Gogeta"
+  },
+  {
+    "number": 82,
+    "name": "Ultimate Brotherly Battle",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Dragon Burn"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza and Metal Cooler"
+  },
+  {
+    "number": 83,
+    "name": "Dangerous Duo! Warriors Never Rest",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Charge"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 84,
+    "name": "Saiyan Warriors",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Saiyan Spirit"
+    ],
+    "ultimateFinish": "Defeat Broly, Vegito and Gotenks"
+  },
+  {
+    "number": 85,
+    "name": "Power Berserkers",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Zigzag Express"
+    ],
+    "ultimateFinish": "Defeat Gohan, Broly, and Bardock"
+  },
+  {
+    "number": 86,
+    "name": "Yamcha is Number One",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Neo Wolf Fang Fist"
+    ],
+    "ultimateFinish": "Defeat Yamcha"
+  },
+  {
+    "number": 87,
+    "name": "Saiyan Battle",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Training Suit",
+      "Atomic Blast"
+    ],
+    "ultimateFinish": "Defeat Goku and the revived warriors"
+  },
+  {
+    "number": 88,
+    "name": "Evil Seeks Dragon Balls Yet Again!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Buu Buu Ball"
+    ],
+    "ultimateFinish": "Recover 7 Dragon Balls"
+  },
+  {
+    "number": 89,
+    "name": "Super-Super Ultimate Series of Battles!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Videl's Clothes",
+      "Victory Rush"
+    ],
+    "ultimateFinish": "Defeat Vegito and Gotenks"
+  },
+  {
+    "number": 90,
+    "name": "Gathering of the Great Evil Alliance",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Ill Bomber"
+    ],
+    "ultimateFinish": "Defeat revived Frieza, Cell and Majin Buu"
+  },
+  {
+    "number": 91,
+    "name": "Saiyan Revolt",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Final Kamehameha"
+    ],
+    "ultimateFinish": "Defeat Vegito"
+  },
+  {
+    "number": 92,
+    "name": "Revenge of the Tuffle",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Everyone, lend me your energy!",
+      "GT Goku's Gi",
+      "Maiden Burst"
+    ],
+    "ultimateFinish": "Defeat Goku"
+  },
+  {
+    "number": 93,
+    "name": "Small But Strong!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Pan's Bandana",
+      "Finally, some excitement.",
+      "I...hate you!!!",
+      "Pan's Clothes"
+    ],
+    "ultimateFinish": "Defeat Goku and Vegeta"
+  },
+  {
+    "number": 94,
+    "name": "Ultimate Power, Ultimate Saiyan",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Strengthen me, Shadow Dragons!",
+      "Bluff Kamehameha"
+    ],
+    "ultimateFinish": "Defeat Gogeta, Eis, Nuova, and Omega Shenron"
+  },
+  {
+    "number": 95,
+    "name": "Super 17, the Ultimate Android",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Super 17's Clothes",
+      "Flash Bomber",
+      "Drain Field"
+    ],
+    "ultimateFinish": "Defeat revived Super 17"
+  },
+  {
+    "number": 96,
+    "name": "The Shadow Dragons",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "GT Vegeta's Jacket",
+      "Absolute Zero"
+    ],
+    "ultimateFinish": "Defeat all enemies"
+  },
+  {
+    "number": 97,
+    "name": "Insidious Plot",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Yamcha's Baseball Hat",
+      "Someone, satisfy me...",
+      "Revival of the Demon Realm is at hand",
+      "Charged Ki Wave",
+      "Phantom Fist"
+    ],
+    "ultimateFinish": "Defeat all enemies"
+  },
+  {
+    "number": 98,
+    "name": "Villains Regroup!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Lord Slug's Clothes",
+      "Dimension Ray"
+    ],
+    "ultimateFinish": "Defeat Janemba and Turles"
+  },
+  {
+    "number": 99,
+    "name": "Frieza Race Revivified",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Emperor's Edge"
+    ],
+    "ultimateFinish": "Defeat Frieza and the Time Patroller in training"
+  },
+  {
+    "number": 100,
+    "name": "The Ultimate Rivalry",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "SSGSS Vegeta Wig",
+      "Whis Symbol Battle Suit",
+      "x100 Big Bang Kamehameha"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and SSGSS Vegeta"
+  },
+  {
+    "number": 101,
+    "name": "Seeking Fighters for Tournament!",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Champa's Clothes",
+      "Breaker Energy Wave"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and SSGSS Vegeta"
+  },
+  {
+    "number": 102,
+    "name": "Universe 6 in a Fix!",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "I'll make you regret that!",
+      "Don't quit! Get up!",
+      "Battle Suit (Cabba)"
+    ],
+    "ultimateFinish": "Defeat Omega Shenron and Super 17"
+  },
+  {
+    "number": 103,
+    "name": "Warriors of Universes 6 & 7!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "This is not a weapon.",
+      "I've been saving this! Kaioken!",
+      "Now you understand. Surrender."
+    ],
+    "ultimateFinish": "Defeat Hit"
+  },
+  {
+    "number": 104,
+    "name": "Vados the Talent Scout",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Android 14's Clothes",
+      "How Dare You... That's My Bulma!",
+      "Destruction's Concerto: Comet",
+      "Destruction's Concerto: Starfall"
+    ],
+    "ultimateFinish": "Fight off Vados and revived enemies"
+  },
+  {
+    "number": 105,
+    "name": "Champa's Hellish Holiday",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Android 13's Clothes",
+      "Me... Protecting Some Pipsqueak",
+      "Buu Don't Wanna!",
+      "Sonic Bomb",
+      "God of Destruction's Menace",
+      "God of Destruction's Roar"
+    ],
+    "ultimateFinish": "Fight off Champa"
+  },
+  {
+    "number": 106,
+    "name": "A Destructive Showdown",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Super Android 13's Clothes",
+      "You're Just Pieces in a Game",
+      "Watch Your Tongue",
+      "Destruction's Concerto: Meteor",
+      "Requiem of Destruction",
+      "Destruction's Conductor"
+    ],
+    "ultimateFinish": "Fight off Beerus and Whis"
+  },
+  {
+    "number": 107,
+    "name": "The Future's Greatest Hope!",
+    "stars": 5,
+    "enemies": [],
+    "rewards": [
+      "Future Mai's Clothes",
+      "Future Mai's Hat",
+      "You can't win..."
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and SSGSS Vegeta"
+  },
+  {
+    "number": 108,
+    "name": "Doppelganger Dispute!",
+    "stars": 6,
+    "enemies": [],
+    "rewards": [
+      "Goku Black's Clothes",
+      "Now, give your father a message for me",
+      "Eehee hee hee hee!"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and Future Trunks"
+  },
+  {
+    "number": 109,
+    "name": "A Fateful Fight with a Deity!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Zamasu's Clothes",
+      "I really do love being immortal.",
+      "I like you better when you're mad!",
+      "Super Black Kamehameha Rosé"
+    ],
+    "ultimateFinish": "Defeat Zamasu and Rosé Goku Black"
+  },
+  {
+    "number": 110,
+    "name": "Heretics from a Dark World",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Super Saiyan 4 Suit (Goku)",
+      "SS4 Wig & Tail (Goku)",
+      "This fight is only just beginning!",
+      "I shall show you my great godly might!",
+      "Divinity Unleashed"
+    ],
+    "ultimateFinish": "Defeat Mira"
+  },
+  {
+    "number": 111,
+    "name": "The Zero Mortal Plan",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Resistance Clothes",
+      "Resistance Helmet",
+      "I feel it... Everyone, lend me your power!",
+      "Lightning of Absolution",
+      "Holy Wrath"
+    ],
+    "ultimateFinish": "Defeat Rosé Goku Black and Super 17"
+  },
+  {
+    "number": 112,
+    "name": "Advent of the Mighty God Zamasu!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Sorry. You were way open there.",
+      "I ain't losin'! Here's my full power!",
+      "I'm never going to forgive him!",
+      "Blades of Judgement",
+      "Divine Wrath: Purification"
+    ],
+    "ultimateFinish": "Defeat Android 17 and the others"
+  },
+  {
+    "number": 113,
+    "name": "Birth of the Ultimate Majin!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'll make good use of you!",
+      "I'm stronger than ever now!",
+      "Super Ghost Buu Attack",
+      "Candy Beam"
+    ],
+    "ultimateFinish": "Defeat all Majin Buus"
+  },
+  {
+    "number": 114,
+    "name": "The Majin Revival Plan",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Pride Trooper Uniform",
+      "Toppo's Moustache",
+      "The real fight starts now!",
+      "Petrifying Spit",
+      "Evil Blast"
+    ],
+    "ultimateFinish": "Defeat Dabura and Kid Buu"
+  },
+  {
+    "number": 115,
+    "name": "Extreme Battle with Android 13!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Ribrianne's Clothes",
+      "Ribrianne's Hood",
+      "Looks like you're done!",
+      "Handy Canon",
+      "S.S. Deadly Bomber"
+    ],
+    "ultimateFinish": "Defeat Androids 13 and 17"
+  },
+  {
+    "number": 116,
+    "name": "A Hero's Duty",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "If I don't do it, who will?",
+      "Earth is in your hands now!",
+      "Brave Sword Slash",
+      "Hero's Flute"
+    ],
+    "ultimateFinish": "Defeat Dabura and Omega Shenron"
+  },
+  {
+    "number": 117,
+    "name": "A Dance of Swords",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Get serious, would you?",
+      "Evil Flame",
+      "Brave Sword Attack"
+    ],
+    "ultimateFinish": "Defeat Future Trunks and Tapion"
+  },
+  {
+    "number": 118,
+    "name": "Beerus's Tournament Troubles",
+    "stars": null,
+    "enemies": [],
+    "rewards": [
+      "Now we're even.",
+      "I hate what I've become!"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza and the others"
+  },
+  {
+    "number": 119,
+    "name": "A Ranger's Duty",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Time to get serious, I guess.",
+      "Rough Ranger"
+    ],
+    "ultimateFinish": "Defeat Great Ape Nappa"
+  },
+  {
+    "number": 120,
+    "name": "Whis's Special Training",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Hmph! For justice!",
+      "This heat... will be your downfall!",
+      "Power Impact"
+    ],
+    "ultimateFinish": "Defeat Beerus, Whis, and Jiren"
+  },
+  {
+    "number": 121,
+    "name": "Off-The-Charts Energy",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Tuxedo",
+      "Wedding Dress",
+      "Right then... Let's begin the experiment!"
+    ],
+    "ultimateFinish": "Defeat Fu and the others"
+  },
+  {
+    "number": 122,
+    "name": "The Final Battle Before the Final Battle?!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "For beauty! For elegance! For love!",
+      "This Super Saiyan 2 is crazy strong!",
+      "Meditation",
+      "Power Rush"
+    ],
+    "ultimateFinish": "Defeat Beerus and the others"
+  },
+  {
+    "number": 123,
+    "name": "Planetary Possession",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Arabian Costume",
+      "Reverse Shot",
+      "Variant Drive"
+    ],
+    "ultimateFinish": "Defeat Omega, Eis, and Nuova Shenron"
+  },
+  {
+    "number": 124,
+    "name": "Downfall of the Ultimate Saiyan",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Don't think I'm the same as before!",
+      "Revenge Final Flash"
+    ],
+    "ultimateFinish": "Defeat Great Ape Baby and the others"
+  },
+  {
+    "number": 125,
+    "name": "Proof's in the Potara",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Goku Wig (Ultra Instinct)",
+      "Blaster Ball",
+      "Ray Blast"
+    ],
+    "ultimateFinish": "Defeat Goku (Ultra Instinct), Beerus, and Champa"
+  },
+  {
+    "number": 126,
+    "name": "Catch Kefla If You Can!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Alright! Let's go wreck some faces!",
+      "Gigantic Breaker"
+    ],
+    "ultimateFinish": "Defeat Kefla and the others"
+  },
+  {
+    "number": 127,
+    "name": "Multiverse Match of the Century",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Janemba Head",
+      "Janemba Suit",
+      "Gigantic Burst",
+      "Revenge Death Ball"
+    ],
+    "ultimateFinish": "Defeat Kefla and the others"
+  },
+  {
+    "number": 128,
+    "name": "Legendary Super Saiyan Smackdown",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "GAAAGH!",
+      "Your father has been killed!",
+      "I've waited an unbelievably long time for this...",
+      "Powered Shell",
+      "Gigantic Charge"
+    ],
+    "ultimateFinish": "Defeat Broly (Full Power Super Saiyan)"
+  },
+  {
+    "number": 129,
+    "name": "Frieza Force on the Hunt",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Heh heh! Now THIS is real power!",
+      "Hey, you think you could fight a little quieter?!",
+      "Don't think I'm gonna show you any gratitude!",
+      "Spirit Blaster",
+      "Punisher Shield"
+    ],
+    "ultimateFinish": "Defeat Gotenks and SSGSS Gogeta"
+  },
+  {
+    "number": 130,
+    "name": "Legendary Starving Saiyan Broly",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Broly (Full Power Super Saiyan)'s Clothes",
+      "Hey, you! You ready for me?",
+      "Hmph. I'm off to take a nap.",
+      "Th-Thanks...",
+      "Gigantic Rage"
+    ],
+    "ultimateFinish": "Defeat Broly (Full Power Super Saiyan)"
+  },
+  {
+    "number": 131,
+    "name": "Fight of the Fusions! Vegito vs Gogeta",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Leave the rest to me!",
+      "SSGSS Gogeta's Clothes",
+      "You'd better survive, you got that?!",
+      "Shall we pick up where we left off?",
+      "Assault Vanish"
+    ],
+    "ultimateFinish": "Defeat SSGSS Gogeta and SSGSS Vegito"
+  },
+  {
+    "number": 132,
+    "name": "The Ultimate Legendary Super Saiyan",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Broly Wig (Legendary Super Saiyan)",
+      "Whoa, it's freezing here!",
+      "This is no time to mess around...",
+      "I can't have you dying on me!",
+      "God Punisher",
+      "Gigantic Roar"
+    ],
+    "ultimateFinish": "Defeat Broly (FPSS) and the others"
+  },
+  {
+    "number": 133,
+    "name": "Ribrianne's Beauty Lesson",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Kakunsa's Wig and Mask",
+      "Kakunsa's Tail",
+      "Kakunsa's Clothes",
+      "Here it comes!",
+      "I got my claws in you, and fangs too!",
+      "Pretty Cannon",
+      "Formation!"
+    ],
+    "ultimateFinish": "Defeat Ribrianne and the others"
+  },
+  {
+    "number": 134,
+    "name": "Universe 7's Next God of Destruction",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Power! A lotta power! It's great!",
+      "Ultimate Charge",
+      "Burst Charge"
+    ],
+    "ultimateFinish": "Defeat Goku (Ultra Instinct) and the others"
+  },
+  {
+    "number": 135,
+    "name": "Ribrianne, Defender of Love and Justice",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Rozie's Hood and Goggles",
+      "Rozie's Clothes",
+      "That won't work on me!",
+      "Lovely Cyclone"
+    ],
+    "ultimateFinish": "Defeat Mira (Final Form) and the others"
+  },
+  {
+    "number": 136,
+    "name": "Breaking Down the Barrier",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Pathetic",
+      "Justice is nothing to me now.",
+      "Burst Stinger",
+      "Raid Blast",
+      "Blazing Attack"
+    ],
+    "ultimateFinish": "Defeat Goku (Ultra Instinct)"
+  },
+  {
+    "number": 137,
+    "name": "Tournament of Power Round 2",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "This is everything I've got!",
+      "That heat... I'll have to match it.",
+      "Ribrianne's Eternal Love",
+      "Prominence Flash"
+    ],
+    "ultimateFinish": "Defeat Jiren and the others"
+  },
+  {
+    "number": 138,
+    "name": "The Battle for Earth",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'm not gonna die until I defeat you!",
+      "I just flew around the whole world!",
+      "Flash Chaser"
+    ],
+    "ultimateFinish": "Defeat Omega Shenron and the others"
+  },
+  {
+    "number": 139,
+    "name": "War and Pieces",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Android 21's Lab Uniform",
+      "Universe 7 Baseball Uniform",
+      "Universe 7 Baseball Cap",
+      "Total Detonation Ball",
+      "Photon Swipe"
+    ],
+    "ultimateFinish": "Defeat Frieza and the others"
+  },
+  {
+    "number": 140,
+    "name": "Spirit Bomb Away!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "This thing carries hopes of everyone on Earth!",
+      "Now then, time for another delightful hunt!",
+      "Savory Slicer"
+    ],
+    "ultimateFinish": "Defeat Android 21 and the others"
+  },
+  {
+    "number": 141,
+    "name": "Uub's Ultimate Challenge",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "D-Don't talk bad about my family!",
+      "This oughta make things interesting.",
+      "Dragon Blitz",
+      "Brutal Buster"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza and the others"
+  },
+  {
+    "number": 142,
+    "name": "Timespace Tussle",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I don't want them to get hurt!",
+      "Universe 6 Baseball Uniform",
+      "Lightning Impact",
+      "Excellent Full Course"
+    ],
+    "ultimateFinish": "Defeat Fu and the others"
+  },
+  {
+    "number": 143,
+    "name": "Other World Offensive",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "This is as far as you go.",
+      "Artwork 81",
+      "Artwork 82",
+      "Artwork 92",
+      "Artwork 93",
+      "Hyper Tornado",
+      "Burning Shot"
+    ],
+    "ultimateFinish": "Defeat Kid Buu and the others"
+  },
+  {
+    "number": 144,
+    "name": "Super 17's Super Plan",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "You've awakened my true power...",
+      "I won't forgive those who best my comrades!",
+      "Gine (DB Super)'s Clothes",
+      "Gine (DB Super) Set",
+      "Artwork 90"
+    ],
+    "ultimateFinish": "Defeat Android 17 (DB Super) and the others"
+  },
+  {
+    "number": 145,
+    "name": "Other World Challenger",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I've cast aside everything for this!",
+      "Artwork 84",
+      "Artwork 85",
+      "Artwork 91",
+      "Destructive Fracture",
+      "Destructive Flare"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and the others"
+  },
+  {
+    "number": 146,
+    "name": "Zen-Ohs' Earthly Excursion",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "There's no way you can hit me!",
+      "Artwork 86",
+      "Artwork 94",
+      "Artwork 95",
+      "Artwork 135",
+      "Artwork 136",
+      "Bardock (DB Super)'s Clothes",
+      "Thunder Flash",
+      "Destructive Fission"
+    ],
+    "ultimateFinish": "Defeat Toppo (God of Destruction) and the others"
+  },
+  {
+    "number": 147,
+    "name": "Caulifla's Saiyan Search",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Caulifla's Clothes",
+      "Caulifla's Wig",
+      "It's just me and you now!",
+      "Artwork 170",
+      "Artwork 181",
+      "Artwork 191",
+      "Crush Cannon",
+      "Double Crush",
+      "Crush Stream"
+    ],
+    "ultimateFinish": "Defeat Kefla"
+  },
+  {
+    "number": 148,
+    "name": "Finding Out About Fusion",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Kale's Clothes",
+      "Kale's Wig",
+      "My back's getting tingly...!",
+      "Artwork 158",
+      "Artwork 177",
+      "Artwork 240",
+      "Blaster Cannon",
+      "Blaster Bomb",
+      "Blaster Stream"
+    ],
+    "ultimateFinish": "Defeat Caulifla and Majin Buu"
+  },
+  {
+    "number": 149,
+    "name": "Clash of the Clones",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Bulma (Kid)'s Clothes",
+      "Bulma (Kid)'s Wig",
+      "Our two strengths aren't just added together.",
+      "Artwork 166",
+      "Artwork 167",
+      "Artwork 168",
+      "Comet Strike",
+      "Meteor Explosion"
+    ],
+    "ultimateFinish": "Defeat SSGSS Gogeta"
+  },
+  {
+    "number": 150,
+    "name": "Battle of the Mind",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I will prevail, no matter the cost!",
+      "Artwork 192",
+      "Artwork 226",
+      "Artwork 243",
+      "Impact Flare",
+      "Power Wall"
+    ],
+    "ultimateFinish": "Defeat Goku (Ultra Instinct)"
+  },
+  {
+    "number": 151,
+    "name": "Even Further Beyond",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I think I'm getting the hang of this.",
+      "I'll keep adding a bit of power to my attacks!",
+      "Artwork 265",
+      "Artwork 275",
+      "Artwork 318",
+      "Ultrasonic Blitz",
+      "Spirit Pulse",
+      "Celestial Wave"
+    ],
+    "ultimateFinish": "Defeat Omega Shenron and the others"
+  },
+  {
+    "number": 152,
+    "name": "Dyspo's Wanted Man",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I will put a stop to you, fiend!",
+      "Artwork 262",
+      "Artwork 270",
+      "Artwork 319",
+      "Android 17 (DB Super)'s Ranger Outfit",
+      "Android 17 (DB Super) Wig",
+      "Justice Kick",
+      "Justice Blade"
+    ],
+    "ultimateFinish": "Defeat Dyspo"
+  },
+  {
+    "number": 153,
+    "name": "Seeing Double",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "There's more where that came from!",
+      "You're not much of a fun fight!",
+      "Artwork 250",
+      "Artwork 271",
+      "Artwork 320",
+      "Wild Buster",
+      "Shield Barrier",
+      "Counter Impact"
+    ],
+    "ultimateFinish": "Defeat SSGSS Vegeta (Evolved)"
+  },
+  {
+    "number": 154,
+    "name": "Dabura the Loyal? Servant",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "King Vegeta (DB Super) Wig",
+      "King Vegeta (DBS)'s Battle Suit",
+      "Artwork 249",
+      "Artwork 258",
+      "Artwork 321",
+      "Sign of Awakening",
+      "Circle Flash"
+    ],
+    "ultimateFinish": "Defeat Metal Cooler and the others"
+  },
+  {
+    "number": 155,
+    "name": "I Need a Hero... Pose!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Gamma 2's Helmet",
+      "Artwork 341",
+      "Artwork 342",
+      "Artwork 397",
+      "Heroic Counter",
+      "Gamma Blaster",
+      "Gamma Impact"
+    ],
+    "ultimateFinish": "Defeat Gamma 1"
+  },
+  {
+    "number": 156,
+    "name": "Hunting Down Dr. Hedo",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "This is your true power?",
+      "Still haven't figured out you're gonna lose?",
+      "Gamma 1's Helmet",
+      "Artwork 339",
+      "Artwork 340",
+      "Artwork 345",
+      "Artwork 398",
+      "Heroic Assault",
+      "Shooting Strike"
+    ],
+    "ultimateFinish": "Defeat Super 17 and Super Baby 2"
+  },
+  {
+    "number": 157,
+    "name": "Whis's Training: Gohan's Awakening",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'll be the one to fight you!",
+      "You need to be more careful.",
+      "Gamma 1's Clothes",
+      "Artwork 343",
+      "Artwork 348",
+      "Artwork 349",
+      "Artwork 400"
+    ],
+    "ultimateFinish": "Defeat Gohan (DBS Super Hero)"
+  },
+  {
+    "number": 158,
+    "name": "Beat Bulma's Minions!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Heh heh! I'm not a rusty as I look!",
+      "Gamma 2's Clothes",
+      "Artwork 338",
+      "Artwork 344",
+      "Artwork 346",
+      "Artwork 347",
+      "Super Gamma Blast",
+      "Core Breaker"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku and SSGSS Vegeta"
+  },
+  {
+    "number": 159,
+    "name": "Lights! Camera! Super Heroes!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Enter the hero!",
+      "The Red Ribbon Army is back in business!",
+      "Dr. Hedo Hood",
+      "Artwork 467",
+      "Artwork 473",
+      "Artwork 487",
+      "Fierce Fist",
+      "Demonic Destruction"
+    ],
+    "ultimateFinish": "Defeat Gamma 1 and Gamma 2"
+  },
+  {
+    "number": 160,
+    "name": "Pan in Peril",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Is that all?",
+      "Red Ribbon Army Helmet",
+      "Artwork 463",
+      "Artwork 465",
+      "Artwork 488",
+      "Demon Ray",
+      "Demon Flash Strike",
+      "Demon Flurry"
+    ],
+    "ultimateFinish": "Defeat Gogeta (SS4)"
+  },
+  {
+    "number": 161,
+    "name": "Scream Team vs. Dream Team",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'm a whole new me.",
+      "Red Ribbon Soldier 94 Clothes",
+      "Artwork 469",
+      "Artwork 481",
+      "Artwork 489",
+      "Apocalyptic Burst"
+    ],
+    "ultimateFinish": "Defeat Orange Piccolo and Gohan (Beast)"
+  },
+  {
+    "number": 162,
+    "name": "The Man, the Myth, the Yamcha",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Shenron really went the extra mile.",
+      "Dr. Hedo Suit",
+      "Gohan (Beast) Wig",
+      "Artwork 466",
+      "Artwork 477",
+      "Artwork 490",
+      "Special Beam Cannon (Beast)"
+    ],
+    "ultimateFinish": "Defeat Yamcha (Supervillain)"
+  },
+  {
+    "number": 163,
+    "name": "Broly the Invader",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Artwork 502",
+      "Artwork 528",
+      "Artwork 531",
+      "Artwork 541",
+      "Artwork 555",
+      "Gigantic Cluster",
+      "Eraser Bomb"
+    ],
+    "ultimateFinish": "Defeat Goku"
+  },
+  {
+    "number": 164,
+    "name": "Where is Goku?!",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "This place will be your grave!",
+      "Artwork 504",
+      "Artwork 521",
+      "Artwork 529",
+      "Artwork 530",
+      "Artwork 583",
+      "Gigantic Explosion"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku"
+  },
+  {
+    "number": 165,
+    "name": "Anniversary Antics",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Artwork 499",
+      "Artwork 516",
+      "Artwork 520",
+      "Artwork 539",
+      "Artwork 587",
+      "Artwork 588",
+      "Variable Snipe Shot",
+      "Steel Mirage"
+    ],
+    "ultimateFinish": "Defeat SSGSS Goku"
+  },
+  {
+    "number": 166,
+    "name": "Escape from West City",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Hope you're ready for a trip!",
+      "Artwork 501",
+      "Artwork 515",
+      "Artwork 523",
+      "Artwork 542",
+      "Artwork 567",
+      "Artwork 604",
+      "Pendulum Bullet"
+    ],
+    "ultimateFinish": "Defeat Super 17"
+  },
+  {
+    "number": 167,
+    "name": "Fighting for Family",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Artwork 512",
+      "Artwork 517",
+      "Artwork 532",
+      "Artwork 569",
+      "Artwork 571",
+      "Seagull Combination",
+      "Burning Swan"
+    ],
+    "ultimateFinish": "Defeat Gohan (Adult)"
+  },
+  {
+    "number": 168,
+    "name": "Videl: Super Mom",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'm not about to let Pan see me lose!",
+      "Videl (DB Super) Wig",
+      "Artwork 498",
+      "Artwork 519",
+      "Artwork 551",
+      "Artwork 553",
+      "Artwork 590",
+      "Justice Drive"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza and the others"
+  },
+  {
+    "number": 169,
+    "name": "Reclaiming a Holy Vessel",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Orange Piccolo's Clothes",
+      "Artwork 505",
+      "Artwork 591",
+      "Artwork 595",
+      "Artwork 596"
+    ],
+    "ultimateFinish": "Defeat Golden Frieza and the others"
+  },
+  {
+    "number": 170,
+    "name": "Love: A Field Study",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Videl (DB Super)'s Clothes",
+      "Artwork 524",
+      "Artwork 533",
+      "Artwork 577",
+      "Artwork 597"
+    ],
+    "ultimateFinish": "Defeat Android 18 ( DB Super)"
+  },
+  {
+    "number": 171,
+    "name": "Fighters with Finesse",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Artwork 500",
+      "Artwork 536",
+      "Artwork 552",
+      "Artwork 592",
+      "Artwork 593",
+      "Crimson Edge",
+      "Divine Spear"
+    ],
+    "ultimateFinish": "Defeat Great Saiyaman 1 and the others"
+  },
+  {
+    "number": 172,
+    "name": "Little Big Brother",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Artwork 508",
+      "Artwork 509",
+      "Artwork 510",
+      "Artwork 535",
+      "Artwork 598",
+      "Artwork 601",
+      "Big Bang Knuckle",
+      "Wild Stinger"
+    ],
+    "ultimateFinish": "Defeat Great Ape Baby"
+  },
+  {
+    "number": 173,
+    "name": "Decoding Dinner",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "You will know the power of the gods",
+      "Artwork 503",
+      "Artwork 513",
+      "Artwork 534",
+      "Artwork 537",
+      "Artwork 602",
+      "Artwork 603",
+      "Divine Ray Bomb"
+    ],
+    "ultimateFinish": "Defeat Beerus"
+  },
+  {
+    "number": 174,
+    "name": "Hyper Special Training",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'll surpass you as I am, with my OWN power!",
+      "Artwork 497",
+      "Artwork 506",
+      "Artwork 507",
+      "Artwork 514",
+      "Artwork 525",
+      "Artwork 599",
+      "Final Rampage"
+    ],
+    "ultimateFinish": "Defeat Supreme Kai of Time and Trunks"
+  },
+  {
+    "number": 175,
+    "name": "Who's the Next Leader!?",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "It's about time...",
+      "Artwork 608",
+      "Artwork 609",
+      "Artwork 615",
+      "Artwork 616",
+      "Artwork 627",
+      "God of Destruction's Plaything",
+      "God of Destruction's Poise"
+    ],
+    "ultimateFinish": "Defeat Belmod"
+  },
+  {
+    "number": 176,
+    "name": "Havoc at the 3-Universe Feast",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Belmod's Clothes",
+      "Artwork 606",
+      "Artwork 610",
+      "Artwork 614",
+      "God of Destruction's Might"
+    ],
+    "ultimateFinish": "Defeat Belmod"
+  },
+  {
+    "number": 177,
+    "name": "Warped Sense of Justice",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Strength is justice! Strength is absolute!",
+      "Artwork 621",
+      "Artwork 623",
+      "Artwork 624",
+      "Artwork 635",
+      "Full Power Destruction",
+      "Soaring Rush",
+      "Dragon Spark"
+    ],
+    "ultimateFinish": "Defeat Jiren (Full Power, Ultra Supervillain)"
+  },
+  {
+    "number": 178,
+    "name": "The Tireless Pursuit of Strength",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "I'll take all of you on at once!",
+      "Goku (Mini)'s Gi",
+      "Artwork 607",
+      "Artwork 625",
+      "Burst Blitz"
+    ],
+    "ultimateFinish": "Defeat Jiren (Full Power, Ultra Supervillain) and the others"
+  },
+  {
+    "number": 179,
+    "name": "24/7 Time Patrol",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Here I go!",
+      "SS4 Goku (DAIMA) Suit",
+      "SS4 Goku (DAIMA) Wig",
+      "Artwork 711",
+      "Artwork 714",
+      "Artwork 724",
+      "Heat Wave",
+      "Supreme Fury"
+    ],
+    "ultimateFinish": "Defeat Vegeta (Super Saiyan God)"
+  },
+  {
+    "number": 180,
+    "name": "Battle of Resolve: VS Goku Black",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Damn it all!",
+      "SS3 Vegeta (DAIMA) Battle Suit",
+      "SS3 Vegeta (DAIMA) Wig",
+      "Artwork 712",
+      "Artowrk 718",
+      "Artwork 723",
+      "Force Edge",
+      "Burning Blast"
+    ],
+    "ultimateFinish": "Defeat Vegeta (Super Saiyan God)"
+  },
+  {
+    "number": 181,
+    "name": "The Greatest Training Ever",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Glorio's Clothes",
+      "Panzy's Clothes",
+      "Glorio Wig",
+      "Panzy Wig",
+      "Artwork 710",
+      "Artwork 726",
+      "Super Kamehameha (SS4 DAIMA)",
+      "Final Flash (SS3 DAIMA)"
+    ],
+    "ultimateFinish": "Defeat Beerus and the others"
+  },
+  {
+    "number": 182,
+    "name": "Frieza's Fervent Wish",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Golden Frieza Suit",
+      "Golden Frieza Head",
+      "Artwork 760",
+      "Artwork 772",
+      "Dark Inscription"
+    ],
+    "ultimateFinish": "Defeat SSGSS Gogeta"
+  },
+  {
+    "number": 183,
+    "name": "Broly vs Broly",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "AAAAAAAAAGH!",
+      "Cheelai's Coat",
+      "Broly Wig (Black Hair, Normal)",
+      "Artwork 759",
+      "Artwork 762",
+      "Artwork 771",
+      "Emperor's Cannon"
+    ],
+    "ultimateFinish": "Clear in under minutes"
+  },
+  {
+    "number": 184,
+    "name": "The Invincible Duo",
+    "stars": 7,
+    "enemies": [],
+    "rewards": [
+      "Send me back to the planet I came from!",
+      "Dragon Ball Balloon",
+      "Artwork 748",
+      "Artwork 749",
+      "Artwork 754",
+      "Artwork 758",
+      "Chaotic Time Impact"
+    ],
+    "ultimateFinish": "Clear in under minutes"
+  }
+]

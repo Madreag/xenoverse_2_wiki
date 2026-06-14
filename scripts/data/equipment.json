@@ -1,0 +1,7322 @@
+[
+  {
+    "name": "Goku's Turtle Hermit Gi",
+    "slot": "set",
+    "set": "Goku's Turtle Hermit Gi",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": -1,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Parallel Quest 4"
+  },
+  {
+    "name": "Goku's Turtle Hermit Gi (King Kai)",
+    "slot": "set",
+    "set": "Goku's Turtle Hermit Gi (King Kai)",
+    "stats": {
+      "health": 2,
+      "ki": 0,
+      "stamina": -2,
+      "basic": -2,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Parallel Quest 8"
+  },
+  {
+    "name": "Goku's Turtle Hermit Gi (Go)",
+    "slot": "set",
+    "set": "Goku's Turtle Hermit Gi (Go)",
+    "stats": {
+      "health": 3,
+      "ki": 0,
+      "stamina": -3,
+      "basic": -3,
+      "strike": 0,
+      "blast": 3
+    },
+    "race": "",
+    "source": "Parallel Quest 14"
+  },
+  {
+    "name": "Goku's Turtle Hermit Gi (No Character)",
+    "slot": "set",
+    "set": "Goku's Turtle Hermit Gi (No Character)",
+    "stats": {
+      "health": 4,
+      "ki": 0,
+      "stamina": -4,
+      "basic": -4,
+      "strike": 0,
+      "blast": 4
+    },
+    "race": "",
+    "source": "Parallel Quest 31"
+  },
+  {
+    "name": "Yamcha's Turtle Hermit Gi",
+    "slot": "set",
+    "set": "Yamcha's Turtle Hermit Gi",
+    "stats": {
+      "health": -1,
+      "ki": 1,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Clothing Shop; - 1 600 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece"
+  },
+  {
+    "name": "Goku's Yardrat Clothes",
+    "slot": "set",
+    "set": "Goku's Yardrat Clothes",
+    "stats": {
+      "health": -2,
+      "ki": 2,
+      "stamina": 2,
+      "basic": -2,
+      "strike": -2,
+      "blast": 2
+    },
+    "race": "",
+    "source": "TP Medal Shop (15 TP Medals/piece); - STP Medal Shop (15 STP Medals/piece); - Crystal Raid Battle"
+  },
+  {
+    "name": "GT Goku's Gi",
+    "slot": "set",
+    "set": "GT Goku's Gi",
+    "stats": {
+      "health": 5,
+      "ki": 0,
+      "stamina": -5,
+      "basic": -5,
+      "strike": 0,
+      "blast": 5
+    },
+    "race": "",
+    "source": "Parallel Quest 92"
+  },
+  {
+    "name": "Tien Shinhan's Gi",
+    "slot": "set",
+    "set": "Tien Shinhan's Gi",
+    "stats": {
+      "health": -2,
+      "ki": 2,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Parallel Quest 30; - Clothing Shop; - 8 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Piccolo's Clothes",
+    "slot": "set",
+    "set": "Piccolo's Clothes",
+    "stats": {
+      "health": -2,
+      "ki": 0,
+      "stamina": 2,
+      "basic": 2,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Demon Clothes (Piccolo)",
+    "slot": "set",
+    "set": "Demon Clothes (Piccolo)",
+    "stats": {
+      "health": 0,
+      "ki": -4,
+      "stamina": 2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Clothing Shop; - 7 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Demon Clothes (Piccolo, with Cape)",
+    "slot": "set",
+    "set": "Demon Clothes (Piccolo, with Cape)",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Parallel Quest 3; - Clothing Shop; - 8 000 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece"
+  },
+  {
+    "name": "Demon Clothes (Gohan, Kid)",
+    "slot": "set",
+    "set": "Demon Clothes (Gohan, Kid)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 1,
+      "basic": -1,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quest 4; - Clothing Shop; - 3 000 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece"
+  },
+  {
+    "name": "Battle Suit (Raditz)",
+    "slot": "set",
+    "set": "Battle Suit (Raditz)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Clothing Shop; - 1 800 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece; - Frieza's Siege (battle Appule, Orlen, Raspberry and Navel)"
+  },
+  {
+    "name": "Battle Suit (Nappa)",
+    "slot": "set",
+    "set": "Battle Suit (Nappa)",
+    "stats": {
+      "health": 2,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Clothing Shop; - 4 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece; - Frieza's Siege (battle Appule, Orlen, Raspberry and Navel)"
+  },
+  {
+    "name": "Battle Suit (Vegeta, on entry)",
+    "slot": "set",
+    "set": "Battle Suit (Vegeta, on entry)",
+    "stats": {
+      "health": -2,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Clothing Shop; - 4 400 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Battle Suit (Frieza Saga Vegeta)",
+    "slot": "set",
+    "set": "Battle Suit (Frieza Saga Vegeta)",
+    "stats": {
+      "health": -4,
+      "ki": 2,
+      "stamina": 2,
+      "basic": 2,
+      "strike": 2,
+      "blast": -4
+    },
+    "race": "",
+    "source": "Parallel Quest 22; - Clothing Shop; - 22 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Battle Suit (Gohan)",
+    "slot": "set",
+    "set": "Battle Suit (Gohan)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 2,
+      "basic": -2,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quest 28; - Clothing Shop; - 9 600 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Battle Suit (Krillin)",
+    "slot": "set",
+    "set": "Battle Suit (Krillin)",
+    "stats": {
+      "health": -2,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Parallel Quest 21; - Clothing Shop; - 9 600 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Training Suit",
+    "slot": "set",
+    "set": "Training Suit",
+    "stats": {
+      "health": -1,
+      "ki": 2,
+      "stamina": 2,
+      "basic": -1,
+      "strike": -1,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Parallel Quest 87; - Clothing Shop; - 9 800 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Battle Suit (Bardock)",
+    "slot": "set",
+    "set": "Battle Suit (Bardock)",
+    "stats": {
+      "health": 5,
+      "ki": -5,
+      "stamina": 5,
+      "basic": 5,
+      "strike": -5,
+      "blast": -5
+    },
+    "race": "",
+    "source": "Clothing Shop; - 60 000 Zeni/piece; - 5 TP Medals/piece; - 5 STP Medals/piece; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Battle Suit (Ginyu Force White)",
+    "slot": "set",
+    "set": "Battle Suit (Ginyu Force White)",
+    "stats": {
+      "health": -1,
+      "ki": -1,
+      "stamina": 2,
+      "basic": -1,
+      "strike": -1,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece; - Frieza's Siege (battle Appule, Orlen, Raspberry and Navel)"
+  },
+  {
+    "name": "Battle Suit (Ginyu Force Black)",
+    "slot": "set",
+    "set": "Battle Suit (Ginyu Force Black)",
+    "stats": {
+      "health": -1,
+      "ki": 2,
+      "stamina": -1,
+      "basic": -1,
+      "strike": -1,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Parallel Quest 13; - Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece; - Frieza's Siege (battle Appule, Orlen, Raspberry and Navel)"
+  },
+  {
+    "name": "Battle Suit (Cooler's Armored Squadron)",
+    "slot": "set",
+    "set": "Battle Suit (Cooler's Armored Squadron)",
+    "stats": {
+      "health": 3,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -3
+    },
+    "race": "",
+    "source": "Clothing Shop; - 12 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece; - Frieza's Siege (battle Appule, Orlen, Raspberry, Navel, Cooler (Fourth Form) \"Cooler (Fourth Form)\") and Cooler (Final Form) \"Cooler (Final Form)\"))"
+  },
+  {
+    "name": "Battle Suit (Turles)",
+    "slot": "set",
+    "set": "Battle Suit (Turles)",
+    "stats": {
+      "health": 4,
+      "ki": -2,
+      "stamina": -2,
+      "basic": 4,
+      "strike": -2,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Parallel Quest 12; - Clothing Shop; - 40 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Android 17's Clothes",
+    "slot": "set",
+    "set": "Android 17's Clothes",
+    "stats": {
+      "health": 2,
+      "ki": -1,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Clothing Shop; - 6 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Android 18's Clothes (RR)",
+    "slot": "set",
+    "set": "Android 18's Clothes (RR)",
+    "stats": {
+      "health": 0,
+      "ki": -1,
+      "stamina": 2,
+      "basic": 0,
+      "strike": 0,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Clothing Shop; - 6 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Beerus' Clothes",
+    "slot": "set",
+    "set": "Beerus' Clothes",
+    "stats": {
+      "health": -5,
+      "ki": 5,
+      "stamina": 5,
+      "basic": -5,
+      "strike": -5,
+      "blast": 5
+    },
+    "race": "",
+    "source": "Clothing Shop; - 80 000 Zeni/piece; - 5 TP Medals/piece; - 5 STP Medals/piece; - Crystal Raid Battle; - \"God of Destruction's Impulse\" Online Raid Quest reward"
+  },
+  {
+    "name": "Hercule's Clothes",
+    "slot": "set",
+    "set": "Hercule's Clothes",
+    "stats": {
+      "health": 1,
+      "ki": -1,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quest 30; - Clothing Shop; - 5 000 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece"
+  },
+  {
+    "name": "Majin Buu's Clothes",
+    "slot": "set",
+    "set": "Majin Buu's Clothes",
+    "stats": {
+      "health": 3,
+      "ki": 0,
+      "stamina": -3,
+      "basic": 3,
+      "strike": 0,
+      "blast": -3
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Dr. Gero's Clothes",
+    "slot": "set",
+    "set": "Dr. Gero's Clothes",
+    "stats": {
+      "health": -4,
+      "ki": 0,
+      "stamina": 2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Clothing Shop; - 6 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Android 19's Clothes",
+    "slot": "set",
+    "set": "Android 19's Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 3,
+      "basic": 0,
+      "strike": 0,
+      "blast": -3
+    },
+    "race": "",
+    "source": "Clothing Shop; - 6 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Android 16's Clothes",
+    "slot": "set",
+    "set": "Android 16's Clothes",
+    "stats": {
+      "health": -3,
+      "ki": 3,
+      "stamina": -3,
+      "basic": 3,
+      "strike": -3,
+      "blast": 3
+    },
+    "race": "",
+    "source": "Parallel Quest 46"
+  },
+  {
+    "name": "Videl's Clothes",
+    "slot": "set",
+    "set": "Videl's Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quest 89; - Clothing Shop; - 7 000 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece"
+  },
+  {
+    "name": "Trunks' CC Clothes",
+    "slot": "set",
+    "set": "Trunks' CC Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 3,
+      "stamina": -3,
+      "basic": 0,
+      "strike": 3,
+      "blast": -3
+    },
+    "race": "",
+    "source": "Clothing Shop; - 20 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Broly's Clothes",
+    "slot": "set",
+    "set": "Broly's Clothes",
+    "stats": {
+      "health": -5,
+      "ki": 5,
+      "stamina": -5,
+      "basic": 5,
+      "strike": -5,
+      "blast": 5
+    },
+    "race": "",
+    "source": "Parallel Quest 47; - Crystal Raid Battle; - \"Stop the Legendary Super Saiyan\" Online Raid Quest reward; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Vegito's Clothes",
+    "slot": "set",
+    "set": "Vegito's Clothes",
+    "stats": {
+      "health": 5,
+      "ki": 0,
+      "stamina": -5,
+      "basic": 5,
+      "strike": 0,
+      "blast": -5
+    },
+    "race": "",
+    "source": "Parallel Quest 59; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Gogeta's Clothes",
+    "slot": "set",
+    "set": "Gogeta's Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 5,
+      "stamina": -5,
+      "basic": 0,
+      "strike": 5,
+      "blast": -5
+    },
+    "race": "",
+    "source": "Parallel Quest 57; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Super 17's Clothes",
+    "slot": "set",
+    "set": "Super 17's Clothes",
+    "stats": {
+      "health": -4,
+      "ki": 4,
+      "stamina": 4,
+      "basic": 0,
+      "strike": 0,
+      "blast": -4
+    },
+    "race": "",
+    "source": "Parallel Quest 95; - Crystal Raid Battle; - \"The Ultimate Android Evolved\" Online Raid Quest reward; - Personal goal reward in a series of Red Riboon army themed world tournaments (Android 13 only, Android 16 only, Android 17 only, Android 18 only, Cell Jr. only, Super 17 only and Cell characters only) (1000 QPs to earn) **(only available once between 11/10/21 and 17/10/21)**"
+  },
+  {
+    "name": "Pan's Clothes",
+    "slot": "set",
+    "set": "Pan's Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 3,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quest 93"
+  },
+  {
+    "name": "Great Saiyaman Suit",
+    "slot": "set",
+    "set": "Great Saiyaman Suit",
+    "stats": {
+      "health": 3,
+      "ki": -3,
+      "stamina": 3,
+      "basic": -3,
+      "strike": 3,
+      "blast": -3
+    },
+    "race": "",
+    "source": "Hercule's House (complete \"The Stuff of Heroes\" quest) **(once only)**; - Clothing Shop; - 38 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Yamcha's Clothes",
+    "slot": "set",
+    "set": "Yamcha's Clothes",
+    "stats": {
+      "health": -2,
+      "ki": 0,
+      "stamina": -2,
+      "basic": 4,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (15 TP Medals/piece); - STP Medal Shop (15 STP Medals/piece)"
+  },
+  {
+    "name": "Gohan's High School Clothes",
+    "slot": "set",
+    "set": "Gohan's High School Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Talk to the Gohan (Adult) NPC in Conton City after clearing the \"A Momentous Galactic Battle\" Main Story quest **(once only)**"
+  },
+  {
+    "name": "Supreme Kai's Clothes",
+    "slot": "set",
+    "set": "Supreme Kai's Clothes",
+    "stats": {
+      "health": -2,
+      "ki": -2,
+      "stamina": 4,
+      "basic": -2,
+      "strike": 4,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Dabura's Clothes",
+    "slot": "set",
+    "set": "Dabura's Clothes",
+    "stats": {
+      "health": 4,
+      "ki": -2,
+      "stamina": 4,
+      "basic": -2,
+      "strike": -2,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Uub's Clothes",
+    "slot": "set",
+    "set": "Uub's Clothes",
+    "stats": {
+      "health": 2,
+      "ki": 0,
+      "stamina": -4,
+      "basic": 0,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Kid Chi-Chi's Clothes",
+    "slot": "set",
+    "set": "Kid Chi-Chi's Clothes",
+    "stats": {
+      "health": -2,
+      "ki": -2,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 4,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Talk to the Mint NPC in Conton City after clearing 20 Expert Missions **(once only)**"
+  },
+  {
+    "name": "Ox King's Clothes",
+    "slot": "set",
+    "set": "Ox King's Clothes",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": 0,
+      "basic": 4,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Spike the Devil Man Suit",
+    "slot": "set",
+    "set": "Spike the Devil Man Suit",
+    "stats": {
+      "health": -4,
+      "ki": 2,
+      "stamina": 2,
+      "basic": -4,
+      "strike": 2,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Krillin's Orin Temple Gi",
+    "slot": "set",
+    "set": "Krillin's Orin Temple Gi",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 1,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Talk to the Ushimitzu NPC in Conton City after buying all 4 pieces of the Training Temple Gi equipment **(once only)**"
+  },
+  {
+    "name": "Murasaki-Style Ninja Suit",
+    "slot": "set",
+    "set": "Murasaki-Style Ninja Suit",
+    "stats": {
+      "health": -1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 2,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Talk to the Omura NPC in Conton City after clearing 15 Expert Missions **(once only)**"
+  },
+  {
+    "name": "Lord Slug's Clothes",
+    "slot": "set",
+    "set": "Lord Slug's Clothes",
+    "stats": {
+      "health": -2,
+      "ki": 4,
+      "stamina": -2,
+      "basic": -2,
+      "strike": 4,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Parallel Quest 98; - Clothing Shop; - 20 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Mr. Popo's Clothes",
+    "slot": "set",
+    "set": "Mr. Popo's Clothes",
+    "stats": {
+      "health": 0,
+      "ki": 3,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Karinga Tribe Costume",
+    "slot": "set",
+    "set": "Karinga Tribe Costume",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Talk to the Mefla NPC in Conton City after clearing 5 Expert Missions **(once only)**"
+  },
+  {
+    "name": "Saiyuki Costume",
+    "slot": "set",
+    "set": "Saiyuki Costume",
+    "stats": {
+      "health": 4,
+      "ki": 0,
+      "stamina": 4,
+      "basic": -4,
+      "strike": 0,
+      "blast": -4
+    },
+    "race": "",
+    "source": "Talk to the Jeeja NPC after using the \"anguish\" emote **(only once)**"
+  },
+  {
+    "name": "Wild Rider Suit",
+    "slot": "set",
+    "set": "Wild Rider Suit",
+    "stats": {
+      "health": 2,
+      "ki": -2,
+      "stamina": 2,
+      "basic": 2,
+      "strike": -2,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Talk to the Couffi NPC after equipping any vehicle **(only once)**"
+  },
+  {
+    "name": "Android 18's Clothes (Casual)",
+    "slot": "set",
+    "set": "Android 18's Clothes (Casual)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 29"
+  },
+  {
+    "name": "GT Trunks' Clothes",
+    "slot": "set",
+    "set": "GT Trunks' Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (15 TP Medals/piece); - STP Medal Shop (15 STP Medals/piece)"
+  },
+  {
+    "name": "Launch Costume",
+    "slot": "set",
+    "set": "Launch Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Wazri NPC in Conton City after obtaining the Flying License **(once only)**"
+  },
+  {
+    "name": "Commander Red Costume",
+    "slot": "set",
+    "set": "Commander Red Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Zukkini NPC in Conton City after reaching level 5 **(once only)**"
+  },
+  {
+    "name": "King Kai Costume",
+    "slot": "set",
+    "set": "King Kai Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Zanilla NPC in Conton City after clearing Parallel Quest 19 for the first time **(once only)**"
+  },
+  {
+    "name": "Chi-Chi Costume",
+    "slot": "set",
+    "set": "Chi-Chi Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Resta NPC in Conton City after clearing Parallel Quest 12 for the first time **(once only)**"
+  },
+  {
+    "name": "General Blue Costume",
+    "slot": "set",
+    "set": "General Blue Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Fink NPC in Conton City after clearing the \"Android Warfare\" portion of the main story **(once only)**"
+  },
+  {
+    "name": "Bandages the Mummy Costume",
+    "slot": "set",
+    "set": "Bandages the Mummy Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Yahan NPC in Conton City after clearing 10 Expert Missions **(once only)**"
+  },
+  {
+    "name": "Fortuneteller Baba's Clothes",
+    "slot": "set",
+    "set": "Fortuneteller Baba's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Emperor Pilaf's Clothes",
+    "slot": "set",
+    "set": "Emperor Pilaf's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Gold Battle Suit",
+    "slot": "set",
+    "set": "Gold Battle Suit",
+    "stats": {
+      "health": 2,
+      "ki": 2,
+      "stamina": 2,
+      "basic": 2,
+      "strike": 2,
+      "blast": -4
+    },
+    "race": "",
+    "source": "Shenron's wishes **(once only)**; - Frieza's Siege (Battle Cooler (Fourth Form))"
+  },
+  {
+    "name": "Crystal Battle Suit",
+    "slot": "set",
+    "set": "Crystal Battle Suit",
+    "stats": {
+      "health": 2,
+      "ki": 2,
+      "stamina": 2,
+      "basic": 2,
+      "strike": -4,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Shenron's Wishes (after having wished for the Gold Battle Suit) **(once only)**; - Frieza's Siege (Battle Cooler (Final Form))"
+  },
+  {
+    "name": "Turtle Hermit's Aloha Shirt",
+    "slot": "set",
+    "set": "Turtle Hermit's Aloha Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Topaz NPC in Conton City after clearing 30 Expert Missions **(once only)**"
+  },
+  {
+    "name": "Mira's Clothes",
+    "slot": "set",
+    "set": "Mira's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 50 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Towa's Clothes",
+    "slot": "set",
+    "set": "Towa's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 50 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Whis Symbol Gi",
+    "slot": "set",
+    "set": "Whis Symbol Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 76"
+  },
+  {
+    "name": "Whis Symbol Battle Suit",
+    "slot": "set",
+    "set": "Whis Symbol Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 100"
+  },
+  {
+    "name": "Gohan's Tracksuit",
+    "slot": "set",
+    "set": "Gohan's Tracksuit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Taban NPC in Conton City after using the \"elite pose\" emote **(once only)**"
+  },
+  {
+    "name": "Videl Outfit",
+    "slot": "set",
+    "set": "Videl Outfit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 56"
+  },
+  {
+    "name": "Orange Star High School Outfit",
+    "slot": "set",
+    "set": "Orange Star High School Outfit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 1 000 Zeni/piece); - 1 TP Medal/piece; - 1 STP Medal/piece; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Jaco Suit",
+    "slot": "set",
+    "set": "Jaco Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Gohan's Clothes (Kid)",
+    "slot": "set",
+    "set": "Gohan's Clothes (Kid)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Battle Suit (King Vegeta)",
+    "slot": "set",
+    "set": "Battle Suit (King Vegeta)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 40 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Mutaito's Gi",
+    "slot": "set",
+    "set": "Mutaito's Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (20 TP Medals/piece); - STP Medal Shop (20 STP Medals/piece)"
+  },
+  {
+    "name": "Chiaotzu's Clothes (With Collar)",
+    "slot": "set",
+    "set": "Chiaotzu's Clothes (With Collar)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Vegeta's Clothes",
+    "slot": "set",
+    "set": "Vegeta's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 79"
+  },
+  {
+    "name": "Goku's Clothes (Casual)",
+    "slot": "set",
+    "set": "Goku's Clothes (Casual)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Goku day 2018 gift (9/8/18) **(once only)**; - Clothing Shop; - 13 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Majuub's clothes",
+    "slot": "set",
+    "set": "Majuub's clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Yamcha's Baseball Uniform",
+    "slot": "set",
+    "set": "Yamcha's Baseball Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 41; - Crystal Raid Battle; - \"Yamcha's Rampage\" Online Raid Quest reward"
+  },
+  {
+    "name": "Piccolo's School Clothes",
+    "slot": "set",
+    "set": "Piccolo's School Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 49; - Clothing Shop; - 18 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Super Baby 2's Clothes",
+    "slot": "set",
+    "set": "Super Baby 2's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "GT Vegeta's Clothes",
+    "slot": "set",
+    "set": "GT Vegeta's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 96"
+  },
+  {
+    "name": "Pikkon's Clothes",
+    "slot": "set",
+    "set": "Pikkon's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 30 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Goku's Work Clothes",
+    "slot": "set",
+    "set": "Goku's Work Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 69"
+  },
+  {
+    "name": "Goku's Tracksuit",
+    "slot": "set",
+    "set": "Goku's Tracksuit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 24 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Vegeta's Normal Clothes",
+    "slot": "set",
+    "set": "Vegeta's Normal Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Future Trunks's Clothes",
+    "slot": "set",
+    "set": "Future Trunks's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (20 TP Medals/piece); - STP Medal Shop (20 STP Medals/piece)"
+  },
+  {
+    "name": "Gohan's Gi (Adult)",
+    "slot": "set",
+    "set": "Gohan's Gi (Adult)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 65"
+  },
+  {
+    "name": "Chiaotzu's Clothes",
+    "slot": "set",
+    "set": "Chiaotzu's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Clothing Shop; - 2 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Cell's Suit (Perfect)",
+    "slot": "set",
+    "set": "Cell's Suit (Perfect)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 37"
+  },
+  {
+    "name": "Goku's Damaged Turtle Hermit Gi",
+    "slot": "set",
+    "set": "Goku's Damaged Turtle Hermit Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 2"
+  },
+  {
+    "name": "Frieza's Suit (Final Form)",
+    "slot": "set",
+    "set": "Frieza's Suit (Final Form)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 62; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Battle Suit (Fasha)",
+    "slot": "set",
+    "set": "Battle Suit (Fasha)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (20 TP Medals/piece); - STP Medal Shop (20 STP Medals/piece)"
+  },
+  {
+    "name": "Tracksuit (Dodoria Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Dodoria Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Dodoria)"
+  },
+  {
+    "name": "Tracksuit (Zarbon Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Zarbon Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Zarbon)"
+  },
+  {
+    "name": "Tracksuit (Guldo Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Guldo Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Guldo)"
+  },
+  {
+    "name": "Tracksuit (Jeice Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Jeice Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Jeice)"
+  },
+  {
+    "name": "Tracksuit (Burter Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Burter Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Burter)"
+  },
+  {
+    "name": "Tracksuit (Recoome Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Recoome Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Recoome)"
+  },
+  {
+    "name": "Tracksuit (Captain Ginyu Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Captain Ginyu Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Captain Ginyu)"
+  },
+  {
+    "name": "Tracksuit (Frieza Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Frieza Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Frieza (1st Form) \"Frieza (1st Form)\") who doesn't transform and Frieza (Final Form) \"Frieza (Final Form)\"))"
+  },
+  {
+    "name": "Tracksuit (Golden Frieza Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Golden Frieza Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Frieza (1st Form) who transforms and Golden Frieza)"
+  },
+  {
+    "name": "Tracksuit (Metal Cooler Colors)",
+    "slot": "set",
+    "set": "Tracksuit (Metal Cooler Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Frieza's Siege (battle Metal Cooler)"
+  },
+  {
+    "name": "Journey to the West Costume",
+    "slot": "set",
+    "set": "Journey to the West Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (30 TP Medals/piece); - STP Medal Shop (30 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (King Cold)",
+    "slot": "set",
+    "set": "Battle Suit (King Cold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (30 TP Medals/piece); - STP Medal Shop (30 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (Neiz)",
+    "slot": "set",
+    "set": "Battle Suit (Neiz)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (Dore)",
+    "slot": "set",
+    "set": "Battle Suit (Dore)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Mecha Frieza Suit",
+    "slot": "set",
+    "set": "Mecha Frieza Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (30 TP Medals/piece); - STP Medal Shop (30 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (Cabba)",
+    "slot": "set",
+    "set": "Battle Suit (Cabba)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 102"
+  },
+  {
+    "name": "Champa's Clothes",
+    "slot": "set",
+    "set": "Champa's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 101"
+  },
+  {
+    "name": "Bojack's Clothes",
+    "slot": "set",
+    "set": "Bojack's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece); - STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "Bido's Clothes",
+    "slot": "set",
+    "set": "Bido's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (30 TP Medals/piece); - STP Medal Shop (30 STP Medals/piece)"
+  },
+  {
+    "name": "Zangya's Clothes",
+    "slot": "set",
+    "set": "Zangya's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (30 TP Medals/piece); - STP Medal Shop (30 STP Medals/piece)"
+  },
+  {
+    "name": "Bujin's Clothes",
+    "slot": "set",
+    "set": "Bujin's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (80 TP Medals/piece); - STP Medal Shop (80 STP Medals/piece)"
+  },
+  {
+    "name": "Kogu's Clothes",
+    "slot": "set",
+    "set": "Kogu's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (80 TP Medals/piece); - STP Medal Shop (80 STP Medals/piece)"
+  },
+  {
+    "name": "Metal Cooler's Suit",
+    "slot": "set",
+    "set": "Metal Cooler's Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Crystal Raid Battle; - \"The Power of the Mask\" Online Raid Quest reward"
+  },
+  {
+    "name": "Android 15's Clothes",
+    "slot": "set",
+    "set": "Android 15's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (20 TP Medals/piece); - STP Medal Shop (20 STP Medals/piece)"
+  },
+  {
+    "name": "Android 14's Clothes",
+    "slot": "set",
+    "set": "Android 14's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 104"
+  },
+  {
+    "name": "Android 13's Clothes",
+    "slot": "set",
+    "set": "Android 13's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 105"
+  },
+  {
+    "name": "Super Android 13's Clothes",
+    "slot": "set",
+    "set": "Super Android 13's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 106"
+  },
+  {
+    "name": "Paragus's Clothes",
+    "slot": "set",
+    "set": "Paragus's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Personal Goal Reward in the World Tournament (Avatar only) (500/1000 QPs to earn)"
+  },
+  {
+    "name": "Angol's Clothes",
+    "slot": "set",
+    "set": "Angol's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (50 TP Medals/piece); - STP Medal Shop (50 STP Medals/piece)"
+  },
+  {
+    "name": "Great Priest's Clothes",
+    "slot": "set",
+    "set": "Great Priest's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (150 TP Medals/piece); - STP Medal Shop (150 STP Medals/piece)"
+  },
+  {
+    "name": "Magetta's Suit",
+    "slot": "set",
+    "set": "Magetta's Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (130 TP Medals/piece); - STP Medal Shop (130 STP Medals/piece)"
+  },
+  {
+    "name": "Future Mai's Clothes",
+    "slot": "set",
+    "set": "Future Mai's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 107"
+  },
+  {
+    "name": "Camo Bikini",
+    "slot": "set",
+    "set": "Camo Bikini",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Crystal Raid Battle; - \"The Ultimate Android\" Evolved Online Raid Quest reward; - Re-gifting mentor reward: Android 18 (1 random piece/gift); - Personal Goal Reward in the World Tournament (Female characters only) (500 QPs to earn); - 1st-5th place in the World Tournament (Female characters only) (5/5/18-6/5/18)"
+  },
+  {
+    "name": "Future Trunks's Clothes (Super)",
+    "slot": "set",
+    "set": "Future Trunks's Clothes (Super)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (200 TP Medals/piece); - STP Medal Shop (200 STP Medals/piece); - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Zamasu's Clothes",
+    "slot": "set",
+    "set": "Zamasu's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 109"
+  },
+  {
+    "name": "Goku Black's Clothes",
+    "slot": "set",
+    "set": "Goku Black's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 108"
+  },
+  {
+    "name": "Great Ape Suit",
+    "slot": "set",
+    "set": "Great Ape Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (70 TP Medals/piece); - STP Medal Shop (70 STP Medals/piece)"
+  },
+  {
+    "name": "Golden Great Ape Suit",
+    "slot": "set",
+    "set": "Golden Great Ape Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Crystal Raid Battle; - \"Revenge of the Tuffle: Reloaded\" Online Raid Quest reward; - \"Demented Deity\" Online Raid Quest reward; - Re-gifting mentor reward: Nappa (1 random piece/gift)"
+  },
+  {
+    "name": "Resistance Clothes",
+    "slot": "set",
+    "set": "Resistance Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 111"
+  },
+  {
+    "name": "Golden Turtle Hermit Gi",
+    "slot": "set",
+    "set": "Golden Turtle Hermit Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Crystal Raid Battle; - \"Demented Deity\" Online Raid Quest reward; - \"Zero Mortal Plan\" Online Raid Quest reward; - Re-gifting mentor reward: Goku (1 random piece/gift)"
+  },
+  {
+    "name": "Yajirobe's Clothes",
+    "slot": "set",
+    "set": "Yajirobe's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (50 TP Medals/piece); - STP Medal Shop (50 STP Medals/piece)"
+  },
+  {
+    "name": "Super Saiyan 4 Suit (Goku)",
+    "slot": "set",
+    "set": "Super Saiyan 4 Suit (Goku)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 110"
+  },
+  {
+    "name": "Amy's Battle Suit",
+    "slot": "set",
+    "set": "Amy's Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Talk to the Amy NPC in Conton City"
+  },
+  {
+    "name": "Pride Trooper Uniform",
+    "slot": "set",
+    "set": "Pride Trooper Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 114"
+  },
+  {
+    "name": "Ribrianne's Clothes",
+    "slot": "set",
+    "set": "Ribrianne's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 115"
+  },
+  {
+    "name": "Zen-Oh's Clothes",
+    "slot": "set",
+    "set": "Zen-Oh's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Crystal Raid Battle; - \"Demented Deity\" Online Raid Quest reward; - Re-gifting mentor reward: Whis (1 random piece/gift)"
+  },
+  {
+    "name": "Fused Zamasu's Clothes",
+    "slot": "set",
+    "set": "Fused Zamasu's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Crystal Raid Battle; - \"Demented Deity\" Online Raid Quest reward"
+  },
+  {
+    "name": "Android 21's Clothes",
+    "slot": "set",
+    "set": "Android 21's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Dragon Ball FighterZ launch crossover reward (only available for PS4 versions of the game) **(once only) (shortly available on 02/2018)**; - \"Kind-Hearted Killing Machine\" Online Raid Quest reward"
+  },
+  {
+    "name": "Arabian Costume",
+    "slot": "set",
+    "set": "Arabian Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 123"
+  },
+  {
+    "name": "Tapion's Clothes",
+    "slot": "set",
+    "set": "Tapion's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Get 2500 points in the Ranked Event lasting from 16/9/18 - 23/9/18; - Get 5000 points in the Ranked Event lasting from:; - 6/10/19 - 13/10/19; - 10/11/19 - 17/11/19; - 8/12/19 - 15/12/19; - 12/1/20 - 19/1/20; - \"Legendary Hero of Planet Konats\" Online Raid Quest reward"
+  },
+  {
+    "name": "Tapion's Clothes (Kid Trunks Colors)",
+    "slot": "set",
+    "set": "Tapion's Clothes (Kid Trunks Colors)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Get 2500 points in the Ranked Event lasting from:; - 30/9/18 - 7/10/18; - 6/10/19 - 13/10/19; - \"Time Patroller Takedown\" Online Raid Quest reward"
+  },
+  {
+    "name": "Tapion's Clothes (Red)",
+    "slot": "set",
+    "set": "Tapion's Clothes (Red)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Get 2500 points in the Ranked Event lasting from:; - 14/10/18 - 21/10/18; - 10/11/19 - 17/11/19; - \"Superior Shadow Dragon\" Online Raid Quest reward"
+  },
+  {
+    "name": "Tapion's Clothes (Blue)",
+    "slot": "set",
+    "set": "Tapion's Clothes (Blue)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Get 2500 points in the Ranked Event lasting from:; - 28/10/18 - 4/11/18; - 8/12/19 - 15/12/19; - \"Partaking of the Forbidden Fruit\" Online Raid Quest reward"
+  },
+  {
+    "name": "Tapion's Clothes (Yellow)",
+    "slot": "set",
+    "set": "Tapion's Clothes (Yellow)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Get 2500 points in the Ranked Event lasting from:; - 11/11/18 - 18/11/18; - 12/1/20 - 19/1/20; - \"Metallic Revenge\" Online Raid Quest reward"
+  },
+  {
+    "name": "Janemba Suit",
+    "slot": "set",
+    "set": "Janemba Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 127"
+  },
+  {
+    "name": "Santa Costume",
+    "slot": "set",
+    "set": "Santa Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"The Power of the Mask\" Online Raid Quest reward; - \"True Terror in Saiyan Form\" Online Raid Quest reward; - Personal Goal Reward in the World Tournament (Dragon Ball Super Part 2 (Upper Body and Lower Body (only once)) and Extra Pack 4 (Hand and Feet)) (500 QPs to earn each) **(only available once between 26/1/19 and 27/1/19)**"
+  },
+  {
+    "name": "Goku's Snowsuit",
+    "slot": "set",
+    "set": "Goku's Snowsuit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Stop the Legendary Super Saiyan\" Online Raid Quest reward; - \"Demented Deity\" Online Raid Quest reward **(only available twice: from 2/11/19 to 6/11/19, and from 14/8/25 to 21/8/25)**"
+  },
+  {
+    "name": "Vegeta's Snowsuit",
+    "slot": "set",
+    "set": "Vegeta's Snowsuit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Stop the Legendary Super Saiyan\" Online Raid Quest reward; - \"Demented Deity\" Online Raid Quest reward **(only available twice: from 2/11/19 to 6/11/19, and from 14/8/25 to 21/8/25)**"
+  },
+  {
+    "name": "Broly (Full Power Super Saiyan)'s Clothes",
+    "slot": "set",
+    "set": "Broly (Full Power Super Saiyan)'s Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 130"
+  },
+  {
+    "name": "SSGSS Gogeta's Clothes",
+    "slot": "set",
+    "set": "SSGSS Gogeta's Clothes",
+    "stats": {
+      "health": 2,
+      "ki": 2,
+      "stamina": 2,
+      "basic": 2,
+      "strike": 2,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Parallel Quest 131"
+  },
+  {
+    "name": "Kakunsa's Clothes",
+    "slot": "set",
+    "set": "Kakunsa's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 133"
+  },
+  {
+    "name": "Rozie's Clothes",
+    "slot": "set",
+    "set": "Rozie's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 135"
+  },
+  {
+    "name": "Android 21's Lab Uniform",
+    "slot": "set",
+    "set": "Android 21's Lab Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 139"
+  },
+  {
+    "name": "Universe 6 Baseball Uniform",
+    "slot": "set",
+    "set": "Universe 6 Baseball Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 142"
+  },
+  {
+    "name": "Universe 7 Baseball Uniform",
+    "slot": "set",
+    "set": "Universe 7 Baseball Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 139"
+  },
+  {
+    "name": "Majuub's Clothes (Gold)",
+    "slot": "set",
+    "set": "Majuub's Clothes (Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"The Ultimate Machine Mutant\" Online Raid Quest reward; - Re-gifting reward: Majuub (1 random piece/gift)"
+  },
+  {
+    "name": "Android 21's Lab Uniform (Gold)",
+    "slot": "set",
+    "set": "Android 21's Lab Uniform (Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Killer Appetite\" Online Raid Quest reward"
+  },
+  {
+    "name": "Goku's Final DBZ Gi",
+    "slot": "set",
+    "set": "Goku's Final DBZ Gi",
+    "stats": {
+      "health": 3,
+      "ki": 3,
+      "stamina": 3,
+      "basic": 3,
+      "strike": 3,
+      "blast": 3
+    },
+    "race": "",
+    "source": "After gifting Majuub his kid outfit set from the TP Medal Shop, battle and defeat him and Goku, and after that, defeat them again after selecting \"I want to have a serious match\""
+  },
+  {
+    "name": "Cheelai's Clothes",
+    "slot": "set",
+    "set": "Cheelai's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Impending Danger\" Online Raid Quest reward"
+  },
+  {
+    "name": "Broly's Battle Suit (w/Restraint)",
+    "slot": "set",
+    "set": "Broly's Battle Suit (w/Restraint)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"True Terror in Saiyan Form\" Online Raid Quest reward"
+  },
+  {
+    "name": "Broly's Battle Suit",
+    "slot": "set",
+    "set": "Broly's Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Time Patroller Takedown\" Online Raid Quest reward"
+  },
+  {
+    "name": "Supreme Kai of Time's Clothes",
+    "slot": "set",
+    "set": "Supreme Kai of Time's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Supreme Kai of Time's Trial\" Online Raid Quest reward"
+  },
+  {
+    "name": "Bardock (DB Super)'s Clothes",
+    "slot": "set",
+    "set": "Bardock (DB Super)'s Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 146"
+  },
+  {
+    "name": "Gine (DB Super)'s Clothes",
+    "slot": "set",
+    "set": "Gine (DB Super)'s Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 144"
+  },
+  {
+    "name": "Fu's Clothes",
+    "slot": "set",
+    "set": "Fu's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"The West Galaxy's Strongest\" Online Raid Quest reward"
+  },
+  {
+    "name": "Bulma (DB Super)'s Clothes",
+    "slot": "set",
+    "set": "Bulma (DB Super)'s Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Yamcha's Rampage\" Online Raid Quest reward"
+  },
+  {
+    "name": "Bergamo's Clothes",
+    "slot": "set",
+    "set": "Bergamo's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"The Battle to End all Battles\" Online Raid Quest reward"
+  },
+  {
+    "name": "Kale's Clothes",
+    "slot": "set",
+    "set": "Kale's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 148"
+  },
+  {
+    "name": "Caulifla's Clothes",
+    "slot": "set",
+    "set": "Caulifla's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 147"
+  },
+  {
+    "name": "Bulma (Kid)'s Clothes",
+    "slot": "set",
+    "set": "Bulma (Kid)'s Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 149"
+  },
+  {
+    "name": "Trunks's Final DBZ Clothes",
+    "slot": "set",
+    "set": "Trunks's Final DBZ Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Planet Sadala Warriors\" Online Raid Quest reward"
+  },
+  {
+    "name": "Android 17 (DB Super)'s Ranger Outfit",
+    "slot": "set",
+    "set": "Android 17 (DB Super)'s Ranger Outfit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 152"
+  },
+  {
+    "name": "King Vegeta (DBS)'s Battle Suit",
+    "slot": "set",
+    "set": "King Vegeta (DBS)'s Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 154"
+  },
+  {
+    "name": "Yamcha's White Gi",
+    "slot": "set",
+    "set": "Yamcha's White Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Goku's Challenge\" Online Raid Quest reward (Upper Body only); - \"Vegeta's Tough Training\" Online Raid Quest reward (Lower Body & Feet only); - \"True Terror in Saiyan Form\" Online Raid Quest reward (lower Body & Feet only) **(only once due to a mistake)**"
+  },
+  {
+    "name": "Oolong's Clothes",
+    "slot": "set",
+    "set": "Oolong's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Growing Pain\" Online Raid Quest random drop reward (only one piece may drop at a time)"
+  },
+  {
+    "name": "Pan's School Uniform",
+    "slot": "set",
+    "set": "Pan's School Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Red and Ready Super Hero\" Online Raid Quest reward; - \"Shenron's Gift\" Online Raid Quest reward"
+  },
+  {
+    "name": "Gamma 1's Clothes",
+    "slot": "set",
+    "set": "Gamma 1's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 157"
+  },
+  {
+    "name": "Gamma 2's Clothes",
+    "slot": "set",
+    "set": "Gamma 2's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 158"
+  },
+  {
+    "name": "Red Ribbon Soldier 94 Clothes",
+    "slot": "set",
+    "set": "Red Ribbon Soldier 94 Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 161"
+  },
+  {
+    "name": "Cell Max Suit",
+    "slot": "set",
+    "set": "Cell Max Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"The Ultimate Evil Activates\" Online Raid Quest reward; - \"The Beast Unleashed\" Online Raid Quest reward"
+  },
+  {
+    "name": "Dr. Hedo Suit",
+    "slot": "set",
+    "set": "Dr. Hedo Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 162"
+  },
+  {
+    "name": "Orange Piccolo's Clothes",
+    "slot": "set",
+    "set": "Orange Piccolo's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 169"
+  },
+  {
+    "name": "Videl (DB Super)'s Clothes",
+    "slot": "set",
+    "set": "Videl (DB Super)'s Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 170"
+  },
+  {
+    "name": "Beelzebub's Clothes",
+    "slot": "set",
+    "set": "Beelzebub's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Sand Land Crossover Log-in Bonus (14 days logged in between 24/5/24 - 24/6/24) **(once only)**"
+  },
+  {
+    "name": "Beelzebub T-Shirt",
+    "slot": "set",
+    "set": "Beelzebub T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Sand Land Crossover Log-in Bonus (gifted to all players who logged in between 22/5/24 - 30/5/24) **(once only)**"
+  },
+  {
+    "name": "Belmod's Clothes",
+    "slot": "set",
+    "set": "Belmod's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 176"
+  },
+  {
+    "name": "Goku (Mini)'s Gi",
+    "slot": "set",
+    "set": "Goku (Mini)'s Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 178"
+  },
+  {
+    "name": "Master Korin's Suit",
+    "slot": "set",
+    "set": "Master Korin's Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Limited Log-in Bonus (7 days logged in between 21/11/24 - 12/12/24) **(once only)**; - Time Patrol Support Pack DLC **(one full set only)**"
+  },
+  {
+    "name": "Broken Battle Suit (Frieza Saga Vegeta)",
+    "slot": "set",
+    "set": "Broken Battle Suit (Frieza Saga Vegeta)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (300 TP Medals/piece)"
+  },
+  {
+    "name": "Glorio's Clothes",
+    "slot": "set",
+    "set": "Glorio's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 181"
+  },
+  {
+    "name": "Panzy's Clothes",
+    "slot": "set",
+    "set": "Panzy's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 181"
+  },
+  {
+    "name": "SS4 Goku (DAIMA) Suit",
+    "slot": "set",
+    "set": "SS4 Goku (DAIMA) Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 179"
+  },
+  {
+    "name": "SS3 Vegeta (DAIMA) Battle Suit",
+    "slot": "set",
+    "set": "SS3 Vegeta (DAIMA) Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 180"
+  },
+  {
+    "name": "Golden Frieza Suit",
+    "slot": "set",
+    "set": "Golden Frieza Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 182"
+  },
+  {
+    "name": "Cheelai's Coat",
+    "slot": "set",
+    "set": "Cheelai's Coat",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 183"
+  },
+  {
+    "name": "Spopovich's Clothes",
+    "slot": "set",
+    "set": "Spopovich's Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (300 TP Medals/piece); - STP Medal Shop (300 STP Medals/piece)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 6 during the 1st Festival of Universes; - TP Medal Shop during the 1st Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 6, Gold)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 6, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 1st Festival of Universes (Rank 1); - TP Medal shop during the 1st Festival of Universes (30 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 6, Silver)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 6, Silver)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 1st Festival of Universes (Rank 2-10); - TP Medal shop during the 1st Festival of Universes (20 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 6, Bronze)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 6, Bronze)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 1st Festival of Universes (Rank 11-100); - TP Medal shop during the 1st Festival of Universes (10 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 7)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Choose Team Universe 7 during the 1st Festival of Universes; - TP Medal Shop during the 1st Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 7, Gold)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 7, Gold)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 1st Festival of Universes (Rank 1); - TP Medal shop during the 1st Festival of Universes (30 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 7, Silver)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 7, Silver)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 1st Festival of Universes (Rank 2-10); - TP Medal shop during the 1st Festival of Universes (20 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 7, Bronze)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 7, Bronze)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 1st Festival of Universes (Rank 11-100); - TP Medal shop during the 1st Festival of Universes (10 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 11)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Choose Team Universe 11 during the 1st Festival of Universes; - TP Medal Shop during the 1st Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 11, Gold)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 11, Gold)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 1st Festival of Universes (Rank 1); - TP Medal shop during the 1st Festival of Universes (30 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 11, Silver)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 11, Silver)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 1st Festival of Universes (Rank 2-10); - TP Medal shop during the 1st Festival of Universes (20 000 TP Medals)"
+  },
+  {
+    "name": "1st Festival Uniform (Universe 11, Bronze)",
+    "slot": "set",
+    "set": "1st Festival Uniform (Universe 11, Bronze)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 1st Festival of Universes (Rank 11-100); - TP Medal shop during the 1st Festival of Universes (10 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 6 during the 2nd Festival of Universes; - TP Medal Shop during the 2nd Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 6, Gold)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 6, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 2nd Festival of Universes (Rank 1); - TP Medal shop during the 2nd Festival of Universes (30 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 6, Silver)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 6, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-30 ( **Xbox**); - Rank 2-50 ( **Playstation**); - TP Medal shop during the 2nd Festival of Universes (20 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 6, Bronze)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 6, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 31-250 ( **Xbox**); - Rank 51-500 ( **Playstation**); - TP Medal shop during the 1st Festival of Universes (10 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 7)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 7 during the 2nd Festival of Universes; - TP Medal Shop during the 2nd Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 7, Gold)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 7, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 2nd Festival of Universes (Rank 1); - TP Medal shop during the 2nd Festival of Universes (30 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 7, Silver)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 7, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-30 ( **Xbox**); - Rank 2-50 ( **Playstation**); - TP Medal shop during the 2nd Festival of Universes (20 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 7, Bronze)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 7, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 31-250 ( **Xbox**); - Rank 51-500 ( **Playstation**); - TP Medal shop during the 2nd Festival of Universes (10 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 11)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 11 during the 2nd Festival of Universes; - TP Medal Shop during the 2nd Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 11, Gold)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 11, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 2nd Festival of Universes (Rank 1); - TP Medal shop during the 2nd Festival of Universes (30 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 11, Silver)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 11, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-30 ( **Xbox**); - Rank 2-50 ( **Playstation**); - TP Medal shop during the 2nd Festival of Universes (20 000 TP Medals)"
+  },
+  {
+    "name": "2nd Festival Uniform (Universe 11, Bronze)",
+    "slot": "set",
+    "set": "2nd Festival Uniform (Universe 11, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 31-250 ( **Xbox**); - Rank 51-500 ( **Playstation**); - TP Medal shop during the 2nd Festival of Universes (10 000 TP Medals)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 6 during the 3rd Festival of Universes; - TP Medal Shop during the 3rd Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 6, Gold)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 6, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 3rd Festival of Universes (Rank 1)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 6, Silver)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 6, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 3rd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-30 ( **Xbox**); - Rank 2-50 ( **Playstation**)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 6, Bronze)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 6, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 3rd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 31-250 ( **Xbox**); - Rank 51-500 ( **Playstation**)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 7)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 7 during the 3rd Festival of Universes; - TP Medal Shop during the 3rd Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 7, Gold)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 7, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 3rd Festival of Universes (Rank 1)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 7, Silver)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 7, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 3rd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-30 ( **Xbox**); - Rank 2-50 ( **Playstation**)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 7, Bronze)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 7, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 3rd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 31-250 ( **Xbox**); - Rank 51-500 ( **Playstation**)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 11)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 11 during the 3rd Festival of Universes; - TP Medal Shop during the 3rd Festival of Universes (3000 TP Medals)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 11, Gold)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 11, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 3rd Festival of Universes (Rank 1)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 11, Silver)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 11, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 3rd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-30 ( **Xbox**); - Rank 2-50 ( **Playstation**)"
+  },
+  {
+    "name": "3rd Festival Uniform (Universe 11, Bronze)",
+    "slot": "set",
+    "set": "3rd Festival Uniform (Universe 11, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 3rd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 31-250 ( **Xbox**); - Rank 51-500 ( **Playstation**)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 6 during the 4th Festival of Universes"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 6, Gold)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 6, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 2nd Festival of Universes (Rank 1)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 6, Silver)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 6, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-50 ( **Playstation, Xbox**)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 6, Bronze)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 6, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 6 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 51-500 ( **Playstation, Xbox**)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 7)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 7 during the 4th Festival of Universes"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 7, Gold)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 7, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 2nd Festival of Universes (Rank 1)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 7, Silver)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 7, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-50 ( **Playstation, Xbox**)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 7, Bronze)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 7, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 7 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 51-500 ( **Playstation, Xbox**)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 11)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Choose Team Universe 11 during the 4th Festival of Universes"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 11, Gold)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 11, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 2nd Festival of Universes (Rank 1)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 11, Silver)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 11, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 2-10 ( **Nintendo Switch**, **Steam**); - Rank 2-50 ( **Playstation, Xbox**)"
+  },
+  {
+    "name": "4th Festival Uniform (Universe 11, Bronze)",
+    "slot": "set",
+    "set": "4th Festival Uniform (Universe 11, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Weekly Team Universe 11 Glory Points ranking reward during the 2nd Festival of Universes; - Rank 11-100 ( **Nintendo Switch**, **Steam**); - Rank 51-500 ( **Playstation, Xbox**)"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 6, Gold)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 6, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 6, Silver)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 6, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 6, Bronze)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 6, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 7)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 7, Gold)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 7, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 7, Silver)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 7, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 7, Bronze)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 7, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 11)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 11, Gold)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 11, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 11, Silver)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 11, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "5th Festival Uniform (Universe 11, Bronze)",
+    "slot": "set",
+    "set": "5th Festival Uniform (Universe 11, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 6, Gold)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 6, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 6, Silver)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 6, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 6, Bronze)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 6, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 7)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 7, Gold)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 7, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 7, Silver)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 7, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 7, Bonze)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 7, Bonze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 11)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 11, Gold)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 11, Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 11, Silver)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 11, Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "6th Festival Uniform (Universe 11, Bronze)",
+    "slot": "set",
+    "set": "6th Festival Uniform (Universe 11, Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Festival Uniform (Universe 6)",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Festival Uniform (Universe 6)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Festival Uniform (Universe 7)",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Festival Uniform (Universe 7)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Festival Uniform (Universe 11)",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Festival Uniform (Universe 11)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Festival Uniform (Gold)",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Festival Uniform (Gold)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Festival Uniform (Silver)",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Festival Uniform (Silver)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Festival Uniform (Bronze)",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Festival Uniform (Bronze)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "**Unreleased**"
+  },
+  {
+    "name": "Festival Uniform",
+    "slot": "set",
+    "set": "Festival Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Participate in any edition of the Festival of Universes by choosing any of the three Universe **(once only/Festival)**"
+  },
+  {
+    "name": "Goku T-Shirt",
+    "slot": "set",
+    "set": "Goku T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Goku during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Zamasu T-Shirt",
+    "slot": "set",
+    "set": "Zamasu T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Zamasu during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "SSGSS Gogeta T-Shirt",
+    "slot": "set",
+    "set": "SSGSS Gogeta T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with SSGSS Gogeta during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Pan T-Shirt",
+    "slot": "set",
+    "set": "Pan T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Pan during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Krillin T-Shirt",
+    "slot": "set",
+    "set": "Krillin T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Krillin during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Videl T-Shirt",
+    "slot": "set",
+    "set": "Videl T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Videl during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Android 18 T-Shirt",
+    "slot": "set",
+    "set": "Android 18 T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Android 18 during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Cell (Perfect) T-Shirt",
+    "slot": "set",
+    "set": "Cell (Perfect) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Cell (Perfect) \"Cell (Perfect)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Nappa T-Shirt",
+    "slot": "set",
+    "set": "Nappa T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Nappa during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Hit T-Shirt",
+    "slot": "set",
+    "set": "Hit T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Hit during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Dabura T-Shirt",
+    "slot": "set",
+    "set": "Dabura T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Dabura during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Dyspo T-Shirt",
+    "slot": "set",
+    "set": "Dyspo T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Dyspo during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Jiren (Full Power) T-Shirt",
+    "slot": "set",
+    "set": "Jiren (Full Power) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Jiren (Full Power) \"Jiren (Full Power)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Kefla (Super Saiyan) T-Shirt",
+    "slot": "set",
+    "set": "Kefla (Super Saiyan) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Kefla (Super Saiyan) \"Kefla (Super Saiyan)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Goku Black (Super Saiyan Rosé) T-Shirt",
+    "slot": "set",
+    "set": "Goku Black (Super Saiyan Rosé) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Rosé Goku Black during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Android 17 T-Shirt",
+    "slot": "set",
+    "set": "Android 17 T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Android 17 during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Majin Buu T-Shirt",
+    "slot": "set",
+    "set": "Majin Buu T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Majin Buu during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Raditz T-Shirt",
+    "slot": "set",
+    "set": "Raditz T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Raditz during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Broly T-Shirt",
+    "slot": "set",
+    "set": "Broly T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Broly during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Gohan (Teen) T-Shirt",
+    "slot": "set",
+    "set": "Gohan (Teen) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Gohan (Teen) \"Gohan (Teen)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Gotenks T-Shirt",
+    "slot": "set",
+    "set": "Gotenks T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Gotenks during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Mr. Satan T-Shirt",
+    "slot": "set",
+    "set": "Mr. Satan T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Hercule during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Android 16 T-Shirt",
+    "slot": "set",
+    "set": "Android 16 T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Android 16 during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Goku (Ultra Instinct -Sign-) T-Shirt",
+    "slot": "set",
+    "set": "Goku (Ultra Instinct -Sign-) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Goku (Ultra Instinct -Sign-) \"Goku (Ultra Instinct -Sign-)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Vegeta T-Shirt",
+    "slot": "set",
+    "set": "Vegeta T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Vegeta during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Goten T-Shirt",
+    "slot": "set",
+    "set": "Goten T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Goten during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Frieza (1st Form) T-Shirt",
+    "slot": "set",
+    "set": "Frieza (1st Form) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Frieza (1st Form) \"Frieza (1st Form)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Piccolo T-Shirt",
+    "slot": "set",
+    "set": "Piccolo T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Piccolo during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Cabba T-Shirt",
+    "slot": "set",
+    "set": "Cabba T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Cabba during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Goku (Super Saiyan God T-Shirt",
+    "slot": "set",
+    "set": "Goku (Super Saiyan God T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Goku (Super Saiyan God) \"Goku (Super Saiyan God)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Gamma 1 T-Shirt",
+    "slot": "set",
+    "set": "Gamma 1 T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Gamma 1 during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Gamma 2 T-Shirt",
+    "slot": "set",
+    "set": "Gamma 2 T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Gamma 2 during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Videl (DB Super) T-Shirt",
+    "slot": "set",
+    "set": "Videl (DB Super) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Videl (DB Super) \"Videl (DB Super)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Gogeta (DB Super) T-Shirt",
+    "slot": "set",
+    "set": "Gogeta (DB Super) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Gogeta (DB Super) \"Gogeta (DB Super)\") during the Festival of Universes **(once only)**"
+  },
+  {
+    "name": "Ribrianne T-Shirt",
+    "slot": "set",
+    "set": "Ribrianne T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Ribrianne during the Festival of Universes **(once only) (unreleased)**"
+  },
+  {
+    "name": "Gohan (Beast) T-Shirt",
+    "slot": "set",
+    "set": "Gohan (Beast) T-Shirt",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Max Camaraderie with Gohan (Beast) \"Gohan (Beast)\") during the Festival of Universes **(once only) (unreleased)**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Commemorative T-shirt 1",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Commemorative T-shirt 1",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Limited Log-in Bonus (3 days logged in between 30/10/25 - 19/11/25) **(once only)**"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Commemorative T-shirt 2",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Commemorative T-shirt 2",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Limited Log-in Bonus (5 days logged in between 30/10/25 - 19/11/25) **(once only)**; - 550 Star Coins at the Star Coin Shop starting with the 5th Festival of Universes"
+  },
+  {
+    "name": "XENOVERSE 10th Anniversary Commemorative T-shirt 3",
+    "slot": "set",
+    "set": "XENOVERSE 10th Anniversary Commemorative T-shirt 3",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Limited Log-in Bonus (5 days logged in between 30/10/25 - 19/11/25) **(once only)**"
+  },
+  {
+    "name": "Uniform",
+    "slot": "set",
+    "set": "Uniform",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 400 Zeni/piece **(can't be bought with TP and STP Medals)**"
+  },
+  {
+    "name": "Ultimate Turtle Hermit Costume",
+    "slot": "set",
+    "set": "Ultimate Turtle Hermit Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Training Temple Gi",
+    "slot": "set",
+    "set": "Training Temple Gi",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 2 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "School Uniform (Male)",
+    "slot": "set",
+    "set": "School Uniform (Male)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 18 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Pilot Suit",
+    "slot": "set",
+    "set": "Pilot Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 30 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "4-Star Dragon Ball Costume",
+    "slot": "set",
+    "set": "4-Star Dragon Ball Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 50 000 Zeni/piece; - 5 TP Medals/piece; - 5 STP Medals/piece"
+  },
+  {
+    "name": "School Uniform (Female)",
+    "slot": "set",
+    "set": "School Uniform (Female)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling & Saiyan",
+    "source": "Clothing Shop; - 18 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Battle Suit",
+    "slot": "set",
+    "set": "Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Clothing Shop; - 400 Zeni/piece **(can't be bought with TP and STP Medals)**; - Guru's House (talk to the Mekuji NPC)"
+  },
+  {
+    "name": "Shingi Demon Battle Suit",
+    "slot": "set",
+    "set": "Shingi Demon Battle Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Clothing Shop; - 2 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece; - Guru's House (talk to the Mekuji NPC)"
+  },
+  {
+    "name": "Evil Sorceror Battle Tools",
+    "slot": "set",
+    "set": "Evil Sorceror Battle Tools",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece; - Guru's House (talk to the Mekuji NPC)"
+  },
+  {
+    "name": "Narak Warrior's Costume",
+    "slot": "set",
+    "set": "Narak Warrior's Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Clothing Shop; - 12 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Ancient Katas' Battle Costume",
+    "slot": "set",
+    "set": "Ancient Katas' Battle Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Clothing Shop; - 30 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "New Hide Battle Costume",
+    "slot": "set",
+    "set": "New Hide Battle Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Clothing Shop; - 50 000 Zeni/piece; - 5 TP Medals/piece; - 5 STP Medals/piece; - Frieza's Siege (battle Cooler (Final Form))"
+  },
+  {
+    "name": "Bio Suit",
+    "slot": "set",
+    "set": "Bio Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 400 Zeni/piece **(can't be bought with TP and STP Medals)**"
+  },
+  {
+    "name": "Hero Suit",
+    "slot": "set",
+    "set": "Hero Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 2 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Elite Suit",
+    "slot": "set",
+    "set": "Elite Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Berserker Suit",
+    "slot": "set",
+    "set": "Berserker Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 12 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Ultimate F Suit",
+    "slot": "set",
+    "set": "Ultimate F Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 25 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Cosmic Suit",
+    "slot": "set",
+    "set": "Cosmic Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 30 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Z Fighting Suit",
+    "slot": "set",
+    "set": "Z Fighting Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "Clothing Shop; - 50 000 Zeni/piece; - 5 TP Medals/piece; - 5 STP Medals/piece; - Frieza's Siege (battle Cooler (Fourth Form) and Cooler (Final Form))"
+  },
+  {
+    "name": "Buu-gi",
+    "slot": "set",
+    "set": "Buu-gi",
+    "stats": {
+      "health": 0,
+      "ki": 1,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "Majin",
+    "source": "Clothing Shop; - 400 Zeni/piece **(can't be bought with TP and STP Medals)**"
+  },
+  {
+    "name": "Buu-gi Gravity",
+    "slot": "set",
+    "set": "Buu-gi Gravity",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": 1,
+      "basic": -1,
+      "strike": 0,
+      "blast": -1
+    },
+    "race": "Majin",
+    "source": "Clothing Shop; - 2 000 Zeni/piece; - 2 TP Medals/piece; - 2 STP Medals/piece"
+  },
+  {
+    "name": "Dyno Woo-gi",
+    "slot": "set",
+    "set": "Dyno Woo-gi",
+    "stats": {
+      "health": 5,
+      "ki": 0,
+      "stamina": -5,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "Majin",
+    "source": "Clothing Shop; - 10 000 Zeni/piece; - 3 TP Medals/piece; - 3 STP Medals/piece"
+  },
+  {
+    "name": "Dynamic Strong Suit",
+    "slot": "set",
+    "set": "Dynamic Strong Suit",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": -2,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "Majin",
+    "source": "Clothing Shop; - 25 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Fun Suit",
+    "slot": "set",
+    "set": "Fun Suit",
+    "stats": {
+      "health": 3,
+      "ki": 3,
+      "stamina": -3,
+      "basic": -3,
+      "strike": -3,
+      "blast": 3
+    },
+    "race": "Majin",
+    "source": "Clothing Shop; - 30 000 Zeni/piece; - 4 TP Medals/piece; - 4 STP Medals/piece"
+  },
+  {
+    "name": "Light Heart Suit",
+    "slot": "set",
+    "set": "Light Heart Suit",
+    "stats": {
+      "health": 5,
+      "ki": 5,
+      "stamina": 5,
+      "basic": -5,
+      "strike": -5,
+      "blast": -5
+    },
+    "race": "Majin",
+    "source": "Clothing Shop; - 50 000 Zeni/piece; - 5 TP Medals/piece; - 5 STP Medals/piece"
+  },
+  {
+    "name": "Time Patroller Suit",
+    "slot": "set",
+    "set": "Time Patroller Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Frieza Race",
+    "source": "School Quest \"Final Advancement Test - Super Class\" quest (get Z rank on all other advancement tests to unlock this one)"
+  },
+  {
+    "name": "Gi (Turtle)",
+    "slot": "set",
+    "set": "Gi (Turtle)",
+    "stats": {
+      "health": 4,
+      "ki": -2,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "TP Medal Shop (15 TP Medals/piece); - STP Medal Shop (15 STP Medals/piece)"
+  },
+  {
+    "name": "Gi (Crane)",
+    "slot": "set",
+    "set": "Gi (Crane)",
+    "stats": {
+      "health": 0,
+      "ki": 4,
+      "stamina": -2,
+      "basic": 0,
+      "strike": -2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (15 TP Medals/piece); - STP Medal Shop (15 STP Medals/piece)"
+  },
+  {
+    "name": "Gi (Demon)",
+    "slot": "set",
+    "set": "Gi (Demon)",
+    "stats": {
+      "health": -2,
+      "ki": -2,
+      "stamina": 4,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Gi (Ginyu Force)",
+    "slot": "set",
+    "set": "Gi (Ginyu Force)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 4,
+      "strike": -2,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"Stupid Little Brother\" Quest) (Cooler has to be chosen over Frieza) **(once only)**"
+  },
+  {
+    "name": "Gi (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Gi (Red Ribbon Army)",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 4,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (15 TP Medals/piece); - STP Medal Shop (15 STP Medals/piece)"
+  },
+  {
+    "name": "Gi (CC)",
+    "slot": "set",
+    "set": "Gi (CC)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": -2,
+      "strike": -2,
+      "blast": 4
+    },
+    "race": "",
+    "source": "Capsule Corp. (Clear the \"Sparring with Vegeta - Intermediate\" Quest) **(once only)**"
+  },
+  {
+    "name": "Ninja Suit (Turtle)",
+    "slot": "set",
+    "set": "Ninja Suit (Turtle)",
+    "stats": {
+      "health": -2,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 1,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Ninja Suit (Crane)",
+    "slot": "set",
+    "set": "Ninja Suit (Crane)",
+    "stats": {
+      "health": 0,
+      "ki": 1,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Ninja Suit (Demon)",
+    "slot": "set",
+    "set": "Ninja Suit (Demon)",
+    "stats": {
+      "health": 0,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 0,
+      "strike": -2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Ninja Suit (Ginyu Force)",
+    "slot": "set",
+    "set": "Ninja Suit (Ginyu Force)",
+    "stats": {
+      "health": 0,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 0,
+      "strike": -2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"Surpass the Captain!\" Quest) **(once only)**"
+  },
+  {
+    "name": "Ninja Suit (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Ninja Suit (Red Ribbon Army)",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": 1,
+      "basic": -2,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Ninja Suit (CC)",
+    "slot": "set",
+    "set": "Ninja Suit (CC)",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quets 16"
+  },
+  {
+    "name": "Battle Suit (Turtle)",
+    "slot": "set",
+    "set": "Battle Suit (Turtle)",
+    "stats": {
+      "health": 2,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (Crane)",
+    "slot": "set",
+    "set": "Battle Suit (Crane)",
+    "stats": {
+      "health": 0,
+      "ki": 2,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (Demon)",
+    "slot": "set",
+    "set": "Battle Suit (Demon)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Battle Suit (Ginyu Force)",
+    "slot": "set",
+    "set": "Battle Suit (Ginyu Force)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 2,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"The Emperor's Power\" Quest) (Frieza has to be chosen over Cooler) **(once only)**"
+  },
+  {
+    "name": "Battle Suit (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Battle Suit (Red Ribbon Army)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (CC)",
+    "slot": "set",
+    "set": "Battle Suit (CC)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Parallel Quest 61"
+  },
+  {
+    "name": "Qipao (Turtle)",
+    "slot": "set",
+    "set": "Qipao (Turtle)",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Qipao (Crane)",
+    "slot": "set",
+    "set": "Qipao (Crane)",
+    "stats": {
+      "health": 0,
+      "ki": 1,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Qipao (Demon)",
+    "slot": "set",
+    "set": "Qipao (Demon)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 0,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Qipao (Ginyu Force)",
+    "slot": "set",
+    "set": "Qipao (Ginyu Force)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 1,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"Fed Up With Narcissists!\" Quest) (Zarbon has to be chosen over Dodoria) **(once only)**"
+  },
+  {
+    "name": "Qipao (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Qipao (Red Ribbon Army)",
+    "stats": {
+      "health": -1,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Qipao (CC)",
+    "slot": "set",
+    "set": "Qipao (CC)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Parallel Quest 73"
+  },
+  {
+    "name": "Baseball Uniform (Turtle)",
+    "slot": "set",
+    "set": "Baseball Uniform (Turtle)",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Baseball Uniform (Crane)",
+    "slot": "set",
+    "set": "Baseball Uniform (Crane)",
+    "stats": {
+      "health": -2,
+      "ki": 0,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Baseball Uniform (Demon)",
+    "slot": "set",
+    "set": "Baseball Uniform (Demon)",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Baseball Uniform (Ginyu Force)",
+    "slot": "set",
+    "set": "Baseball Uniform (Ginyu Force)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 1,
+      "basic": -2,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"Sick and Tired of That Spiky Head!\" Quest) (Dodoria has to be chosen over Zarbon) **(once only)**"
+  },
+  {
+    "name": "Baseball Uniform (RR Army)",
+    "slot": "set",
+    "set": "Baseball Uniform (RR Army)",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Baseball Uniform (CC)",
+    "slot": "set",
+    "set": "Baseball Uniform (CC)",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": 0,
+      "basic": -2,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Parallel Quest 15"
+  },
+  {
+    "name": "Training Suit (Turtle)",
+    "slot": "set",
+    "set": "Training Suit (Turtle)",
+    "stats": {
+      "health": 3,
+      "ki": 0,
+      "stamina": -3,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Training Suit (Crane)",
+    "slot": "set",
+    "set": "Training Suit (Crane)",
+    "stats": {
+      "health": 0,
+      "ki": 3,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -3
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Training Suit (Demon)",
+    "slot": "set",
+    "set": "Training Suit (Demon)",
+    "stats": {
+      "health": -3,
+      "ki": 0,
+      "stamina": 3,
+      "basic": 0,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Training Suit (Ginyu Force)",
+    "slot": "set",
+    "set": "Training Suit (Ginyu Force)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -3,
+      "basic": 3,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"Frieza's Enlistment Test!\" Quest) **(once only)**"
+  },
+  {
+    "name": "Training Suit (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Training Suit (Red Ribbon Army)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 3,
+      "blast": -3
+    },
+    "race": "",
+    "source": "TP Medal Shop (10 TP Medals/piece); - STP Medal Shop (10 STP Medals/piece)"
+  },
+  {
+    "name": "Training Suit (CC)",
+    "slot": "set",
+    "set": "Training Suit (CC)",
+    "stats": {
+      "health": 0,
+      "ki": -3,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 3
+    },
+    "race": "",
+    "source": "Capsule Corp. (Clear the \"Sparring with Vegeta - Easy\" Quest) **(once only)**"
+  },
+  {
+    "name": "Hero Suit (Turtle)",
+    "slot": "set",
+    "set": "Hero Suit (Turtle)",
+    "stats": {
+      "health": -1,
+      "ki": 1,
+      "stamina": -1,
+      "basic": 1,
+      "strike": -1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Hero Suit (Crane)",
+    "slot": "set",
+    "set": "Hero Suit (Crane)",
+    "stats": {
+      "health": -1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": -1,
+      "strike": -1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Hero Suit (Demon)",
+    "slot": "set",
+    "set": "Hero Suit (Demon)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": -1,
+      "basic": -1,
+      "strike": -1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Hero Suit (Ginyu Force)",
+    "slot": "set",
+    "set": "Hero Suit (Ginyu Force)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": -1,
+      "strike": -1,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"The Emperor's Power 4\" Quest) (Frieza has to be chosen over Cooler) **(once only)**"
+  },
+  {
+    "name": "Hero Suit (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Hero Suit (Red Ribbon Army)",
+    "stats": {
+      "health": 1,
+      "ki": -1,
+      "stamina": 1,
+      "basic": -1,
+      "strike": 1,
+      "blast": -1
+    },
+    "race": "",
+    "source": "TP Medal Shop (5 TP Medals/piece); - STP Medal Shop (5 STP Medals/piece)"
+  },
+  {
+    "name": "Hero Suit (CC)",
+    "slot": "set",
+    "set": "Hero Suit (CC)",
+    "stats": {
+      "health": 1,
+      "ki": -1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": -1,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Capsule Corp. (Clear the \"Final Showdown with Vegeta!\" Quest) **(once only)**"
+  },
+  {
+    "name": "Elite Suit (Turtle)",
+    "slot": "set",
+    "set": "Elite Suit (Turtle)",
+    "stats": {
+      "health": -2,
+      "ki": 1,
+      "stamina": 1,
+      "basic": -2,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Elite Suit (Crane)",
+    "slot": "set",
+    "set": "Elite Suit (Crane)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": -2,
+      "basic": 1,
+      "strike": 1,
+      "blast": -2
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Elite Suit (Demon)",
+    "slot": "set",
+    "set": "Elite Suit (Demon)",
+    "stats": {
+      "health": 1,
+      "ki": -2,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Majin Buu's House (feed a yellow majin Kid) (gives full equipment set)"
+  },
+  {
+    "name": "Elite Suit (Ginyu Force)",
+    "slot": "set",
+    "set": "Elite Suit (Ginyu Force)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": -2,
+      "strike": -2,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Frieza's Spaceship (Clear the \"The Emperor's Power 4\" Quest) (Cooler has to be chosen over Frieza) **(once only)**"
+  },
+  {
+    "name": "Elite Suit (Red Ribbon Army)",
+    "slot": "set",
+    "set": "Elite Suit (Red Ribbon Army)",
+    "stats": {
+      "health": -2,
+      "ki": 2,
+      "stamina": -2,
+      "basic": 1,
+      "strike": 1,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Elite Suit (CC)",
+    "slot": "set",
+    "set": "Elite Suit (CC)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": -2,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Capsule Corp. (Clear the \"Sparring with Vegeta - Advanced\" Quest) **(once only)**"
+  },
+  {
+    "name": "Trendy Work Clothes",
+    "slot": "set",
+    "set": "Trendy Work Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Guru's House (talk to the Mekuji NPC)"
+  },
+  {
+    "name": "Trendy Suit",
+    "slot": "set",
+    "set": "Trendy Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"An Invitation from Cell\" Online Raid Quest reward; - \"Revenge of the Tuffle: Reloaded\" Online Raid Quest reward (only Upper Body and Lower Body) **(no longer available)**; - \"Defiler of this World and the Next\" Online Raid Quest reward (only Feet); - Re-gifting mentor reward: Hercule (1 random piece/gift)"
+  },
+  {
+    "name": "The Latest Fashion",
+    "slot": "set",
+    "set": "The Latest Fashion",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 23 (a random piece of equipment might drop if a Time Patroller is defeated); - Clothing Shop; - 3 000 Zeni/piece; - 1 TP Medal/piece; - 1 STP Medal/piece"
+  },
+  {
+    "name": "Time Patroller Jacket (Male Earthling exclusive)",
+    "slot": "set",
+    "set": "Time Patroller Jacket (Male Earthling exclusive)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling",
+    "source": "Default clothing set given to Earthlings (Male)"
+  },
+  {
+    "name": "Time Patroller Jacket (Female Earthling exclusive)",
+    "slot": "set",
+    "set": "Time Patroller Jacket (Female Earthling exclusive)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Earthling",
+    "source": "Default clothing set given to Earthlings (female)"
+  },
+  {
+    "name": "Battle Suit (Time Patroller) (Male Saiyan exclusive)",
+    "slot": "set",
+    "set": "Battle Suit (Time Patroller) (Male Saiyan exclusive)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Saiyan",
+    "source": "Default clothing set given to Saiyans (Male)"
+  },
+  {
+    "name": "Battle Suit (Time Patroller) (Female Saiyan exclusive)",
+    "slot": "set",
+    "set": "Battle Suit (Time Patroller) (Female Saiyan exclusive)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Saiyan",
+    "source": "Default clothing set given to Saiyans (female)"
+  },
+  {
+    "name": "Time Patroller Battle Gear",
+    "slot": "set",
+    "set": "Time Patroller Battle Gear",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Namekian",
+    "source": "Default clothing set given to Namekians"
+  },
+  {
+    "name": "Time Patrol Gi (Male Majin exclusive)",
+    "slot": "set",
+    "set": "Time Patrol Gi (Male Majin exclusive)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Majin",
+    "source": "Default clothing set given to Majins (Male)"
+  },
+  {
+    "name": "Time Patrol Gi (Female Majin exclusive)",
+    "slot": "set",
+    "set": "Time Patrol Gi (Female Majin exclusive)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "Majin",
+    "source": "Default clothing set given to Majins (female)"
+  },
+  {
+    "name": "Time Patrol Logo Suit",
+    "slot": "set",
+    "set": "Time Patrol Logo Suit",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (3 TP Medals/piece); - STP Medal Shop (3 STP Medals/piece)"
+  },
+  {
+    "name": "Open Beta Outfit",
+    "slot": "set",
+    "set": "Open Beta Outfit",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 1,
+      "strike": 0,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Reward for those who played the open beta of the game"
+  },
+  {
+    "name": "1-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "1-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": 2,
+      "ki": -2,
+      "stamina": 2,
+      "basic": -2,
+      "strike": 0,
+      "blast": 0
+    },
+    "race": "",
+    "source": "World Tournament reward **(not all World Tournaments)**"
+  },
+  {
+    "name": "2-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "2-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": -2,
+      "ki": 2,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "World Tournament reward **(not all World Tournaments)**"
+  },
+  {
+    "name": "3-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "3-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": 0,
+      "ki": 2,
+      "stamina": -2,
+      "basic": -2,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Participation prize in the Avatar only World Tournament **(last available: 2/11/19)**"
+  },
+  {
+    "name": "4-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "4-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": 2,
+      "ki": -2,
+      "stamina": 0,
+      "basic": 2,
+      "strike": -2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Participation prize in the Avatar only World Tournament **(last available: 1/8/20 - 2/8/20)**"
+  },
+  {
+    "name": "5-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "5-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -2,
+      "basic": 2,
+      "strike": 2,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Participation prize in the Avatar only World Tournament **(last available: 27/12/20)**"
+  },
+  {
+    "name": "6-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "6-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": -2,
+      "basic": 2,
+      "strike": 0,
+      "blast": 2
+    },
+    "race": "",
+    "source": "World Tournament reward **(not all World Tournaments)**; - \"Million Raid Quest\" Online Raid Quest reward"
+  },
+  {
+    "name": "7-Star Dragon Ball Tournament Outfit",
+    "slot": "set",
+    "set": "7-Star Dragon Ball Tournament Outfit",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": -2,
+      "basic": 0,
+      "strike": 2,
+      "blast": 2
+    },
+    "race": "",
+    "source": "World Tournament reward **(not all World Tournaments)**"
+  },
+  {
+    "name": "Trendy Swim Shorts",
+    "slot": "set",
+    "set": "Trendy Swim Shorts",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"God of Destruction's Impulse\" Online Raid Quest reward; - Personal goal reward in the World Tournament (Summer Part 2) (500/2000 QPs to earn); - Ranking Prize in the Zarbon only, Appule only and Raspberry only World Tournaments **(last available: 2017)**"
+  },
+  {
+    "name": "Trendy Bikini",
+    "slot": "set",
+    "set": "Trendy Bikini",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"God of Destruction's Impulse\" Online Raid Quest reward; - Re-gifting mentor reward: Videl (1 random piece/gift); - Personal goal reward in the World Tournament (Summer Part 1) (500/2000 QPs to earn); - Ranking Prize in the Nail only, God of Destruction Beerus only and Gof of Destruction Champa only World Tournaments **(last available: 2017)**"
+  },
+  {
+    "name": "Tuxedo",
+    "slot": "set",
+    "set": "Tuxedo",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 121"
+  },
+  {
+    "name": "Wedding Dress",
+    "slot": "set",
+    "set": "Wedding Dress",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 121"
+  },
+  {
+    "name": "Sumo Wrestler Costume",
+    "slot": "set",
+    "set": "Sumo Wrestler Costume",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "\"Humanity's Greatest Threat\" Online Raid Quest reward"
+  },
+  {
+    "name": "Boxer Costume",
+    "slot": "set",
+    "set": "Boxer Costume",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -3,
+      "basic": 0,
+      "strike": 3,
+      "blast": 0
+    },
+    "race": "",
+    "source": "\"From Dust to Dust\" Online Raid Quest reward"
+  },
+  {
+    "name": "Goku's Turtle Hermit Gi (Custom)",
+    "slot": "set",
+    "set": "Goku's Turtle Hermit Gi (Custom)",
+    "stats": {
+      "health": 1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": -1,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Earn 37 500 Glory Points total during the 1st Festival of Universes"
+  },
+  {
+    "name": "Demon Clothes (Piccolo, with Cape, Custom)",
+    "slot": "set",
+    "set": "Demon Clothes (Piccolo, with Cape, Custom)",
+    "stats": {
+      "health": 0,
+      "ki": -2,
+      "stamina": 1,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Earn 9 500 Glory Points total during the 1st Festival of Universes"
+  },
+  {
+    "name": "King Kai Costume (Custom)",
+    "slot": "set",
+    "set": "King Kai Costume (Custom)",
+    "stats": {
+      "health": -3,
+      "ki": 3,
+      "stamina": -3,
+      "basic": 0,
+      "strike": 0,
+      "blast": 3
+    },
+    "race": "",
+    "source": "Earn 29 000 Glory Points total during the 1st Festival of Universes"
+  },
+  {
+    "name": "Android 17's Clothes (Custom)",
+    "slot": "set",
+    "set": "Android 17's Clothes (Custom)",
+    "stats": {
+      "health": 2,
+      "ki": -1,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": -1
+    },
+    "race": "",
+    "source": "Earn 9 500 Glory Points total during the 2nd Festival of Universes"
+  },
+  {
+    "name": "Beerus's Clothes (Custom)",
+    "slot": "set",
+    "set": "Beerus's Clothes (Custom)",
+    "stats": {
+      "health": -5,
+      "ki": 5,
+      "stamina": 5,
+      "basic": -5,
+      "strike": -5,
+      "blast": 5
+    },
+    "race": "",
+    "source": "Earn 29 000 Glory Points total during the 2nd Festival of Universes"
+  },
+  {
+    "name": "Pride Trooper Uniform (Custom)",
+    "slot": "set",
+    "set": "Pride Trooper Uniform (Custom)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -5,
+      "basic": 5,
+      "strike": 5,
+      "blast": -5
+    },
+    "race": "",
+    "source": "TP Medal Shop (200 TP Medals/piece); - STP Medal Shop (200 TP STP Medals/piece)"
+  },
+  {
+    "name": "Battle Suit (Vegeta, on entry) (Custom)",
+    "slot": "set",
+    "set": "Battle Suit (Vegeta, on entry) (Custom)",
+    "stats": {
+      "health": -2,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": 1,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universe; - 550 Star Coins for Upper Body; - 50 Star Coins shop for Hands; - 250 Star Coins fo Feet"
+  },
+  {
+    "name": "Videl's Clothes (Custom)",
+    "slot": "set",
+    "set": "Videl's Clothes (Custom)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Android 18's Clothes (Casual) (Custom)",
+    "slot": "set",
+    "set": "Android 18's Clothes (Casual) (Custom)",
+    "stats": {
+      "health": -3,
+      "ki": 0,
+      "stamina": 3,
+      "basic": 3,
+      "strike": 0,
+      "blast": -3
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Coins for Lower Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Gohan's Tracksuit (Custom)",
+    "slot": "set",
+    "set": "Gohan's Tracksuit (Custom)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 0,
+      "blast": 1
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet; - **Due to a mistake, the full set was awarded to those having earned a total of at least 29 000 glory points during the 3rd Festival of Universes**"
+  },
+  {
+    "name": "Orange Star High School T-Shirt (Custom)",
+    "slot": "set",
+    "set": "Orange Star High School T-Shirt (Custom)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 0,
+      "strike": 1,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Gohan's Gi (Adult) (Custom)",
+    "slot": "set",
+    "set": "Gohan's Gi (Adult) (Custom)",
+    "stats": {
+      "health": 4,
+      "ki": -4,
+      "stamina": 4,
+      "basic": 4,
+      "strike": -4,
+      "blast": -4
+    },
+    "race": "",
+    "source": "Earn 37 500 Glory Points total during the 2nd Festival of Universes"
+  },
+  {
+    "name": "Journey to the West Costume (Custom)",
+    "slot": "set",
+    "set": "Journey to the West Costume (Custom)",
+    "stats": {
+      "health": -4,
+      "ki": 0,
+      "stamina": -4,
+      "basic": 4,
+      "strike": 0,
+      "blast": 4
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece); - STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "Zen-Oh's Clothes (Custom)",
+    "slot": "set",
+    "set": "Zen-Oh's Clothes (Custom)",
+    "stats": {
+      "health": 1,
+      "ki": 1,
+      "stamina": 1,
+      "basic": 1,
+      "strike": -2,
+      "blast": 1
+    },
+    "race": "",
+    "source": "TP Medal Shop (200 TP Medals/piece); - STP Medal Shop (200 STP Medals/piece)"
+  },
+  {
+    "name": "Fused Zamasu's Clothes (Custom)",
+    "slot": "set",
+    "set": "Fused Zamasu's Clothes (Custom)",
+    "stats": {
+      "health": -5,
+      "ki": -5,
+      "stamina": 5,
+      "basic": 5,
+      "strike": -5,
+      "blast": 5
+    },
+    "race": "",
+    "source": "TP Medal Shop (300 TP Medals/piece); - STP Medal Shop (300 STP Medals/piece)"
+  },
+  {
+    "name": "Broly's Battle Suit (w/Restraint) (Custom)",
+    "slot": "set",
+    "set": "Broly's Battle Suit (w/Restraint) (Custom)",
+    "stats": {
+      "health": 0,
+      "ki": -3,
+      "stamina": 3,
+      "basic": 0,
+      "strike": 3,
+      "blast": -3
+    },
+    "race": "",
+    "source": "TP Medal Shop (150 TP Medals/piece); - STP Medal Shop (150 STP Medals/piece)"
+  },
+  {
+    "name": "Supreme Kai of Time's Clothes (Custom)",
+    "slot": "set",
+    "set": "Supreme Kai of Time's Clothes (Custom)",
+    "stats": {
+      "health": 2,
+      "ki": 2,
+      "stamina": 2,
+      "basic": 2,
+      "strike": -4,
+      "blast": -4
+    },
+    "race": "",
+    "source": "TP Medal Shop (300 TP Medals/piece); - STP Medal Shop (300 STP Medals/piece)"
+  },
+  {
+    "name": "Bandages the Mummy Costume (Custom)",
+    "slot": "set",
+    "set": "Bandages the Mummy Costume (Custom)",
+    "stats": {
+      "health": -1,
+      "ki": 0,
+      "stamina": -1,
+      "basic": 0,
+      "strike": 2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "STP Medal Shop; - 200 STP Medals for Upper Body; - 100 STP Medals for Lower Body, Hands and Feet"
+  },
+  {
+    "name": "Gohan's Clothes (Kid) (Custom)",
+    "slot": "set",
+    "set": "Gohan's Clothes (Kid) (Custom)",
+    "stats": {
+      "health": -2,
+      "ki": 0,
+      "stamina": 0,
+      "basic": 4,
+      "strike": 0,
+      "blast": -2
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Vegeta's Clothes (Custom)",
+    "slot": "set",
+    "set": "Vegeta's Clothes (Custom)",
+    "stats": {
+      "health": 0,
+      "ki": 0,
+      "stamina": 2,
+      "basic": -4,
+      "strike": 2,
+      "blast": 0
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Piccolo's School Clothes (Custom)",
+    "slot": "set",
+    "set": "Piccolo's School Clothes (Custom)",
+    "stats": {
+      "health": -4,
+      "ki": 2,
+      "stamina": -4,
+      "basic": 2,
+      "strike": 2,
+      "blast": 2
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 2nd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Android 18's Clothes (Skirt, Custom)",
+    "slot": "set",
+    "set": "Android 18's Clothes (Skirt, Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 3rd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Battle Suit (Bardock, Custom)",
+    "slot": "set",
+    "set": "Battle Suit (Bardock, Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (200 TP Medals/piece); - STP Medal Shop (200 STP Medals/piece)"
+  },
+  {
+    "name": "Super Baby 2's Clothes (Custom)",
+    "slot": "set",
+    "set": "Super Baby 2's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 3rd Festival of Universes; - 550 Star Coins for Upper Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Majin Buu's Clothes (Custom)",
+    "slot": "set",
+    "set": "Majin Buu's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 9 500 Glory Points total during the 3rd Festival of Universes"
+  },
+  {
+    "name": "Trunks's CC Clothes (Custom)",
+    "slot": "set",
+    "set": "Trunks's CC Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece); - STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "Vegito's Clothes (Custom)",
+    "slot": "set",
+    "set": "Vegito's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (200 TP Medals/piece); - STP Medal Shop (200 STP Medals/piece)"
+  },
+  {
+    "name": "Gogeta's Clothes (Custom)",
+    "slot": "set",
+    "set": "Gogeta's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 37 500 Glory Points total during the 3rd Festival of Universes"
+  },
+  {
+    "name": "Super 17's Clothes (Custom)",
+    "slot": "set",
+    "set": "Super 17's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 3rd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "GT Vegeta's Jacket (Custom)",
+    "slot": "set",
+    "set": "GT Vegeta's Jacket (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 3rd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Pan's Clothes (Custom)",
+    "slot": "set",
+    "set": "Pan's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 3rd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Wild Rider Suit (Custom)",
+    "slot": "set",
+    "set": "Wild Rider Suit (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece); - STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "Bojack's Clothes (Custom)",
+    "slot": "set",
+    "set": "Bojack's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece); - STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "Android 15's Clothes (Custom)",
+    "slot": "set",
+    "set": "Android 15's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 3rd Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Bulma (DB Super)'s Clothes (Custom)",
+    "slot": "set",
+    "set": "Bulma (DB Super)'s Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (300 TP Medals/piece); - STP Medal Shop (300 STP Medals/piece)"
+  },
+  {
+    "name": "Goku's Jacket (Custom)",
+    "slot": "set",
+    "set": "Goku's Jacket (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 29 000 Glory Points total during the 3rd Festival of Universes"
+  },
+  {
+    "name": "Chi-Chi Costume (Custom)",
+    "slot": "set",
+    "set": "Chi-Chi Costume (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 4th Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Angol's Clothes (Custom)",
+    "slot": "set",
+    "set": "Angol's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece)"
+  },
+  {
+    "name": "Ribrianne's Clothes (Custom)",
+    "slot": "set",
+    "set": "Ribrianne's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 18 000 Glory Points total during the 4th Festival of Universes"
+  },
+  {
+    "name": "Santa Costume (Custom)",
+    "slot": "set",
+    "set": "Santa Costume (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 4th Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 50 Star Coins for Hands; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Kakunsa's Clothes (Custom)",
+    "slot": "set",
+    "set": "Kakunsa's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 7000 Glory Points total during the 4th Festival of Universes"
+  },
+  {
+    "name": "Rozie's Clothes (Custom)",
+    "slot": "set",
+    "set": "Rozie's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 12 000 Glory Points total during the 4th Festival of Universes"
+  },
+  {
+    "name": "Bulma (Kid)'s Clothes (Custom)",
+    "slot": "set",
+    "set": "Bulma (Kid)'s Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "STP Medal Shop (300 STP Medals/piece)"
+  },
+  {
+    "name": "Gohan's High School Clothes (Custom)",
+    "slot": "set",
+    "set": "Gohan's High School Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Rank 1-100 **(Nintendo Switch, Steam)**/Rank 1-300 **(Xbox)**/Rank 1-500 **(Playstation)** overall during the 5th Festival of Universes **(unreleased)**"
+  },
+  {
+    "name": "Karinga Tribe Costume (Custom)",
+    "slot": "set",
+    "set": "Karinga Tribe Costume (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop (100 TP Medals/piece); - STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "GT Trunks's Clothes (Custom)",
+    "slot": "set",
+    "set": "GT Trunks's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "STP Medal Shop (100 STP Medals/piece)"
+  },
+  {
+    "name": "General Blue Costume (Custom)",
+    "slot": "set",
+    "set": "General Blue Costume (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 5th Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Vegeta's Normal Clothes (Custom)",
+    "slot": "set",
+    "set": "Vegeta's Normal Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 12 000 Glory Points total during the 5th Festival of Universes"
+  },
+  {
+    "name": "Goku's Damaged Turtle Hermit Gi (Custom)",
+    "slot": "set",
+    "set": "Goku's Damaged Turtle Hermit Gi (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Earn 7 000 Glory Points total during the 5th Festival of Universes"
+  },
+  {
+    "name": "Zangya's Clothes (Custom)",
+    "slot": "set",
+    "set": "Zangya's Clothes (Custom)",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Star Coin Shop starting with the 4th Festival of Universes; - 550 Star Coins for Upper Body; - 400 Star Coins for Lower Body; - 250 Star Coins for Feet"
+  },
+  {
+    "name": "Supreme Kai Clothes",
+    "slot": "set",
+    "set": "Supreme Kai Clothes",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "NPC outfit set"
+  },
+  {
+    "name": "Piccolo's Turban",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 3"
+  },
+  {
+    "name": "Pan's Bandana",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": ""
+  },
+  {
+    "name": "Dr. Gero's Hat",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Android 19's Hat",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Great Saiyaman Helmet",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Parallel Quest 51"
+  },
+  {
+    "name": "Chi-Chi's Helmet",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Ox-King's Helmet",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Spike the Devil Man Heas",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Mr. Popo's Turban",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop"
+  },
+  {
+    "name": "Saiyuki's Hood",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop"
+  },
+  {
+    "name": "Launch's Wig",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "TP Medal Shop"
+  },
+  {
+    "name": "King Kai's Hat",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Mummy",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": "Accesories Shop"
+  },
+  {
+    "name": "Goku's Wig",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": ""
+  },
+  {
+    "name": "Goku's Wig (Super Saiyan)",
+    "slot": "accessory",
+    "set": "",
+    "stats": {
+      "health": null,
+      "ki": null,
+      "stamina": null,
+      "basic": null,
+      "strike": null,
+      "blast": null
+    },
+    "race": "",
+    "source": ""
+  }
+]

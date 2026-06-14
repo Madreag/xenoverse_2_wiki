@@ -1,0 +1,13 @@
+---
+slug: "puar-mascot"
+name: "Puar"
+slot: "mascot"
+summary: "Cosmetic floating mascot. A cute mascot that moves its hands/feet as much as it can. (Time Patrol Support Pack)"
+asOfVersion: "final update (June 2026)"
+lastVerified: "2026-06-10"
+confidence: datamined
+sources: ["DBXV2 game files (data1.cpk item/msg data, 2026-06-06 Steam depot)"]
+---
+**Puar** is a Mascot — a cosmetic companion that floats beside your character (no stat effects).
+
+**Official description:** A cute mascot that moves its hands/feet as much as it can. (Time Patrol Support Pack)

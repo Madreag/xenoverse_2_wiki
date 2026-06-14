@@ -1,0 +1,5672 @@
+[
+  {
+    "name": "Super Dragon Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kaioken Assault",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rebellion Spear",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super God Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shockwave",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kamehameha Boost",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Scissors Paper Rock",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Power Pole",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Power Pole Combo",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Charge",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Stone Bullet",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Ray Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Rise Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Dragon Flight",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Whirlwind",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burst Rush",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Flight Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sonic Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Orin Combo",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Cross Arm Dive",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Wolf Fang Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fake Death",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Neo Wolf Fang Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Volleyball Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Arm Crash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sledgehammer",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Mach Punch",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Mach Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Recoome Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sauzer Blade",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ginyu Force Special Combo",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sonic Bomb",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Death Crasher",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shining Slash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burning Slash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Final Cannon",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Freedom Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Drain Charge",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Drain",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Hyper Drain",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Deadly Dance",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "All Clear",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Justice Rush",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Eagle Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Hawk Charge",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Angry Hit",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Zigzag Express",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Explosive Buu Buu Punch",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Go-Go Gum",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Pearl Flash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Pressure Sign",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Omega",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God of Destruction's Rampage",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ice Claw",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dynamite Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rolling Hercule Punch",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Meteor Blow",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Meteor Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Meteor Crash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Android Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Strike of Revelation",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Finishing Blow",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super God Shock Flash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Final Blow",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Wild Hunt",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Emperor's Edge",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rocket Tackle",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Android Rush",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Feint Crash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shadow Crusher",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sonic Rush",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rakshasa's Claw",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Punisher Drive",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Mad Dance",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Namek Finger",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dodoria Headbutt",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Critical Upper",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Flash Fist Crush",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Holy Inscription",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Aura Slide",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Skip/Flash Skewer",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Skip/Back Breaker",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Skip/Jump Spike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destruction's Conductor",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God of Destruction's Roar",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Divine Retribution",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Stab",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Savage Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Brave Sword Slash",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rough Ranger",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sneaky Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Variant Drive",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Charge",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Rage",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Lovely Cyclone",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Raid Blast",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dragon Blitz",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Savory Slicer",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Soaring Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burning Shot",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Hyper Tornado",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destructive Fracture",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Comet Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ultrasonic Blitz",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Justice Kick",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Justice Blade",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Heroic Assault",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Heroic Counter",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gamma Impact",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Demon Flash Strike",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Demon Flurry",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fierce Fist",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Demonic Destruction",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Seagull Combination",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Big Bang Knuckle",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Wild Stinger",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Crimson Edge",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God of Destruction's Poise",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Soaring Rush",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dragon Spark",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Supreme Fury",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Heat Wave",
+    "class": "super",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Bending Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Bomb",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kaioken Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Riot Javelin",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Tyrant Lancer",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ki Explosion",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "X10 Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Consecutive Energy Blast",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kamekameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Masenko",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Menacing Flare",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ki Blast Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Explosion",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Light Grenade",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Eyes",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Paralyze Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destructo Disc",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Turtle Style Last Resort",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Destructo Disc",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Jumping Energy Wave",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ki Blast Thrust",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dodon Ray",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Tri-Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Double Sunday",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Saturday Crash",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shining Friday",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Bomber DX",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Genocide Shell",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Murder Grenade",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Galick Gun",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Flash Strike",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Finish Breaker",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shine Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Atomic Blast",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Mighty Explosive Wave",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Earth Splitting Galick Gun",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Recoome Eraser Gun",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Crusher Ball",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Milky Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Death Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Death Slash",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Death Slicer",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Death Psycho Bomb",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Death Wave",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Crazy Finger Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burning Attack",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God Breaker",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Change The Future",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Finish Buster",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Double Buster",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Side Bridge",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Flash Bomber",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Thunder Eraser",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Power Blitz",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Endless Shoot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gravity Impact",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Perfect Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Innocence Bullet",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Innocence Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ill Flash",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ill Bomber",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ill Rain",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Majin Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Vanishing Ball",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "DIE DIE Missile Barrage",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Galactic Donuts",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Ghost Kamikaze Attack",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Donut Volley",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Big Bang Attack",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Split Finger Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blaster Shell",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God of Destruction's Anger",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God of Destruction's Wrath",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Feint Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Freezing Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ice Field",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burst Attack",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burst Reflection",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dragon Flash Bullet",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Whirlwind Blade",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Big Bang Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Wave Combo",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Galick Beam Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Infinity Explosion",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Prelude to Destruction",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Elite Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Elite Shooting",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burst Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Counter Burst",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Focus Flash",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Tail Slicer",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Emperor's Blast",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Eye Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destructive Ray",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Explosive Wave",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Senko Ki Blast",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kill Driver",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sudden Storm",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dimensional Hole",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Darkness Twin Star",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Darkness Eye Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gorgeous Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dodoria Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dual Masenko",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kairos Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Temporal Holy Ray",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Chaos Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Galick Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destruction's Concerto: Comet",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destruction's Concerto: Starfall",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destruction's Concerto: Meteor",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God Splitter",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Heavenly Arrow",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Sudden Death Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Reverse Launcher",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Trap Shooter",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Psycho Barrier",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blades of Judgement",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Holy Wrath",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Lightning of Absolution",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Ghost Buu Attack",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Candy Beam",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Petrifying Spit",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Flame",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Handy Canon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Power Impact",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Confusion Blade",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Minefield",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blaster Ball",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Breaker",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ray Blast",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Reverse Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Revenge Final Flash",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Blaster",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Punisher Shield",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Powered Shell",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Pretty Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blazing Attack",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burst Stinger",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Flash Chaser",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Total Detonation Ball",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Photon Swipe",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Divine Kamehameha",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Destructive Flare",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Impact Flare",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Double Crush",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Crush Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blaster Bomb",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blaster Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Pulse",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Counter Impact",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Wild Buster",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shooting Strike",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gamma Blaster",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Demon Ray",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burning Swan",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Swallow Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Steel Mirage",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Variable Snipe Shot",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Eraser Bomb",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Cluster",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Divine Spear",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burning Blast",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Force Edge",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Cross",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dark Inscription",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Emperor's Cannon",
+    "class": "super",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Justice Pose",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose C",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose H",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose D",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose I",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose E",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose J",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose K",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose B",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose G",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose A",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Pose F",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Prepare to be Punished",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fighting Sun",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Hero's Pose",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fruit of the Tree of Might",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Do or Die",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Divinity Unleashed",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Data Input",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Meditation",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Formation!",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Instant Transmission",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Guard",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Charged Ki Wave",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Afterimage Strike",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Afterimage",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Backflip",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Wall of Defense",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dust Attack",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Lullaby Punch",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Afterimage",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Solar Flare",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rise to Action",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Boost",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Control",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Holstein Shock",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Emperor's Sign",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Drain Field",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Taunt",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Quick Sleep",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dancing Parapara",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Bluff Kamehameha",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Present For You",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Full Power Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Maximum Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Phantom Fist",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Bullet",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Position Shift",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Kai Kai",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Audacious Laugh",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Giga Boost",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Hero's Flute",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Assault Vanish",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Ultimate Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Burst Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Shield Barrier",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Saibabeam",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Acid",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Guldo Fighting Pose",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Beam Rifle",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Smile Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rocket Punch",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Life Absorption",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dragon Thunder",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Gigantic Slam",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Bloody Sauce",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Darkness Mixer",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Surging Spirit",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Pretty Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Final Flash (Super)",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Final Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Full Power Energy Wave (Super)",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Special Beam Cannon (Super)",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rage Saucer",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Peeler Storm",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Instant Charge",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Brainwash Attack",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Marbling Drop",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Seasoning Arrow",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Shackles",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Light of Justice",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Celestial Hammer",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Flames of Retribution",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spiral of Condemnation",
+    "class": "super",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dragon Fist",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Unrelenting Barrage",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 10 - \" Saiyan Survivors\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Paralysis",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 34 - \"Return of the Ginyu Force\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Blue Hurricane",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Expert Mission 15 - \"Extreme Malice!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Death Meteor",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Expert Mission 7 - \"The Big Gete Star Strikes Back\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Victory Rush",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 89 - \"Super-Super Ultimate Series of Battles!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Justice Combination",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Training with Videl & Gohan (Adult) \"Gohan (Adult)\")",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Spirit Sword",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Expert Mission 17 - \"In the Realm of the Gods: Goku\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Burning Spin",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Wish - \"I want another Ultimate Attack\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Elite Combo",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Training with Jaco",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Darkness Rush (Ranged)",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Training with Lord Slug",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Darkness Rush (Melee)",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Training with Lord Slug",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Time Skip/Molotov",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Wish - \"I want a new Ultimate Attack!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Burning Strike",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Sword of Hope",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Secret Poison",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Impulse Slash",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Divine Lasso",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Godly Display",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "DLC Strike Ultimates",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Brave Sword Attack",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 117 - \"A Dance of Swords\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Instant Severance",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Training with Zamasu",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Power Rush",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 122 - \"The Final Battle Before the Final Battle!?\"",
+    "damage": "",
+    "hits": null,
+    "ki": 1000
+  },
+  {
+    "name": "Core Breaker",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 158 - \"Beat Bulma's Minions!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Apocalyptic Burst",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 161 - \"Scream Team vs. Dream Team\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Justice Drive",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 168 - \"Videl: Super Mom\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Final Rampage",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 174 - \" Hyper Special Training\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Burst Blitz",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "Parallel Quest 178 - \"The Tireless Pursuit of Strength\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Goku",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "X4 Kaioken Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "X20 Kaioken Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Saiyan Spirit",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 84 - \" Saiyan Warriors\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Ki Explosion",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Brave Heat",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Bardock",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Full Power Energy Wave",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Spirit Bomb",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 16 - \"In the Realm of Gods: Vegeta\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Full Power Energy Blast Volley",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Default Ultimate given from start",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Explosive Assault",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Gohan (Kid) \"Gohan (Kid)\")",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Special Beam Cannon",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Piccolo",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Hellzone Grenade",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 10 - \"The Emperor's Worth\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Reverse Mabakusenko",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Chain Destructo-Disc Barrage",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 46 - \"16 of the Official History\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Scatter Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Krillin",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Spirit Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Yamcha",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Neo Tri-Beam",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Tien",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Weekend",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Raditz",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Vacation Delete",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Break Cannon",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Nappa",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Giant Storm",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Final Flash",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Vegeta",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Final Explosion",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Final Shine Attack",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Ultra Fighting Bomber",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Crusher Volcano",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Supernova",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 6 - \"The Depths of Despair\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Death Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Frieza (1st Form) \"Frieza (1st Form)\")",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Double Death Slicer",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 24 - \"Super Saiyan Legend\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Last Emperor",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 71 - \"Abominable Saiyans\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Heat Dome Attack",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 40 - \"The Future Warriors\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Electric Strike",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 11 - \"The Devil Born from the Dragon Balls\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Dead End Bullet",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 8 - \"Ominous Androids\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Shocking Death Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 14 - \"Huge Blasts for Huge Apes!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Dual Destructo-Disc",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Android 18",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Dead End Rain",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 13 - \"A History of Mixed Battles!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Perfect Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Cell (Perfect) \"Cell (Perfect)\")",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Innocence Breath",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Majin Buu",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Angry Explosion",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 12 - \"Attack of the Lone Super Soldier\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Assault Rain",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Expert Mission 9 - \"The Most Feared Majin\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Vanishing Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Teleporting Vanishing Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 62 - \"Frieza's Nightmare Returns!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Ghost Kamikaze Attack",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Gotenks",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Final Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 91 - \" Saiyan Revolt\"; TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Gigantic Meteor",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Broly",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Sphere of Destruction",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with God of Destruction Beerus",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Maiden Blast",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Pan",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Ice Cannon",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Wish - \"I want a new Ultimate Attack!\" (Second Time)",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Minus Energy Power Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Wish - \"I want another Ultimate Attack!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "X100 Big Bang Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 100 - \" The Ultimate Final Battle\"; TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Serious Bomb",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Symphonic Destruction",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Whis",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Warp Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 76 - \" Eternal Rival\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Super Galick Gun",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Emperor's Death Beam",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Hell Flash",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Android 16",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Supernova Cooler",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Cooler (Final Form) \"Cooler (Final Form)\")",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "One-Handed Kamehameha mk.II",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Gohan (Future) \"Gohan (Future)\")",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "One-Handed Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Meteor Burst",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Turles",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Dimension Ray",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 98 - \"Villains Regroup!\"; TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Soul Punisher",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Elegant Blaster",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Zarbon",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Dodoria Launcher",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Dodoria",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Mystic Flash",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Black Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Timespace Impact",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Conton City Tournament Match 5 - \"The Fated Finale\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Godly Chronos Cannon",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Conton City Tournament Match 5 - \"The Fated Finale\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DLC Ki Blast Ultimates",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Breaker Energy Wave",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 101 - \"Seeking Fighters for Tournament\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "God of Destruction's Menace",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 105 - \"Champa's Hellish Holiday\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Requiem of Destruction",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 106 - \"A Destructive Showdown\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Grand Smasher",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Training with Bojack",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Black Kamehameha Rosé",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 109 - \" A Fateful Fight with a Deity!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Divine Wrath: Purification",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 112 - \"Advent of the Mighty God Zamasu!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Evil Blast",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 114 - \" The Majin Revival Plan\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "S.S. Deadly Bomber",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 115 - \"Extreme Battle with Android 13!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Remote Serious Bomb",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "80% Tokipedia completion",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Revenge Death Ball",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 127 - \"Multiverse Match of the Century\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Gigantic Burst",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 127 - \"Multiverse Match of the Century\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Gigantic Roar",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 132 - \"The Ultimate Legendary Super Saiyan\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "God Punisher",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 132 - \"The Ultimate Legendary Super Saiyan\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Prominence Flash",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 137 - \" Tournament of Power Round 2\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Ribrianne's Eternal Love",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 137 - \" Tournament of Power Round 2\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Lightning Impact",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 142 - \"Timespace Tussle\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Excellent Full Course",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 142 - \"Timespace Tussle\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Thunder Flash",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 146 - \"Zen-Ohs' Earthly Excursion\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Destructive Fission",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 146 - \"Zen-Ohs' Earthly Excursion\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Power Wall",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 150 - \" Battle of the Mind\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Meteor Explosion",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 149 - \" Clash of the Clones\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Crush Stream",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 147 - \"Caulifla's Saiyan Search\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Blaster Stream",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 148 - \"Finding Out About Fusion\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Sign of Awakening",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 154 - \"_D_ abura the Loyal? Servant\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Circle Flash",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 154 - \" _Dabura the Loyal? Servant_\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Gamma Blast",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 158 - \"Beat Bulma's Minions!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Special Beam Cannon (Beast)",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 162 - \" The Man, the Myth, the Yamcha\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "Pendulum Bullet",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 166 - \"Escape from West City\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Gigantic Explosion",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 164 - \"Where is Goku?!\"",
+    "damage": "",
+    "hits": null,
+    "ki": 600
+  },
+  {
+    "name": "Divine Ray Bomb",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 174 - \"Decoding Dinner\"",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Full Power Destruction",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 177- \"Warped Sense of Justice\"",
+    "damage": "",
+    "hits": null,
+    "ki": 500
+  },
+  {
+    "name": "God of Destruction's Might",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 176 - \"Havoc at the 3-Universe Feast\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Super Kamehameha (SS4 DAIMA)",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 181 - \"The Greatest Training Ever\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Final Flash (SS3 DAIMA)",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 181 - \"The Greatest Training Ever\"",
+    "damage": "",
+    "hits": null,
+    "ki": 400
+  },
+  {
+    "name": "Gigantic Nova",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Chaotic Time Impact",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "Parallel Quest 184 - \"The Invincible Duo\"",
+    "damage": "",
+    "hits": null,
+    "ki": 600
+  },
+  {
+    "name": "Body Change",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Training with Captain Ginyu",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "The Savior Has Come",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Training with Hercule",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Energy Zone",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Dragon Fist",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Justice Combination",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Frienship with Gohan & Videl",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Elite Combo",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Jaco",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Darkness Rush",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Lord Slug",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Time Skip/Molotov",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Hit",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Burning Strike",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Instant Severance",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Zamasu",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Divine Lasso",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Brave Sword Attack",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Power Rush",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Goku",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Brave Heat",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Bardock",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Explosive Assault",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Gohan (Kid)",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Kamehameha: Gohan (Adult)",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Gohan & Videl",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Special Beam Cannon",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Piccolo",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Chain Destructo-Disc Barrage",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Krillin",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Spirit Ball",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Yamcha",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Neo Tri-Beam",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Tien",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Weekend",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Raditz",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Giant Storm",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Nappa",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Final Flash",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Vegeta",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Final Shine Attack",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Milky Cannon",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Captain Ginyu",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Supernova",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Frieza (1st Form)",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Electric Strike",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Dead End Rain",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Android 18",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Perfect Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Cell (Perfect)",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Angry Explosion",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Majin Buu",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Ghost Kamikaze Attack",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Gotenks",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Final Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Gigantic Meteor",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Broly",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Sphere of Destruction",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Beerus",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Maiden Blast",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Pan",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Symphonic Destruction",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Whis",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Hell Flash",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Android 16",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Supernova Cooler",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Cooler (Final Form)",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL One-Handed Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Gohan (Future)",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Meteor Burst",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Turles",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Dimension Ray",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Elegant Blaster",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Zarbon",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Dodoria Launcher",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Dodoria",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Grand Smasher",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Bojack",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Remote Serious Bomb",
+    "class": "ultimate",
+    "element": "none",
+    "source": "80% Tokipedia completion",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Gigantic Roar",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Meteor Explosion",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Spirit Bomb",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Assault Rain",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Minus Energy Power Ball",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Gigantic Burst",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL 100X Big Bang Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Warp Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Super Black Kamehameha",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Revenge Death Ball",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL Prominence Flash",
+    "class": "ultimate",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "DUAL The Savior Has Come",
+    "class": "ultimate",
+    "element": "none",
+    "source": "Max Friendship with Hercule",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Self-Destruct",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Zetsumei Bullet",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Cookie Beam",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Final Galick Rush",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Appetizing Rush",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Super Dragon Flight (Ultimate)",
+    "class": "ultimate",
+    "element": "strike",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Father-Son Kamehameha",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Energy Jet",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Evil Explosion (Ultimate)",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Light Grenade (Ultimate)",
+    "class": "ultimate",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Lovely Showtime",
+    "class": "ultimate",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": 300
+  },
+  {
+    "name": "Gigantic Ki Blast",
+    "class": "ultimate",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Explosive Scream",
+    "class": "ultimate",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Explosion",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 25 - \"The Emperor's Brother\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Turn Retreat",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "High Tension Turn",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spirit Slash",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 4 - \"A Deal?! The Saiyan Brothers\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spinning Blade",
+    "class": "evasive",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Psychic Move",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 73 - \"Frieza's Siege Against Earth\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Barrier",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 32 - \"Multiple Cell Jr. Hunt\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Buu Buu Ball",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 88 - \"Evil Seeks Dragon Balls Yet Again!\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Angry Shout",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 68 - \"Old Rivals and Dragon Balls\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Headshot",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 69 - \"God of Destruction and His Master\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Hyper Movement",
+    "class": "evasive",
+    "element": "strike",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Bloody Counter",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Training with Zarbon",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Time Skip/Tremor Pulse",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Training with Hit",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Brutal Buster",
+    "class": "evasive",
+    "element": "strike",
+    "source": "Parallel Quest 141 - \"Uub's Ultimate Challenge\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Explosive Wave",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Training with Piccolo",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Special Beam Blast",
+    "class": "evasive",
+    "element": "ki",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Spread Shot Retreat",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 28 - \"Legendary Super Saiyan\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Break Strike",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Explosive Wave",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Field",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 29 - \"The Androids Attack\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Rolling Bullet",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 42 - \"Artificial Warriors\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dimension Cannon",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 59 - \"Potara Warrior\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Victory Cannon",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 54 - \"Majin Revival\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Force Shield",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 59 - \"Potara Warrior\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Blaster Meteor",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Training with Broly",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Maiden Burst",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 92 - \"Revenge of the Tuffle\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Absolute Zero",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 96 - \"The Shadow Dragons\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Dragon Burn",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 82 - \"Ultimate Brotherly Battle\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Fake Blast",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Training with Cooler (Final Form)",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Energy Dome",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Training with Gohan (Future)",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Chaos Wall",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Conton City Tournament Match 4 - \"Semifinal Showdown\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Celestial Wave",
+    "class": "evasive",
+    "element": "ki",
+    "source": "Parallel Quest 151 - \"Even Further Beyond\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Saiyan Blaster",
+    "class": "evasive",
+    "element": "ki",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Mach Dash",
+    "class": "evasive",
+    "element": "none",
+    "source": "Parallel Quest 18 - \"Force Entrance Exam\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Final Pose",
+    "class": "evasive",
+    "element": "none",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Psycho Escape",
+    "class": "evasive",
+    "element": "none",
+    "source": "Parallel Quest 13 - \"Namekian Dragon Balls\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Miracle Kneel",
+    "class": "evasive",
+    "element": "none",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Armored Boost",
+    "class": "evasive",
+    "element": "none",
+    "source": "TP Medal Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Instant Rise",
+    "class": "evasive",
+    "element": "none",
+    "source": "Parallel Quest 37 - \"Clash! Perfect Cell!\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Back Jump",
+    "class": "evasive",
+    "element": "none",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Super Front Jump",
+    "class": "evasive",
+    "element": "none",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Candy Beam (Evasive)",
+    "class": "evasive",
+    "element": "none",
+    "source": "Parallel Quest 66 - \"Stop Beerus' Destruction\"",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Punisher Guard",
+    "class": "evasive",
+    "element": "none",
+    "source": "Skill Shop",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Warp",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Science Vanish",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Flash Strike (Evasive)",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Total Evasion",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Mighty Explosive Wave",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Whirlwind",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  },
+  {
+    "name": "Evil Flight Strike",
+    "class": "evasive",
+    "element": "none",
+    "source": "",
+    "damage": "",
+    "hits": null,
+    "ki": null
+  }
+]

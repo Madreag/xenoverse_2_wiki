@@ -1,0 +1,53 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
+
+# env
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# obsidian workspace (keep config, ignore per-machine workspace state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# python tooling cache
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# decrypted save scratch — PERSONAL DATA, never commit
+tools/_save*
+*.dec
+
+# excluded from the published repo (kept locally) — raw datamined game data,
+# third-party datamining tools/binaries + reference source, and manual backup zips
+/data-mined/
+/tools/yacpk/
+tools/YACpkTool*
+tools/_ref_*
+/backups/
+
+# local-only personal notes (save access: local paths, Steam ID, save key)
+/CLAUDE.local.md

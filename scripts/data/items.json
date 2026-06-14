@@ -1,0 +1,464 @@
+[
+  {
+    "name": "Energy Capsule S",
+    "category": "Recovery",
+    "effect": "Recovers a small amount of Health.",
+    "source": "Item Shop; mixed from Small Mix Capsule + Energy Shard"
+  },
+  {
+    "name": "Energy Capsule M",
+    "category": "Recovery",
+    "effect": "Recovers a moderate amount of Health.",
+    "source": "Item Shop; mixed from Med./Small Mix Capsule + Energy Shard/Crystal"
+  },
+  {
+    "name": "Energy Capsule L",
+    "category": "Recovery",
+    "effect": "Recovers a large amount of Health.",
+    "source": "Item Shop; mixed from High/Med. Mix Capsule + Energy Shard/Crystal"
+  },
+  {
+    "name": "Energy Capsule Z",
+    "category": "Recovery",
+    "effect": "Recovers a very large amount of Health (highest standard tier).",
+    "source": "Mixed from Ultimate Mix Capsule + Energy Crystal"
+  },
+  {
+    "name": "All-Energy Capsule S",
+    "category": "Recovery",
+    "effect": "Recovers Health for all allies (small).",
+    "source": "Mixed from Small Mix Capsule + All-Energy Shard"
+  },
+  {
+    "name": "All-Energy Capsule M",
+    "category": "Recovery",
+    "effect": "Recovers Health for all allies (moderate).",
+    "source": "Mixed from Med./Small Mix Capsule + All-Energy Shard/Crystal"
+  },
+  {
+    "name": "All-Energy Capsule L",
+    "category": "Recovery",
+    "effect": "Recovers Health for all allies (large).",
+    "source": "Mixed from High/Med. Mix Capsule + All-Energy Shard/Crystal"
+  },
+  {
+    "name": "All-Energy Capsule Z",
+    "category": "Recovery",
+    "effect": "Recovers Health for all allies (very large).",
+    "source": "Mixed from Ultimate Mix Capsule + All-Energy Crystal"
+  },
+  {
+    "name": "Power Capsule S",
+    "category": "Recovery",
+    "effect": "Charges/restores a small amount of Ki.",
+    "source": "Item Shop; mixed from Small Mix Capsule + Aura Shard"
+  },
+  {
+    "name": "Power Capsule M",
+    "category": "Recovery",
+    "effect": "Restores a moderate amount of Ki.",
+    "source": "Item Shop; mixed from Med./Small Mix Capsule + Aura Shard/Crystal"
+  },
+  {
+    "name": "Power Capsule L",
+    "category": "Recovery",
+    "effect": "Restores a large amount of Ki.",
+    "source": "Item Shop; mixed from High/Med. Mix Capsule + Aura Shard/Crystal"
+  },
+  {
+    "name": "Power Capsule Z",
+    "category": "Recovery",
+    "effect": "Restores a very large amount of Ki (highest standard tier).",
+    "source": "Mixed from Ultimate Mix Capsule + Aura Crystal"
+  },
+  {
+    "name": "All-Power Capsule",
+    "category": "Recovery",
+    "effect": "Restores Ki for all allies.",
+    "source": "Mixed from High/Ultimate Mix Capsule + All-Aura Crystal/Shard"
+  },
+  {
+    "name": "Aura Capsule S",
+    "category": "Recovery",
+    "effect": "Recovers a small amount of Stamina.",
+    "source": "Item Shop; mixed from Small Mix Capsule + Guard Shard"
+  },
+  {
+    "name": "Aura Capsule M",
+    "category": "Recovery",
+    "effect": "Recovers a moderate amount of Stamina.",
+    "source": "Item Shop; mixed from Med./Small Mix Capsule + Guard Shard/Crystal"
+  },
+  {
+    "name": "Aura Capsule L",
+    "category": "Recovery",
+    "effect": "Recovers a large amount of Stamina.",
+    "source": "Item Shop; mixed from High/Med. Mix Capsule + Guard Shard/Crystal"
+  },
+  {
+    "name": "Aura Capsule Z",
+    "category": "Recovery",
+    "effect": "Recovers a very large amount of Stamina (highest standard tier).",
+    "source": "Mixed from Ultimate Mix Capsule + Guard Crystal"
+  },
+  {
+    "name": "All-Aura Capsule S",
+    "category": "Recovery",
+    "effect": "Recovers Stamina for all allies (small).",
+    "source": "Mixed from Small Mix Capsule + All-Guard Shard"
+  },
+  {
+    "name": "All-Aura Capsule M",
+    "category": "Recovery",
+    "effect": "Recovers Stamina for all allies (moderate).",
+    "source": "Mixed from Med./Small Mix Capsule + All-Guard Shard/Crystal"
+  },
+  {
+    "name": "Regen Capsule S",
+    "category": "Recovery",
+    "effect": "Gradually regenerates Health over time (small).",
+    "source": "Mixed from Small Mix Capsule + Regen Shard"
+  },
+  {
+    "name": "Regen Capsule M",
+    "category": "Recovery",
+    "effect": "Gradually regenerates Health over time (moderate).",
+    "source": "Mixed from Small/Med. Mix Capsule + Regen Crystal/Shard"
+  },
+  {
+    "name": "All-Regen Capsule S",
+    "category": "Recovery",
+    "effect": "Regenerates Health over time for all allies (small).",
+    "source": "Mixed from Small Mix Capsule + All-Regen Shard"
+  },
+  {
+    "name": "All-Regen Capsule M",
+    "category": "Recovery",
+    "effect": "Regenerates Health over time for all allies (moderate).",
+    "source": "Mixed from Med./Small Mix Capsule + All-Regen Shard/Crystal"
+  },
+  {
+    "name": "Mr. Antidote S",
+    "category": "Attribute Boost",
+    "effect": "Neutralizes poison and grants immunity to poison for a short while.",
+    "source": "Item Shop; mixed from Small Mix Capsule + Antidote Drop"
+  },
+  {
+    "name": "Mr. Antidote M",
+    "category": "Attribute Boost",
+    "effect": "Neutralizes poison and grants immunity to poison for a while.",
+    "source": "Item Shop; mixed from Med./Small Mix Capsule + Antidote Drop/Essence"
+  },
+  {
+    "name": "Mr. Antidote L",
+    "category": "Attribute Boost",
+    "effect": "Neutralizes poison and grants longer immunity to poison.",
+    "source": "Mixed from High/Med. Mix Capsule + Antidote Drop/Essence"
+  },
+  {
+    "name": "Mr. Shape Up S",
+    "category": "Attribute Boost",
+    "effect": "Cleanses slime/debuffs from your body and prevents slowdown for a short while.",
+    "source": "Item Shop; mixed from Small Mix Capsule + Shape Up Drop"
+  },
+  {
+    "name": "Mr. Shape Up M",
+    "category": "Attribute Boost",
+    "effect": "Cleanses slime/debuffs and prevents slowdown for a while.",
+    "source": "Item Shop; mixed from Med./Small Mix Capsule + Shape Up Drop/Essence"
+  },
+  {
+    "name": "Mr. Shape Up L",
+    "category": "Attribute Boost",
+    "effect": "Cleanses slime/debuffs and prevents slowdown for longer.",
+    "source": "Mixed from High/Med. Mix Capsule + Shape Up Drop/Essence"
+  },
+  {
+    "name": "Senzu Essence Capsule",
+    "category": "Recovery",
+    "effect": "Capsule filled with extracted Senzu Bean power; use it to recover from a KO (revive / full heal).",
+    "source": "Item Shop (3000 Zeni); mixed from High Mix Capsule + Senzu Beansprout (1500 Zeni)"
+  },
+  {
+    "name": "Senzu Bean",
+    "category": "Recovery",
+    "effect": "Fully restores Health and can revive; classic Dragon Ball recovery item.",
+    "source": ""
+  },
+  {
+    "name": "Small Mix Capsule",
+    "category": "Mixing Item",
+    "effect": "Rank 1 base mixing capsule that can hold all sorts of powers; small and cheap with iffy performance.",
+    "source": "Item Shop; Parallel Quests (e.g. PQ 02)"
+  },
+  {
+    "name": "Med. Mix Capsule",
+    "category": "Mixing Item",
+    "effect": "Rank 2 base mixing capsule used to create mid-tier capsules.",
+    "source": "Item Shop; Parallel Quests"
+  },
+  {
+    "name": "High Mix Capsule",
+    "category": "Mixing Item",
+    "effect": "Rank 3 base mixing capsule used to create higher-tier capsules (incl. Senzu Essence Capsule).",
+    "source": "Item Shop; Parallel Quests"
+  },
+  {
+    "name": "Ultimate Mix Capsule",
+    "category": "Mixing Item",
+    "effect": "Rank 4 mixing capsule; makes Z-tier capsules and is a QQ Bang mixing item (can yield up to ~level 5 QQ Bangs).",
+    "source": "Item Shop; Parallel Quests"
+  },
+  {
+    "name": "Super Mix Capsule",
+    "category": "Mixing Item",
+    "effect": "High-tier mixing capsule; combined with a Demon Realm Crystal to create a Super Mix Capsule Z.",
+    "source": "Parallel Quest tours / missions beyond PQ 39 (online)"
+  },
+  {
+    "name": "Super Mix Capsule Z",
+    "category": "Mixing Item",
+    "effect": "Top-tier QQ Bang mixing item; used to craft 6-star (level 6) QQ Bangs.",
+    "source": "Mixed from Super Mix Capsule + Demon Realm Crystal at the Mixing Shop"
+  },
+  {
+    "name": "Senzu Bean Sprout",
+    "category": "Mixing Item",
+    "effect": "Rank 5 mixing item (a.k.a. Senzu Beansprout); QQ Bang mixing item and ingredient for the Senzu Essence Capsule.",
+    "source": "Parallel Quests (e.g. PQ 02); can yield up to ~level 5 QQ Bangs"
+  },
+  {
+    "name": "Hercule Badge",
+    "category": "Mixing Item",
+    "effect": "Special QQ Bang mixing item (badge) used at the Clothing Mixing Shop.",
+    "source": "Hercule / event rewards"
+  },
+  {
+    "name": "Hercule Badge (Super Rare)",
+    "category": "Mixing Item",
+    "effect": "Super Rare variant of the Hercule Badge used as a QQ Bang mixing item.",
+    "source": ""
+  },
+  {
+    "name": "Hercule Badge (Legendary)",
+    "category": "Mixing Item",
+    "effect": "Legendary variant of the Hercule Badge (also written Legendary Hercule Badge); high-tier QQ Bang mixing item.",
+    "source": ""
+  },
+  {
+    "name": "Demon Realm Crystal",
+    "category": "Mixing Item",
+    "effect": "Crystal combined with a Super Mix Capsule to create a Super Mix Capsule Z (for 6-star QQ Bangs).",
+    "source": "Expert Parallel Quests (online/multiplayer)"
+  },
+  {
+    "name": "Energy Shard",
+    "category": "Material",
+    "effect": "Mineral shard with healing power; seal in a capsule to make Energy (Health) capsules.",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Aura Shard",
+    "category": "Material",
+    "effect": "Mineral shard that produces Ki; seal in a capsule to make Power (Ki) capsules.",
+    "source": "Item Shop; Parallel Quests"
+  },
+  {
+    "name": "Guard Shard",
+    "category": "Material",
+    "effect": "Quartz shard that holds stamina; seal in a capsule to make Aura (Stamina) capsules.",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Regen Shard",
+    "category": "Material",
+    "effect": "Mineral shard with concentrated healing power; used to make Regen capsules.",
+    "source": "Parallel Quests (e.g. PQ 02)"
+  },
+  {
+    "name": "All-Energy Shard",
+    "category": "Material",
+    "effect": "Shard used to craft team-wide All-Energy (Health) capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Aura Shard",
+    "category": "Material",
+    "effect": "Shard used to craft team-wide All-Power (Ki) capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Guard Shard",
+    "category": "Material",
+    "effect": "Shard used to craft team-wide All-Aura (Stamina) capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Regen Shard",
+    "category": "Material",
+    "effect": "Shard used to craft team-wide All-Regen capsules.",
+    "source": ""
+  },
+  {
+    "name": "Energy Crystal",
+    "category": "Material",
+    "effect": "Higher-grade healing mineral; used to craft stronger Energy (Health) capsules.",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Aura Crystal",
+    "category": "Material",
+    "effect": "Higher-grade Ki mineral; used to craft stronger Power (Ki) capsules.",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Guard Crystal",
+    "category": "Material",
+    "effect": "Higher-grade stamina quartz; used to craft stronger Aura (Stamina) capsules.",
+    "source": "Item Shop"
+  },
+  {
+    "name": "Regen Crystal",
+    "category": "Material",
+    "effect": "Higher-grade regen mineral; used to craft stronger Regen capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Energy Crystal",
+    "category": "Material",
+    "effect": "Crystal used to craft stronger All-Energy capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Aura Crystal",
+    "category": "Material",
+    "effect": "Crystal used to craft stronger All-Power capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Guard Crystal",
+    "category": "Material",
+    "effect": "Crystal used to craft stronger All-Aura capsules.",
+    "source": ""
+  },
+  {
+    "name": "All-Regen Crystal",
+    "category": "Material",
+    "effect": "Crystal used to craft stronger All-Regen capsules.",
+    "source": ""
+  },
+  {
+    "name": "Antidote Drop",
+    "category": "Material",
+    "effect": "A drop that neutralizes poison; seal in a capsule to make Mr. Antidote.",
+    "source": "Item Shop; Parallel Quests"
+  },
+  {
+    "name": "Antidote Essence",
+    "category": "Material",
+    "effect": "Concentrated antidote; used to craft higher-tier Mr. Antidote capsules.",
+    "source": ""
+  },
+  {
+    "name": "Shape Up Drop",
+    "category": "Material",
+    "effect": "A drop that cleanses your body; seal in a capsule to make Mr. Shape Up.",
+    "source": "Item Shop (50 Zeni); Parallel Quest 02"
+  },
+  {
+    "name": "Shape Up Essence",
+    "category": "Material",
+    "effect": "Concentrated cleanser; crafts higher-tier Mr. Shape Up capsules (also used as a QQ Bang mixing item).",
+    "source": ""
+  },
+  {
+    "name": "One-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Two-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Three-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Four-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Five-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Six-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Seven-Star Dragon Ball",
+    "category": "Dragon Ball",
+    "effect": "One of the seven Dragon Balls; collect all 7 to summon Shenron at the Dragon Ball Pedestal and make a wish. Stored as an Important Item; one of each carried at a time.",
+    "source": "Defeat Time Patrollers in Parallel Quests; one guaranteed from defeating Sanud once per CaC"
+  },
+  {
+    "name": "Customization Unlock Key",
+    "category": "Key Item",
+    "effect": "Unlocks character customization options (a.k.a. Customization Key / Customize Key).",
+    "source": ""
+  },
+  {
+    "name": "Soul Echo Device",
+    "category": "Key Item",
+    "effect": "Material/device used to craft (mix) certain Super Souls / Z-Souls.",
+    "source": "Shenron wish 'I want to get stronger!' (6x); Item Shop"
+  },
+  {
+    "name": "Soul Diffusion Mix Dev.",
+    "category": "Key Item",
+    "effect": "Material/device used to craft (mix) certain Super Souls / Z-Souls.",
+    "source": "Shenron wish 'I want to get stronger!' (3x)"
+  },
+  {
+    "name": "Goodie Radish",
+    "category": "Key Item",
+    "effect": "Rare accessory item obtained from Shenron.",
+    "source": "Shenron wish 'I want a rare item!' (repeatable)"
+  },
+  {
+    "name": "Pudding",
+    "category": "Key Item",
+    "effect": "Food item granted in bulk by Shenron.",
+    "source": "Shenron wish 'I want a full stomach!' (30x, repeatable; requires Guru's expanded wishes)"
+  },
+  {
+    "name": "TP Medal",
+    "category": "Key Item",
+    "effect": "TP Medal currency; spendable medals shared across the account.",
+    "source": "Shenron wish 'I want medals!' (200x); parallel/expert content"
+  },
+  {
+    "name": "Crystal Battle Suit",
+    "category": "Key Item",
+    "effect": "Outfit reward obtained from Shenron.",
+    "source": "Shenron wish 'I want to dress up!' (1st result)"
+  },
+  {
+    "name": "Gold Battle Suit",
+    "category": "Key Item",
+    "effect": "Outfit reward obtained from Shenron.",
+    "source": "Shenron wish 'I want to dress up!' (2nd result)"
+  }
+]
